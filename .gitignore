@@ -1,0 +1,10 @@
+node_modules/
+__pycache__/
+*.pyc
+
+# Per-video build outputs and derived audio intermediates — regenerate with the
+# shared scripts. The mastered mix used by Remotion stays committed in
+# public/videos/<slug>/audio/.
+videos/*/out/
+videos/*/voiceover/
+videos/*/audio/qa-report.json

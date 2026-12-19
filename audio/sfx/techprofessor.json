@@ -1,0 +1,172 @@
+{
+  "schema": "sound-effects/1",
+  "title": "Tech Professor Signature Cues",
+  "seed": 417,
+  "notes": "The @the_techprofessor Shorts sonic identity: soft rounded pops for cards and chips, a tiny tick for micro markers, a two-note rising draw-on chime for highlights/stamps, a short soft-knock impact for big word beats, and a compact settle chime for verdict landings. Built from layers by sfx-skill (owoevan-dev); all masters are 48 kHz / 24-bit, matched to one loudness by the project's level step. Keep transients short and band-limited so spoken narration (especially 'zero pushback' and 'Rust still won') stays on top.",
+  "variants": 3,
+  "channels": 1,
+  "level": {"mode": "match", "ceiling_dbtp": -1.5, "limit_db": 6},
+  "style": {"space": {"size": 0.7, "decay": 0.22, "mix": 0.05}, "tilt_db": -1.5},
+  "sounds": [
+    {
+      "id": "pop_card",
+      "category": "ui",
+      "style": false,
+      "trim_db": -2,
+      "vary": {"pitch_cents": 35, "gain_db": 1},
+      "notes": "Soft rounded card/chip pop (<= 150 ms): a tiny pitch-dropping sine, a felted wood tap and a whisper of air.",
+      "layers": [
+        {
+          "source": {"type": "osc", "wave": "sine"},
+          "length": 0.12,
+          "pitch": [[0, 310, "exp"], [0.05, 178]],
+          "env": [[0, 0], [0.005, 1, "db"], [0.12, 0]]
+        },
+        {
+          "source": {"type": "modal", "material": "wood", "modes": 4, "hardness": 0.38, "detune_cents": 6},
+          "length": 0.09,
+          "pitch": 470,
+          "gain_db": -10
+        },
+        {
+          "source": {"type": "noise", "color": "white"},
+          "length": 0.01,
+          "env": [[0, 1, "db"], [0.01, 0]],
+          "filter": {"type": "bandpass", "cutoff": 2100, "q": 0.9},
+          "gain_db": -22
+        }
+      ]
+    },
+    {
+      "id": "tick_mark",
+      "category": "ui",
+      "style": false,
+      "trim_db": -7,
+      "vary": {"pitch_cents": 25, "gain_db": 1},
+      "notes": "Tiny soft UI tick (<= 60 ms) for small markers and counters.",
+      "layers": [
+        {
+          "source": {"type": "osc", "wave": "triangle"},
+          "length": 0.05,
+          "pitch": 1320,
+          "env": [[0, 0], [0.002, 1, "db"], [0.05, 0]]
+        },
+        {
+          "source": {"type": "osc", "wave": "sine"},
+          "length": 0.04,
+          "pitch": 660,
+          "env": [[0, 0], [0.002, 1, "db"], [0.04, 0]],
+          "gain_db": -7
+        },
+        {
+          "source": {"type": "noise", "color": "white"},
+          "length": 0.005,
+          "env": [[0, 1, "db"], [0.005, 0]],
+          "filter": {"type": "bandpass", "cutoff": 4200, "q": 1.2},
+          "gain_db": -20
+        }
+      ]
+    },
+    {
+      "id": "chime_draw",
+      "category": "ui",
+      "trim_db": -4,
+      "vary": {"pitch_cents": 12, "gain_db": 1},
+      "notes": "Draw-on chime (<= 0.65 s): two bell-like FM notes rising a fifth (A5 -> E6) for highlights, circles, stamps and reveals.",
+      "layers": [
+        {
+          "source": {"type": "fm", "ratio": 2.0, "index": [[0, 1.6, "exp"], [0.35, 0.12]]},
+          "start": 0,
+          "length": 0.42,
+          "pitch": 880,
+          "env": [[0, 0], [0.004, 1, "db"], [0.42, 0]]
+        },
+        {
+          "source": {"type": "fm", "ratio": 2.0, "index": [[0, 1.4, "exp"], [0.42, 0.1]]},
+          "start": 0.095,
+          "length": 0.54,
+          "pitch": 1318.51,
+          "env": [[0, 0], [0.004, 1, "db"], [0.54, 0]],
+          "gain_db": -2
+        }
+      ]
+    },
+    {
+      "id": "impact_hit",
+      "category": "impact",
+      "style": false,
+      "trim_db": 0,
+      "vary": {"pitch_cents": 25, "time_pct": 5, "gain_db": 1},
+      "notes": "Short soft-knock impact (<= 0.45 s) for big word beats: low thump, wooden knock body, felted noise and a tiny contact click.",
+      "layers": [
+        {
+          "source": {"type": "osc", "wave": "sine"},
+          "length": 0.42,
+          "pitch": [[0, 150, "exp"], [0.11, 58]],
+          "env": [[0, 0], [0.008, 1, "db"], [0.42, 0]]
+        },
+        {
+          "source": {"type": "modal", "material": "wood", "modes": 5, "hardness": 0.45, "detune_cents": 8},
+          "length": 0.3,
+          "pitch": 175,
+          "gain_db": -7
+        },
+        {
+          "source": {"type": "noise", "color": "pink"},
+          "length": 0.3,
+          "env": [[0, 0], [0.006, 1, "db"], [0.3, 0]],
+          "filter": {"type": "lowpass", "cutoff": 420, "q": 0.7071},
+          "gain_db": -8
+        },
+        {
+          "source": {"type": "noise", "color": "white"},
+          "length": 0.008,
+          "env": [[0, 1, "db"], [0.008, 0]],
+          "filter": {"type": "bandpass", "cutoff": 1600, "q": 0.8},
+          "gain_db": -24
+        }
+      ],
+      "chain": {
+        "eq": {"low_cut_hz": 26},
+        "saturation": {"drive": 0.22, "mix": 0.35}
+      }
+    },
+    {
+      "id": "settle_chime",
+      "category": "ui",
+      "trim_db": -5,
+      "vary": {"pitch_cents": 10, "gain_db": 1},
+      "notes": "Compact three-note settle chime (<= 0.7 s) for verdict/pill landings after a key line.",
+      "layers": [
+        {
+          "source": {"type": "fm", "ratio": 1.5, "index": [[0, 1.2, "exp"], [0.3, 0.1]]},
+          "start": 0,
+          "length": 0.36,
+          "pitch": 659.25,
+          "env": [[0, 0], [0.004, 1, "db"], [0.36, 0]]
+        },
+        {
+          "source": {"type": "fm", "ratio": 2.0, "index": [[0, 1.1, "exp"], [0.32, 0.1]]},
+          "start": 0.085,
+          "length": 0.4,
+          "pitch": 987.77,
+          "env": [[0, 0], [0.004, 1, "db"], [0.4, 0]],
+          "gain_db": -3
+        },
+        {
+          "source": {"type": "fm", "ratio": 2.0, "index": [[0, 1.0, "exp"], [0.38, 0.08]]},
+          "start": 0.17,
+          "length": 0.52,
+          "pitch": 1318.51,
+          "env": [[0, 0], [0.004, 1, "db"], [0.52, 0]],
+          "gain_db": -5
+        }
+      ]
+    }
+  ],
+  "flows": [
+    {"name": "card cascade", "sounds": ["pop_card", "tick_mark", "pop_card", "impact_hit"], "gap": 0.18},
+    {"name": "highlight draw", "sounds": ["chime_draw", "settle_chime"], "gap": 0.35},
+    {"name": "verdict beat", "sounds": ["impact_hit", "settle_chime"], "gap": 0.25}
+  ]
+}

@@ -1,0 +1,2108 @@
+{
+ "schema": "sound-effects/1",
+ "made_by": "sound-effects 0.5.1",
+ "title": "Tech Professor Signature Cues",
+ "seed": 417,
+ "rate": 48000,
+ "level": {
+  "mode": "match",
+  "ceiling_dbtp": -1.5,
+  "target_lufs": -17.051956760670613,
+  "limited_by": "pop_card_01",
+  "held": false,
+  "next": {
+   "sound": "pop_card",
+   "rise_db": 0.43,
+   "then": "tick_mark_03"
+  }
+ },
+ "flows": [
+  {
+   "name": "card cascade",
+   "sounds": [
+    "pop_card",
+    "tick_mark",
+    "pop_card",
+    "impact_hit"
+   ],
+   "gap": 0.18
+  },
+  {
+   "name": "highlight draw",
+   "sounds": [
+    "chime_draw",
+    "settle_chime"
+   ],
+   "gap": 0.35
+  },
+  {
+   "name": "verdict beat",
+   "sounds": [
+    "impact_hit",
+    "settle_chime"
+   ],
+   "gap": 0.25
+  }
+ ],
+ "sounds": [
+  {
+   "id": "pop_card",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -2.0,
+   "notes": "Soft rounded card/chip pop (<= 150 ms): a tiny pitch-dropping sine, a felted wood tap and a whisper of air.",
+   "vary": {
+    "pitch_cents": 35.0,
+    "gain_db": 1.0
+   },
+   "level_measure": "brief",
+   "variants": [
+    {
+     "n": 1,
+     "file": "master/pop_card_01.wav",
+     "seed": 10883730086498276725,
+     "drawn": {
+      "pitch_cents": 0.0,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gain_db": 4.219472991734187,
+     "loudness_before_lufs": -17.780953188861712,
+     "true_peak_before_dbtp": 0.2805270082658128,
+     "limited_db": 6.01,
+     "frames": 5186,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.6,
+       "peak_s": 0.006
+      },
+      {
+       "source": "modal",
+       "peak_db": -10.5,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -37.1,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.12,
+        "pitch": [
+         [
+          0,
+          310,
+          "exp"
+         ],
+         [
+          0.05,
+          178
+         ]
+        ],
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.005,
+          1,
+          "db"
+         ],
+         [
+          0.12,
+          0
+         ]
+        ]
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 4,
+         "hardness": 0.38,
+         "detune_cents": 6
+        },
+        "length": 0.09,
+        "pitch": 470,
+        "gain_db": -10
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.01,
+        "env": [
+         [
+          0,
+          1,
+          "db"
+         ],
+         [
+          0.01,
+          0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 2100,
+         "q": 0.9
+        },
+        "gain_db": -22
+       }
+      ],
+      "chain": {}
+     }
+    },
+    {
+     "n": 2,
+     "file": "master/pop_card_02.wav",
+     "seed": 8087946012829869438,
+     "drawn": {
+      "pitch_cents": -2.538387930942233,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.38183158717749777,
+       -0.058158449273012724,
+       0.8745152639908311
+      ]
+     },
+     "gain_db": 3.710509111353553,
+     "loudness_before_lufs": -18.153778561573098,
+     "true_peak_before_dbtp": -0.0893750635791048,
+     "limited_db": 5.121267209413903,
+     "frames": 5193,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -1.0,
+       "peak_s": 0.006
+      },
+      {
+       "source": "modal",
+       "peak_db": -10.5,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -39.7,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.12,
+        "pitch": [
+         [
+          0.0,
+          309.54580164805753,
+          "exp"
+         ],
+         [
+          0.05,
+          177.7392022366266
+         ]
+        ],
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.005,
+          1.0,
+          "db"
+         ],
+         [
+          0.12,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.38183158717749777
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 4,
+         "hardness": 0.38,
+         "detune_cents": 6
+        },
+        "length": 0.09,
+        "pitch": 469.3113766922163,
+        "gain_db": -10.058158449273012,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.01,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.01,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 2100.0,
+         "q": 0.9
+        },
+        "gain_db": -21.12548473600917,
+        "start": 0.0
+       }
+      ],
+      "chain": {}
+     }
+    },
+    {
+     "n": 3,
+     "file": "master/pop_card_03.wav",
+     "seed": 6426087444806583911,
+     "drawn": {
+      "pitch_cents": 10.132441837514945,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.12126483128645282,
+       -0.8774639669804991,
+       -0.2532259158968777
+      ]
+     },
+     "gain_db": 3.4820988429116415,
+     "loudness_before_lufs": -17.923233512903447,
+     "true_peak_before_dbtp": 0.07403875264352093,
+     "limited_db": 5.056277648755453,
+     "frames": 5272,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.7,
+       "peak_s": 0.006
+      },
+      {
+       "source": "modal",
+       "peak_db": -11.3,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -35.2,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.12,
+        "pitch": [
+         [
+          0.0,
+          311.8196654611834,
+          "exp"
+         ],
+         [
+          0.05,
+          179.04484016803434
+         ]
+        ],
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.005,
+          1.0,
+          "db"
+         ],
+         [
+          0.12,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.12126483128645282
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 4,
+         "hardness": 0.38,
+         "detune_cents": 6
+        },
+        "length": 0.09,
+        "pitch": 472.7588476346974,
+        "gain_db": -10.8774639669805,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.01,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.01,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 2100.0,
+         "q": 0.9
+        },
+        "gain_db": -22.253225915896877,
+        "start": 0.0
+       }
+      ],
+      "chain": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "tick_mark",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -7.0,
+   "notes": "Tiny soft UI tick (<= 60 ms) for small markers and counters.",
+   "vary": {
+    "pitch_cents": 25.0,
+    "gain_db": 1.0
+   },
+   "level_measure": "brief",
+   "variants": [
+    {
+     "n": 1,
+     "file": "master/tick_mark_01.wav",
+     "seed": 7697097551788979598,
+     "drawn": {
+      "pitch_cents": 0.0,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gain_db": -2.9905052971556216,
+     "loudness_before_lufs": -21.06145146351499,
+     "true_peak_before_dbtp": 0.8562308924271901,
+     "limited_db": 0.0,
+     "frames": 2341,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.4,
+       "peak_s": 0.002
+      },
+      {
+       "source": "osc",
+       "peak_db": -7.4,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -34.6,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "triangle"
+        },
+        "length": 0.05,
+        "pitch": 1320,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.002,
+          1,
+          "db"
+         ],
+         [
+          0.05,
+          0
+         ]
+        ]
+       },
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.04,
+        "pitch": 660,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.002,
+          1,
+          "db"
+         ],
+         [
+          0.04,
+          0
+         ]
+        ],
+        "gain_db": -7
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.005,
+        "env": [
+         [
+          0,
+          1,
+          "db"
+         ],
+         [
+          0.005,
+          0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 4200,
+         "q": 1.2
+        },
+        "gain_db": -20
+       }
+      ],
+      "chain": {}
+     }
+    },
+    {
+     "n": 2,
+     "file": "master/tick_mark_02.wav",
+     "seed": 6064113053395447888,
+     "drawn": {
+      "pitch_cents": -8.290412770972965,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.4987299737611026,
+       -0.510286400972964,
+       0.046248515642329124
+      ]
+     },
+     "gain_db": -2.477494458313,
+     "loudness_before_lufs": -21.574462302357613,
+     "true_peak_before_dbtp": 0.4007900316296009,
+     "limited_db": 0.0,
+     "frames": 2351,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -1.1,
+       "peak_s": 0.002
+      },
+      {
+       "source": "osc",
+       "peak_db": -7.9,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -36.3,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "triangle"
+        },
+        "length": 0.05,
+        "pitch": 1313.693987086322,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.002,
+          1.0,
+          "db"
+         ],
+         [
+          0.05,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.4987299737611026
+       },
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.04,
+        "pitch": 656.846993543161,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.002,
+          1.0,
+          "db"
+         ],
+         [
+          0.04,
+          0.0
+         ]
+        ],
+        "gain_db": -7.510286400972964,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.005,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.005,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 4200.0,
+         "q": 1.2
+        },
+        "gain_db": -19.95375148435767,
+        "start": 0.0
+       }
+      ],
+      "chain": {}
+     }
+    },
+    {
+     "n": 3,
+     "file": "master/tick_mark_03.wav",
+     "seed": 2840428110530030469,
+     "drawn": {
+      "pitch_cents": -15.744770926702623,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.2823174577501546,
+       0.6519125618987056,
+       -0.14339136035808897
+      ]
+     },
+     "gain_db": -2.838019303077896,
+     "loudness_before_lufs": -21.213937457592717,
+     "true_peak_before_dbtp": 0.8945165394529702,
+     "limited_db": 0.0,
+     "frames": 2360,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.7,
+       "peak_s": 0.002
+      },
+      {
+       "source": "osc",
+       "peak_db": -6.7,
+       "peak_s": 0.002
+      },
+      {
+       "source": "noise",
+       "peak_db": -42.8,
+       "peak_s": 0.001
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "triangle"
+        },
+        "length": 0.05,
+        "pitch": 1308.0496359442457,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.002,
+          1.0,
+          "db"
+         ],
+         [
+          0.05,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.2823174577501546
+       },
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.04,
+        "pitch": 654.0248179721228,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.002,
+          1.0,
+          "db"
+         ],
+         [
+          0.04,
+          0.0
+         ]
+        ],
+        "gain_db": -6.348087438101294,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.005,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.005,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 4200.0,
+         "q": 1.2
+        },
+        "gain_db": -20.143391360358088,
+        "start": 0.0
+       }
+      ],
+      "chain": {}
+     }
+    }
+   ]
+  },
+  {
+   "id": "chime_draw",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -4.0,
+   "notes": "Draw-on chime (<= 0.65 s): two bell-like FM notes rising a fifth (A5 -> E6) for highlights, circles, stamps and reveals.",
+   "vary": {
+    "pitch_cents": 12.0,
+    "gain_db": 1.0
+   },
+   "level_measure": "brief",
+   "variants": [
+    {
+     "n": 1,
+     "file": "master/chime_draw_01.wav",
+     "seed": 14846133387091466385,
+     "drawn": {
+      "pitch_cents": 0.0,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.0,
+       0.0
+      ]
+     },
+     "gain_db": -13.481674524374242,
+     "loudness_before_lufs": -7.570282236296372,
+     "true_peak_before_dbtp": 0.45303519004639237,
+     "limited_db": 0.0,
+     "frames": 26636,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": -0.1,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -2.0,
+       "peak_s": 0.099
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0,
+           1.6,
+           "exp"
+          ],
+          [
+           0.35,
+           0.12
+          ]
+         ]
+        },
+        "start": 0,
+        "length": 0.42,
+        "pitch": 880,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.004,
+          1,
+          "db"
+         ],
+         [
+          0.42,
+          0
+         ]
+        ]
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0,
+           1.4,
+           "exp"
+          ],
+          [
+           0.42,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.095,
+        "length": 0.54,
+        "pitch": 1318.51,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.004,
+          1,
+          "db"
+         ],
+         [
+          0.54,
+          0
+         ]
+        ],
+        "gain_db": -2
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    },
+    {
+     "n": 2,
+     "file": "master/chime_draw_02.wav",
+     "seed": 17730182596564406812,
+     "drawn": {
+      "pitch_cents": 10.900405498445908,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.8370246680465374,
+       0.3585672872620045
+      ]
+     },
+     "gain_db": -14.074972849937403,
+     "loudness_before_lufs": -6.9769839107332094,
+     "true_peak_before_dbtp": 1.2931644891598486,
+     "limited_db": 0.0,
+     "frames": 26390,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": 0.8,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -1.7,
+       "peak_s": 0.099
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.6,
+           "exp"
+          ],
+          [
+           0.35,
+           0.12
+          ]
+         ]
+        },
+        "start": 0.0,
+        "length": 0.42,
+        "pitch": 885.5582424586197,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.42,
+          0.0
+         ]
+        ],
+        "gain_db": 0.8370246680465374
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.4,
+           "exp"
+          ],
+          [
+           0.42,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.095,
+        "length": 0.54,
+        "pitch": 1326.8379525728576,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.54,
+          0.0
+         ]
+        ],
+        "gain_db": -1.6414327127379955
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    },
+    {
+     "n": 3,
+     "file": "master/chime_draw_03.wav",
+     "seed": 15444824356511076553,
+     "drawn": {
+      "pitch_cents": -4.505193360137297,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.4593350251405579,
+       0.500668856735857
+      ]
+     },
+     "gain_db": -13.956797219911223,
+     "loudness_before_lufs": -7.095159540759391,
+     "true_peak_before_dbtp": 0.9065846013602259,
+     "limited_db": 0.0,
+     "frames": 26583,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": 0.4,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -1.5,
+       "peak_s": 0.099
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.6,
+           "exp"
+          ],
+          [
+           0.35,
+           0.12
+          ]
+         ]
+        },
+        "start": 0.0,
+        "length": 0.42,
+        "pitch": 877.7129515637018,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.42,
+          0.0
+         ]
+        ],
+        "gain_db": 0.4593350251405579
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.4,
+           "exp"
+          ],
+          [
+           0.42,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.095,
+        "length": 0.54,
+        "pitch": 1315.0832997343823,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.54,
+          0.0
+         ]
+        ],
+        "gain_db": -1.499331143264143
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "impact_hit",
+   "category": "impact",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": 0.0,
+   "notes": "Short soft-knock impact (<= 0.45 s) for big word beats: low thump, wooden knock body, felted noise and a tiny contact click.",
+   "vary": {
+    "pitch_cents": 25.0,
+    "time_pct": 5.0,
+    "gain_db": 1.0
+   },
+   "level_measure": "brief",
+   "variants": [
+    {
+     "n": 1,
+     "file": "master/impact_hit_01.wav",
+     "seed": 11095116101066337116,
+     "drawn": {
+      "pitch_cents": 0.0,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gain_db": -5.730437822860113,
+     "loudness_before_lufs": -11.3215189378105,
+     "true_peak_before_dbtp": 0.17712355920175213,
+     "limited_db": 0.0,
+     "frames": 18797,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.1,
+       "peak_s": 0.009
+      },
+      {
+       "source": "modal",
+       "peak_db": -7.0,
+       "peak_s": 0.004
+      },
+      {
+       "source": "noise",
+       "peak_db": -17.5,
+       "peak_s": 0.017
+      },
+      {
+       "source": "noise",
+       "peak_db": -41.4,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.42,
+        "pitch": [
+         [
+          0,
+          150,
+          "exp"
+         ],
+         [
+          0.11,
+          58
+         ]
+        ],
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.008,
+          1,
+          "db"
+         ],
+         [
+          0.42,
+          0
+         ]
+        ]
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 5,
+         "hardness": 0.45,
+         "detune_cents": 8
+        },
+        "length": 0.3,
+        "pitch": 175,
+        "gain_db": -7
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "pink"
+        },
+        "length": 0.3,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.006,
+          1,
+          "db"
+         ],
+         [
+          0.3,
+          0
+         ]
+        ],
+        "filter": {
+         "type": "lowpass",
+         "cutoff": 420,
+         "q": 0.7071
+        },
+        "gain_db": -8
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.008,
+        "env": [
+         [
+          0,
+          1,
+          "db"
+         ],
+         [
+          0.008,
+          0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 1600,
+         "q": 0.8
+        },
+        "gain_db": -24
+       }
+      ],
+      "chain": {
+       "eq": {
+        "low_cut_hz": 26
+       },
+       "saturation": {
+        "drive": 0.22,
+        "mix": 0.35
+       }
+      }
+     }
+    },
+    {
+     "n": 2,
+     "file": "master/impact_hit_02.wav",
+     "seed": 9406516413530409076,
+     "drawn": {
+      "pitch_cents": 22.95639329033627,
+      "time_pct": -0.25333163085049404,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.7521648622318668,
+       0.4486677649858508,
+       -0.8176806573342643,
+       0.4926237727871239
+      ]
+     },
+     "gain_db": -5.310874432530607,
+     "loudness_before_lufs": -11.741082328140006,
+     "true_peak_before_dbtp": -0.03266256320400343,
+     "limited_db": 0.0,
+     "frames": 18874,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -0.9,
+       "peak_s": 0.009
+      },
+      {
+       "source": "modal",
+       "peak_db": -6.6,
+       "peak_s": 0.004
+      },
+      {
+       "source": "noise",
+       "peak_db": -19.4,
+       "peak_s": 0.019
+      },
+      {
+       "source": "noise",
+       "peak_db": -43.6,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.4189360071504279,
+        "pitch": [
+         [
+          0.0,
+          152.00226572698605,
+          "exp"
+         ],
+         [
+          0.10972133520606446,
+          58.7742094144346
+         ]
+        ],
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.007979733469531961,
+          1.0,
+          "db"
+         ],
+         [
+          0.4189360071504279,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.7521648622318668
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 5,
+         "hardness": 0.45,
+         "detune_cents": 8
+        },
+        "length": 0.2992400051074485,
+        "pitch": 177.33597668148371,
+        "gain_db": -6.551332235014149,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "pink"
+        },
+        "length": 0.2992400051074485,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.00598480010214897,
+          1.0,
+          "db"
+         ],
+         [
+          0.2992400051074485,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "lowpass",
+         "cutoff": 420.0,
+         "q": 0.7071
+        },
+        "gain_db": -8.817680657334265,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.007979733469531961,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.007979733469531961,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 1600.0,
+         "q": 0.8
+        },
+        "gain_db": -23.507376227212877,
+        "start": 0.0
+       }
+      ],
+      "chain": {
+       "eq": {
+        "low_cut_hz": 26
+       },
+       "saturation": {
+        "drive": 0.22,
+        "mix": 0.35
+       }
+      }
+     }
+    },
+    {
+     "n": 3,
+     "file": "master/impact_hit_03.wav",
+     "seed": 7888802440907065162,
+     "drawn": {
+      "pitch_cents": -23.742689325317095,
+      "time_pct": 1.8742032615120896,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.8949367774192944,
+       0.7055846504517103,
+       -0.5584469212816103,
+       0.23215507528878
+      ]
+     },
+     "gain_db": -5.154810110761064,
+     "loudness_before_lufs": -11.89714664990955,
+     "true_peak_before_dbtp": -0.12021715141050925,
+     "limited_db": 0.0,
+     "frames": 19030,
+     "layers": [
+      {
+       "source": "osc",
+       "peak_db": -1.0,
+       "peak_s": 0.009
+      },
+      {
+       "source": "modal",
+       "peak_db": -6.3,
+       "peak_s": 0.004
+      },
+      {
+       "source": "noise",
+       "peak_db": -21.1,
+       "peak_s": 0.013
+      },
+      {
+       "source": "noise",
+       "peak_db": -46.3,
+       "peak_s": 0.0
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "osc",
+         "wave": "sine"
+        },
+        "length": 0.42787165369835073,
+        "pitch": [
+         [
+          0.0,
+          147.9568946473246,
+          "exp"
+         ],
+         [
+          0.11206162358766329,
+          57.20999926363218
+         ]
+        ],
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.008149936260920967,
+          1.0,
+          "db"
+         ],
+         [
+          0.42787165369835073,
+          0.0
+         ]
+        ],
+        "start": 0.0,
+        "gain_db": -0.8949367774192944
+       },
+       {
+        "source": {
+         "type": "modal",
+         "material": "wood",
+         "modes": 5,
+         "hardness": 0.45,
+         "detune_cents": 8
+        },
+        "length": 0.30562260978453626,
+        "pitch": 172.61637708854536,
+        "gain_db": -6.29441534954829,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "pink"
+        },
+        "length": 0.30562260978453626,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.006112452195690725,
+          1.0,
+          "db"
+         ],
+         [
+          0.30562260978453626,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "lowpass",
+         "cutoff": 420.0,
+         "q": 0.7071
+        },
+        "gain_db": -8.558446921281611,
+        "start": 0.0
+       },
+       {
+        "source": {
+         "type": "noise",
+         "color": "white"
+        },
+        "length": 0.008149936260920967,
+        "env": [
+         [
+          0.0,
+          1.0,
+          "db"
+         ],
+         [
+          0.008149936260920967,
+          0.0
+         ]
+        ],
+        "filter": {
+         "type": "bandpass",
+         "cutoff": 1600.0,
+         "q": 0.8
+        },
+        "gain_db": -23.76784492471122,
+        "start": 0.0
+       }
+      ],
+      "chain": {
+       "eq": {
+        "low_cut_hz": 26
+       },
+       "saturation": {
+        "drive": 0.22,
+        "mix": 0.35
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "settle_chime",
+   "category": "ui",
+   "use": "one_shot",
+   "channels": 1,
+   "trim_db": -5.0,
+   "notes": "Compact three-note settle chime (<= 0.7 s) for verdict/pill landings after a key line.",
+   "vary": {
+    "pitch_cents": 10.0,
+    "gain_db": 1.0
+   },
+   "level_measure": "brief",
+   "variants": [
+    {
+     "n": 1,
+     "file": "master/settle_chime_01.wav",
+     "seed": 18098354851225188553,
+     "drawn": {
+      "pitch_cents": 0.0,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "gain_db": -13.191744195997108,
+     "loudness_before_lufs": -8.860212564673505,
+     "true_peak_before_dbtp": -0.011170552893309208,
+     "limited_db": 0.0,
+     "frames": 28615,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": -0.1,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -3.0,
+       "peak_s": 0.089
+      },
+      {
+       "source": "fm",
+       "peak_db": -5.0,
+       "peak_s": 0.174
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 1.5,
+         "index": [
+          [
+           0,
+           1.2,
+           "exp"
+          ],
+          [
+           0.3,
+           0.1
+          ]
+         ]
+        },
+        "start": 0,
+        "length": 0.36,
+        "pitch": 659.25,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.004,
+          1,
+          "db"
+         ],
+         [
+          0.36,
+          0
+         ]
+        ]
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0,
+           1.1,
+           "exp"
+          ],
+          [
+           0.32,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.085,
+        "length": 0.4,
+        "pitch": 987.77,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.004,
+          1,
+          "db"
+         ],
+         [
+          0.4,
+          0
+         ]
+        ],
+        "gain_db": -3
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0,
+           1.0,
+           "exp"
+          ],
+          [
+           0.38,
+           0.08
+          ]
+         ]
+        },
+        "start": 0.17,
+        "length": 0.52,
+        "pitch": 1318.51,
+        "env": [
+         [
+          0,
+          0
+         ],
+         [
+          0.004,
+          1,
+          "db"
+         ],
+         [
+          0.52,
+          0
+         ]
+        ],
+        "gain_db": -5
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    },
+    {
+     "n": 2,
+     "file": "master/settle_chime_02.wav",
+     "seed": 5012202637564571025,
+     "drawn": {
+      "pitch_cents": -8.550654458483326,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       0.8002089397691807,
+       -0.9281786506682812,
+       0.7448625516749496
+      ]
+     },
+     "gain_db": -13.414131453420703,
+     "loudness_before_lufs": -8.63782530724991,
+     "true_peak_before_dbtp": 0.7822045090600528,
+     "limited_db": 0.0,
+     "frames": 28514,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": 0.7,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -4.0,
+       "peak_s": 0.089
+      },
+      {
+       "source": "fm",
+       "peak_db": -4.3,
+       "peak_s": 0.174
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 1.5,
+         "index": [
+          [
+           0.0,
+           1.2,
+           "exp"
+          ],
+          [
+           0.3,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.0,
+        "length": 0.36,
+        "pitch": 656.0019578990613,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.36,
+          0.0
+         ]
+        ],
+        "gain_db": 0.8002089397691807
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.1,
+           "exp"
+          ],
+          [
+           0.32,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.085,
+        "length": 0.4,
+        "pitch": 982.9033810450599,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.4,
+          0.0
+         ]
+        ],
+        "gain_db": -3.928178650668281
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.0,
+           "exp"
+          ],
+          [
+           0.38,
+           0.08
+          ]
+         ]
+        },
+        "start": 0.17,
+        "length": 0.52,
+        "pitch": 1312.0138665293762,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.52,
+          0.0
+         ]
+        ],
+        "gain_db": -4.25513744832505
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    },
+    {
+     "n": 3,
+     "file": "master/settle_chime_03.wav",
+     "seed": 10927266404925469774,
+     "drawn": {
+      "pitch_cents": -9.07143482108858,
+      "time_pct": 0.0,
+      "cutoff_cents": 0.0,
+      "gain_db": [
+       -0.5061041618077622,
+       0.49328163947232473,
+       0.776840944407019
+      ]
+     },
+     "gain_db": -13.337794018502453,
+     "loudness_before_lufs": -8.71416274216816,
+     "true_peak_before_dbtp": -0.5255490493273628,
+     "limited_db": 0.0,
+     "frames": 28923,
+     "layers": [
+      {
+       "source": "fm",
+       "peak_db": -0.6,
+       "peak_s": 0.004
+      },
+      {
+       "source": "fm",
+       "peak_db": -2.5,
+       "peak_s": 0.089
+      },
+      {
+       "source": "fm",
+       "peak_db": -4.2,
+       "peak_s": 0.174
+      }
+     ],
+     "spec": {
+      "layers": [
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 1.5,
+         "index": [
+          [
+           0.0,
+           1.2,
+           "exp"
+          ],
+          [
+           0.3,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.0,
+        "length": 0.36,
+        "pitch": 655.8046526538437,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.36,
+          0.0
+         ]
+        ],
+        "gain_db": -0.5061041618077622
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.1,
+           "exp"
+          ],
+          [
+           0.32,
+           0.1
+          ]
+         ]
+        },
+        "start": 0.085,
+        "length": 0.4,
+        "pitch": 982.6077538898555,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.4,
+          0.0
+         ]
+        ],
+        "gain_db": -2.5067183605276755
+       },
+       {
+        "source": {
+         "type": "fm",
+         "ratio": 2.0,
+         "index": [
+          [
+           0.0,
+           1.0,
+           "exp"
+          ],
+          [
+           0.38,
+           0.08
+          ]
+         ]
+        },
+        "start": 0.17,
+        "length": 0.52,
+        "pitch": 1311.619253046067,
+        "env": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.004,
+          1.0,
+          "db"
+         ],
+         [
+          0.52,
+          0.0
+         ]
+        ],
+        "gain_db": -4.223159055592981
+       }
+      ],
+      "chain": {
+       "room": {
+        "size": 0.7,
+        "decay": 0.22,
+        "mix": 0.05
+       },
+       "tilt": {
+        "db": -1.5
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
