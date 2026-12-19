@@ -1,0 +1,506 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX event schedule for @the_techprofessor Shorts (Redis vs. Postgres: Why Your Database Needs a Bodyguard / 47.567 s cut, 1427 frames). Signature sounds resolve from audio/sfx/pack/master (sfx-skill, 48 kHz/24-bit, level-matched); transitions resolve from audio/sfx/remotion (@remotion/sfx CC0 whoosh, -3 dBFS peak-normalized). `word` is the 0-based word index inside the beat narration (same indices as src/cues.ts + caption chunks) and `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to the beat start (negative = pre-beat lead-in). `gainDb` is the final trim on the normalized stem; `pan` is -1..1 constant-power. Transitions: whoosh on the six cuts into delay1..closing (-75 ms lead-in); no SFX at hook frame 0 and no whip (no phase-swap layout). Key-line protection: inside answer 30.65–33.36 s only the two soft chime_draw accents on 'truth' and 'speed'; inside closing 43.52–46.70 s only soft pops/ticks plus one soft chime_draw on 'database'.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "Postgres column + POSTGRES label enters on \"Postgres\""
+    },
+    {
+      "beat": "hook",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.0,
+      "note": "orange hero counter 0 -> 100 starts on \"100\""
+    },
+    {
+      "beat": "hook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "Redis column + REDIS label enters on \"Redis\""
+    },
+    {
+      "beat": "hook",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.0,
+      "note": "orange hero counter 0 -> 100,000 starts on \"100,000\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "vault tile + THE VAULT label enters on \"Every\""
+    },
+    {
+      "beat": "delay1",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "bodyguard tile + THE BODYGUARD label enters on \"bodyguard\""
+    },
+    {
+      "beat": "delay1",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "\"remembers\" role chip pops on \"remembers.\""
+    },
+    {
+      "beat": "delay1",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "\"handles the crowd\" role chip pops on \"handles\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "RDB snapshot row enters on \"RDB\""
+    },
+    {
+      "beat": "delay2",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red \"minutes\" loss value pops on \"minutes\""
+    },
+    {
+      "beat": "delay2",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "AOF everysec row enters on \"AOF\""
+    },
+    {
+      "beat": "delay2",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "everysec chip pops on \"everysec\""
+    },
+    {
+      "beat": "delay2",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red \"1 second\" loss value pops on \"second\""
+    },
+    {
+      "beat": "delay2",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "docs quote card enters on \"Redis's\""
+    },
+    {
+      "beat": "delay2",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "RDB + AOF chips pop on \"run\""
+    },
+    {
+      "beat": "delay2",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "green Postgres-level safety chip lands on \"safety\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "Redis node + hot key TTL ring enters on \"Redis\""
+    },
+    {
+      "beat": "rehook",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "Redis node flips offline red + TTL ring snaps on \"dies\""
+    },
+    {
+      "beat": "rehook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "request pills launch on \"request\""
+    },
+    {
+      "beat": "rehook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "Postgres vault node pulses as requests land on \"Postgres\""
+    },
+    {
+      "beat": "rehook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.0,
+      "note": "connection grid maxes 100/100 on \"once\""
+    },
+    {
+      "beat": "rehook",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -6.5,
+      "pan": 0.0,
+      "note": "red CACHE STAMPEDE label + shock ring slams on \"stampede\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "vault tile + \"Postgres · the vault\" enters on \"Postgres\""
+    },
+    {
+      "beat": "answer",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "bodyguard tile + \"Redis · bodyguard\" enters on \"Redis\""
+    },
+    {
+      "beat": "answer",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "flow legend row + green hot-read chips start on \"serving\""
+    },
+    {
+      "beat": "answer",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "microseconds badge pops on \"microseconds\""
+    },
+    {
+      "beat": "answer",
+      "word": 22,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "blue writes + misses legend/chips reach the vault on \"writes\""
+    },
+    {
+      "beat": "answer",
+      "word": 28,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": -0.1,
+      "note": "formula chip VAULT = TRUTH lights on \"truth\" (protected line)"
+    },
+    {
+      "beat": "answer",
+      "word": 32,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.1,
+      "note": "formula chip BODYGUARD = SPEED lights on \"speed\" (protected line)"
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "Redis allocation card enters on \"Sessions\""
+    },
+    {
+      "beat": "payoff",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "\"hot reads\" chip pops on \"reads\""
+    },
+    {
+      "beat": "payoff",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "Postgres allocation card enters on \"Orders\""
+    },
+    {
+      "beat": "payoff",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "\"money\" chip pops on \"money\""
+    },
+    {
+      "beat": "payoff",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "GUARD THE VAULT header enters on \"Protect\""
+    },
+    {
+      "beat": "payoff",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "TTL jitter fix card enters on \"Jitter\""
+    },
+    {
+      "beat": "payoff",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "staggered TTL chips pop on \"TTLs\""
+    },
+    {
+      "beat": "payoff",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "one-request rebuild card enters on \"Let\""
+    },
+    {
+      "beat": "payoff",
+      "word": 22,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "chosen request pill passes the lock gate on \"rebuild\""
+    },
+    {
+      "beat": "payoff",
+      "word": 25,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "fresh key chip pops on \"key\""
+    },
+    {
+      "beat": "payoff",
+      "word": 29,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "waiting request pills flip green checks on \"wait\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "\"What do you think?\" title line pops on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "question line enters on \"Is\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "vault + bodyguard tableau row enters on \"bodyguard\""
+    },
+    {
+      "beat": "closing",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.1,
+      "note": "\"real database?\" highlight pops on \"database\" (protected line)"
+    }
+  ]
+}

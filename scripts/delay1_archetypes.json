@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "note": "Canonical ordered Delay 1 archetype ids (House Style v3.8). Keep this order in sync with the Delay 1 Variety library in .claude/skills/tech-shorts-remotion/SKILL.md. The legacy myth-bust-wrong-stamp is intentionally last.",
+  "bootstrapRecent": ["myth-bust-wrong-stamp", "concrete-cameo"],
+  "archetypes": [
+    {"id": "hidden-price-tag", "name": "The Price Tag"},
+    {"id": "midnight-scenario", "name": "The 3 A.M. Scenario"},
+    {"id": "unfair-fight-reframe", "name": "The Unfair Fight"},
+    {"id": "wrong-fix-shift", "name": "The Wrong Fix"},
+    {"id": "consensus-gap", "name": "The Missing Condition"},
+    {"id": "incident-exhibit", "name": "The Incident Exhibit"},
+    {"id": "zoom-out-multiplier", "name": "The Zoom-Out"},
+    {"id": "metaphor-seed", "name": "The Analogy Seed"},
+    {"id": "concrete-cameo", "name": "One Real Cameo"},
+    {"id": "flip-the-risk", "name": "The What-If Flip"},
+    {"id": "myth-bust-wrong-stamp", "name": "Wrong Stamp (legacy)"}
+  ]
+}

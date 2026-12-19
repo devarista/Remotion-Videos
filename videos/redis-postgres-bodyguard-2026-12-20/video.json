@@ -1,0 +1,83 @@
+{
+  "slug": "redis-postgres-bodyguard-2026-12-20",
+  "title": "Redis vs. Postgres: Why Your Database Needs a Bodyguard",
+  "publishDate": "2026-12-20",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Answer: vault keeps the truth / bodyguard brings the speed",
+        "start": 30.65,
+        "end": 33.36
+      },
+      {
+        "name": "Closing: is Redis a bodyguard or a real database",
+        "start": 43.52,
+        "end": 46.7
+      }
+    ]
+  },
+  "stills": {
+    "frames": [
+      0,
+      6,
+      33,
+      90,
+      120,
+      160,
+      183,
+      210,
+      261,
+      306,
+      321,
+      340,
+      347,
+      390,
+      424,
+      446,
+      468,
+      493,
+      511,
+      531,
+      557,
+      565,
+      572,
+      588,
+      605,
+      610,
+      627,
+      662,
+      686,
+      690,
+      711,
+      747,
+      785,
+      803,
+      824,
+      886,
+      898,
+      920,
+      937,
+      990,
+      1015,
+      1019,
+      1046,
+      1096,
+      1114,
+      1141,
+      1172,
+      1184,
+      1212,
+      1223,
+      1236,
+      1257,
+      1280,
+      1302,
+      1306,
+      1334,
+      1349,
+      1376,
+      1383,
+      1426
+    ]
+  }
+}

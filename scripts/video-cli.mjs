@@ -72,7 +72,7 @@ function main() {
     const gateStatus = gate(['require', slug]);
     if (gateStatus !== 0) process.exit(gateStatus);
     mkdirSync(path.join(root, 'videos', slug, 'out'), {recursive: true});
-    const out = `videos/${slug}/out/thumbnail_tiktok.png`;
+    const out = `videos/${slug}/out/thumbnail.png`;
     const code = remotion(['still', 'src/index.ts', `${slug}-thumbnail`, out, ...extra]);
     if (code === 0) console.log(`Rendered ${out}`);
     process.exit(code);

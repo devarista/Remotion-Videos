@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "redis-postgres-bodyguard-2026-12-20",
+  "status": "approved",
+  "narration": {
+    "hook": "Postgres defaults to 100 connections. One Redis handles over 100,000 operations a second.",
+    "delay1": "Every vault needs a bodyguard at the door. The vault remembers. The bodyguard handles the crowd.",
+    "delay2": "RDB snapshots can lose minutes. AOF everysec can lose a second. Redis's docs say run both for Postgres-level safety.",
+    "rehook": "If Redis dies, every request hits Postgres at once. That's a stampede.",
+    "answer": "Postgres is the vault. Redis is the bodyguard at the door, serving hot reads from RAM in microseconds so Postgres only sees writes and misses. Vault keeps the truth. Bodyguard brings the speed.",
+    "payoff": "Sessions and hot reads go in Redis. Orders and money stay in Postgres. Protect the vault. Jitter your TTLs. Let one request rebuild a missing key while the rest wait.",
+    "closing": "What do you think? Is Redis a bodyguard, or a real database?"
+  },
+  "narrationSha256": "c83ad3aa9d1d5c8b8d93ee070fe806f2e89927c43d4a22b9008704dffe5c6535",
+  "note": "Workspace gate bound to videos/redis-postgres-bodyguard-2026-12-20. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal redis-postgres-bodyguard-2026-12-20`, then approve with --quote.",
+  "sealedAt": "2026-12-19T18:39:01+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-19T18:39:16+00:00",
+    "quote": "approve but one more thing. Rename the thumbnail to \"thumbnail\" only. set it as default for Youtube"
+  }
+}

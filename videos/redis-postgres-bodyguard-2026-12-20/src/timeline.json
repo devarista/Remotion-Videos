@@ -1,0 +1,877 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1427,
+  "totalDurationSec": 47.567,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Postgres defaults to 100 connections. One Redis handles over 100,000 operations a second.",
+      "startFrame": 0,
+      "durationInFrames": 181,
+      "startSec": 0.0,
+      "narrationSec": 5.7446
+    },
+    {
+      "id": "delay1",
+      "text": "Every vault needs a bodyguard at the door. The vault remembers. The bodyguard handles the crowd.",
+      "startFrame": 181,
+      "durationInFrames": 164,
+      "startSec": 6.0333,
+      "narrationSec": 5.192
+    },
+    {
+      "id": "delay2",
+      "text": "RDB snapshots can lose minutes. AOF everysec can lose a second. Redis's docs say run both for Postgres-level safety.",
+      "startFrame": 345,
+      "durationInFrames": 213,
+      "startSec": 11.5,
+      "narrationSec": 6.8225
+    },
+    {
+      "id": "rehook",
+      "text": "If Redis dies, every request hits Postgres at once. That's a stampede.",
+      "startFrame": 558,
+      "durationInFrames": 130,
+      "startSec": 18.6,
+      "narrationSec": 4.0425
+    },
+    {
+      "id": "answer",
+      "text": "Postgres is the vault. Redis is the bodyguard at the door, serving hot reads from RAM in microseconds so Postgres only sees writes and misses. Vault keeps the truth. Bodyguard brings the speed.",
+      "startFrame": 688,
+      "durationInFrames": 329,
+      "startSec": 22.9333,
+      "narrationSec": 10.605
+    },
+    {
+      "id": "payoff",
+      "text": "Sessions and hot reads go in Redis. Orders and money stay in Postgres. Protect the vault. Jitter your TTLs. Let one request rebuild a missing key while the rest wait.",
+      "startFrame": 1017,
+      "durationInFrames": 287,
+      "startSec": 33.9,
+      "narrationSec": 9.203
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Is Redis a bodyguard, or a real database?",
+      "startFrame": 1304,
+      "durationInFrames": 123,
+      "startSec": 43.4667,
+      "narrationSec": 3.4095
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Postgres",
+      "start": 0.06,
+      "end": 0.506
+    },
+    {
+      "segment": "hook",
+      "text": "defaults",
+      "start": 0.516,
+      "end": 0.886
+    },
+    {
+      "segment": "hook",
+      "text": "to",
+      "start": 0.897,
+      "end": 1.006
+    },
+    {
+      "segment": "hook",
+      "text": "100",
+      "start": 1.016,
+      "end": 1.473
+    },
+    {
+      "segment": "hook",
+      "text": "connections",
+      "start": 1.484,
+      "end": 2.06
+    },
+    {
+      "segment": "hook",
+      "text": "One",
+      "start": 2.53,
+      "end": 2.813
+    },
+    {
+      "segment": "hook",
+      "text": "Redis",
+      "start": 2.824,
+      "end": 3.063
+    },
+    {
+      "segment": "hook",
+      "text": "handles",
+      "start": 3.074,
+      "end": 3.432
+    },
+    {
+      "segment": "hook",
+      "text": "over",
+      "start": 3.443,
+      "end": 3.682
+    },
+    {
+      "segment": "hook",
+      "text": "100,000",
+      "start": 3.693,
+      "end": 4.541
+    },
+    {
+      "segment": "hook",
+      "text": "operations",
+      "start": 4.552,
+      "end": 5.095
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 5.106,
+      "end": 5.139
+    },
+    {
+      "segment": "hook",
+      "text": "second",
+      "start": 5.15,
+      "end": 5.563
+    },
+    {
+      "segment": "delay1",
+      "text": "Every",
+      "start": 6.093,
+      "end": 6.376
+    },
+    {
+      "segment": "delay1",
+      "text": "vault",
+      "start": 6.387,
+      "end": 6.615
+    },
+    {
+      "segment": "delay1",
+      "text": "needs",
+      "start": 6.626,
+      "end": 6.822
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 6.832,
+      "end": 6.876
+    },
+    {
+      "segment": "delay1",
+      "text": "bodyguard",
+      "start": 6.887,
+      "end": 7.409
+    },
+    {
+      "segment": "delay1",
+      "text": "at",
+      "start": 7.419,
+      "end": 7.506
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 7.517,
+      "end": 7.582
+    },
+    {
+      "segment": "delay1",
+      "text": "door",
+      "start": 7.593,
+      "end": 7.909
+    },
+    {
+      "segment": "delay1",
+      "text": "The",
+      "start": 8.217,
+      "end": 8.38
+    },
+    {
+      "segment": "delay1",
+      "text": "vault",
+      "start": 8.391,
+      "end": 8.609
+    },
+    {
+      "segment": "delay1",
+      "text": "remembers",
+      "start": 8.619,
+      "end": 9.141
+    },
+    {
+      "segment": "delay1",
+      "text": "The",
+      "start": 9.456,
+      "end": 9.609
+    },
+    {
+      "segment": "delay1",
+      "text": "bodyguard",
+      "start": 9.619,
+      "end": 10.13
+    },
+    {
+      "segment": "delay1",
+      "text": "handles",
+      "start": 10.141,
+      "end": 10.532
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 10.543,
+      "end": 10.609
+    },
+    {
+      "segment": "delay1",
+      "text": "crowd",
+      "start": 10.619,
+      "end": 11.043
+    },
+    {
+      "segment": "delay2",
+      "text": "RDB",
+      "start": 11.56,
+      "end": 12.049
+    },
+    {
+      "segment": "delay2",
+      "text": "snapshots",
+      "start": 12.06,
+      "end": 12.647
+    },
+    {
+      "segment": "delay2",
+      "text": "can",
+      "start": 12.658,
+      "end": 12.799
+    },
+    {
+      "segment": "delay2",
+      "text": "lose",
+      "start": 12.81,
+      "end": 12.995
+    },
+    {
+      "segment": "delay2",
+      "text": "minutes",
+      "start": 13.006,
+      "end": 13.408
+    },
+    {
+      "segment": "delay2",
+      "text": "AOF",
+      "start": 13.716,
+      "end": 14.108
+    },
+    {
+      "segment": "delay2",
+      "text": "everysec",
+      "start": 14.13,
+      "end": 14.521
+    },
+    {
+      "segment": "delay2",
+      "text": "can",
+      "start": 14.532,
+      "end": 14.651
+    },
+    {
+      "segment": "delay2",
+      "text": "lose",
+      "start": 14.662,
+      "end": 14.814
+    },
+    {
+      "segment": "delay2",
+      "text": "a",
+      "start": 14.825,
+      "end": 14.858
+    },
+    {
+      "segment": "delay2",
+      "text": "second",
+      "start": 14.869,
+      "end": 15.282
+    },
+    {
+      "segment": "delay2",
+      "text": "Redis's",
+      "start": 15.597,
+      "end": 15.956
+    },
+    {
+      "segment": "delay2",
+      "text": "docs",
+      "start": 15.966,
+      "end": 16.238
+    },
+    {
+      "segment": "delay2",
+      "text": "say",
+      "start": 16.249,
+      "end": 16.412
+    },
+    {
+      "segment": "delay2",
+      "text": "run",
+      "start": 16.423,
+      "end": 16.63
+    },
+    {
+      "segment": "delay2",
+      "text": "both",
+      "start": 16.64,
+      "end": 16.89
+    },
+    {
+      "segment": "delay2",
+      "text": "for",
+      "start": 16.901,
+      "end": 17.021
+    },
+    {
+      "segment": "delay2",
+      "text": "Postgres-level",
+      "start": 17.032,
+      "end": 17.706
+    },
+    {
+      "segment": "delay2",
+      "text": "safety",
+      "start": 17.716,
+      "end": 18.14
+    },
+    {
+      "segment": "rehook",
+      "text": "If",
+      "start": 18.66,
+      "end": 18.823
+    },
+    {
+      "segment": "rehook",
+      "text": "Redis",
+      "start": 18.834,
+      "end": 19.062
+    },
+    {
+      "segment": "rehook",
+      "text": "dies",
+      "start": 19.073,
+      "end": 19.41
+    },
+    {
+      "segment": "rehook",
+      "text": "every",
+      "start": 19.606,
+      "end": 19.78
+    },
+    {
+      "segment": "rehook",
+      "text": "request",
+      "start": 19.79,
+      "end": 20.171
+    },
+    {
+      "segment": "rehook",
+      "text": "hits",
+      "start": 20.182,
+      "end": 20.334
+    },
+    {
+      "segment": "rehook",
+      "text": "Postgres",
+      "start": 20.345,
+      "end": 20.791
+    },
+    {
+      "segment": "rehook",
+      "text": "at",
+      "start": 20.801,
+      "end": 20.877
+    },
+    {
+      "segment": "rehook",
+      "text": "once",
+      "start": 20.888,
+      "end": 21.236
+    },
+    {
+      "segment": "rehook",
+      "text": "That's",
+      "start": 21.656,
+      "end": 21.874
+    },
+    {
+      "segment": "rehook",
+      "text": "a",
+      "start": 21.884,
+      "end": 21.928
+    },
+    {
+      "segment": "rehook",
+      "text": "stampede",
+      "start": 21.939,
+      "end": 22.46
+    },
+    {
+      "segment": "answer",
+      "text": "Postgres",
+      "start": 22.993,
+      "end": 23.493
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 23.515,
+      "end": 23.602
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 23.613,
+      "end": 23.689
+    },
+    {
+      "segment": "answer",
+      "text": "vault",
+      "start": 23.7,
+      "end": 24.004
+    },
+    {
+      "segment": "answer",
+      "text": "Redis",
+      "start": 24.313,
+      "end": 24.715
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 24.726,
+      "end": 24.813
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 24.824,
+      "end": 24.9
+    },
+    {
+      "segment": "answer",
+      "text": "bodyguard",
+      "start": 24.911,
+      "end": 25.4
+    },
+    {
+      "segment": "answer",
+      "text": "at",
+      "start": 25.411,
+      "end": 25.498
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 25.509,
+      "end": 25.596
+    },
+    {
+      "segment": "answer",
+      "text": "door",
+      "start": 25.606,
+      "end": 25.911
+    },
+    {
+      "segment": "answer",
+      "text": "serving",
+      "start": 26.172,
+      "end": 26.443
+    },
+    {
+      "segment": "answer",
+      "text": "hot",
+      "start": 26.454,
+      "end": 26.748
+    },
+    {
+      "segment": "answer",
+      "text": "reads",
+      "start": 26.759,
+      "end": 26.965
+    },
+    {
+      "segment": "answer",
+      "text": "from",
+      "start": 26.976,
+      "end": 27.139
+    },
+    {
+      "segment": "answer",
+      "text": "RAM",
+      "start": 27.15,
+      "end": 27.389
+    },
+    {
+      "segment": "answer",
+      "text": "in",
+      "start": 27.4,
+      "end": 27.465
+    },
+    {
+      "segment": "answer",
+      "text": "microseconds",
+      "start": 27.476,
+      "end": 28.182
+    },
+    {
+      "segment": "answer",
+      "text": "so",
+      "start": 28.237,
+      "end": 28.367
+    },
+    {
+      "segment": "answer",
+      "text": "Postgres",
+      "start": 28.378,
+      "end": 28.943
+    },
+    {
+      "segment": "answer",
+      "text": "only",
+      "start": 28.965,
+      "end": 29.193
+    },
+    {
+      "segment": "answer",
+      "text": "sees",
+      "start": 29.204,
+      "end": 29.519
+    },
+    {
+      "segment": "answer",
+      "text": "writes",
+      "start": 29.53,
+      "end": 29.824
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 29.835,
+      "end": 29.911
+    },
+    {
+      "segment": "answer",
+      "text": "misses",
+      "start": 29.922,
+      "end": 30.335
+    },
+    {
+      "segment": "answer",
+      "text": "Vault",
+      "start": 30.65,
+      "end": 30.911
+    },
+    {
+      "segment": "answer",
+      "text": "keeps",
+      "start": 30.922,
+      "end": 31.128
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 31.139,
+      "end": 31.215
+    },
+    {
+      "segment": "answer",
+      "text": "truth",
+      "start": 31.226,
+      "end": 31.65
+    },
+    {
+      "segment": "answer",
+      "text": "Bodyguard",
+      "start": 31.965,
+      "end": 32.574
+    },
+    {
+      "segment": "answer",
+      "text": "brings",
+      "start": 32.661,
+      "end": 32.911
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 32.922,
+      "end": 32.987
+    },
+    {
+      "segment": "answer",
+      "text": "speed",
+      "start": 32.998,
+      "end": 33.356
+    },
+    {
+      "segment": "payoff",
+      "text": "Sessions",
+      "start": 33.96,
+      "end": 34.471
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 34.482,
+      "end": 34.558
+    },
+    {
+      "segment": "payoff",
+      "text": "hot",
+      "start": 34.569,
+      "end": 34.862
+    },
+    {
+      "segment": "payoff",
+      "text": "reads",
+      "start": 34.873,
+      "end": 35.09
+    },
+    {
+      "segment": "payoff",
+      "text": "go",
+      "start": 35.101,
+      "end": 35.264
+    },
+    {
+      "segment": "payoff",
+      "text": "in",
+      "start": 35.275,
+      "end": 35.351
+    },
+    {
+      "segment": "payoff",
+      "text": "Redis",
+      "start": 35.362,
+      "end": 35.764
+    },
+    {
+      "segment": "payoff",
+      "text": "Orders",
+      "start": 36.073,
+      "end": 36.464
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 36.475,
+      "end": 36.529
+    },
+    {
+      "segment": "payoff",
+      "text": "money",
+      "start": 36.54,
+      "end": 36.779
+    },
+    {
+      "segment": "payoff",
+      "text": "stay",
+      "start": 36.79,
+      "end": 37.019
+    },
+    {
+      "segment": "payoff",
+      "text": "in",
+      "start": 37.03,
+      "end": 37.117
+    },
+    {
+      "segment": "payoff",
+      "text": "Postgres",
+      "start": 37.127,
+      "end": 37.703
+    },
+    {
+      "segment": "payoff",
+      "text": "Protect",
+      "start": 38.019,
+      "end": 38.356
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 38.367,
+      "end": 38.432
+    },
+    {
+      "segment": "payoff",
+      "text": "vault",
+      "start": 38.443,
+      "end": 38.747
+    },
+    {
+      "segment": "payoff",
+      "text": "Jitter",
+      "start": 39.062,
+      "end": 39.334
+    },
+    {
+      "segment": "payoff",
+      "text": "your",
+      "start": 39.345,
+      "end": 39.443
+    },
+    {
+      "segment": "payoff",
+      "text": "TTLs",
+      "start": 39.453,
+      "end": 40.095
+    },
+    {
+      "segment": "payoff",
+      "text": "Let",
+      "start": 40.41,
+      "end": 40.616
+    },
+    {
+      "segment": "payoff",
+      "text": "one",
+      "start": 40.627,
+      "end": 40.758
+    },
+    {
+      "segment": "payoff",
+      "text": "request",
+      "start": 40.769,
+      "end": 41.171
+    },
+    {
+      "segment": "payoff",
+      "text": "rebuild",
+      "start": 41.203,
+      "end": 41.53
+    },
+    {
+      "segment": "payoff",
+      "text": "a",
+      "start": 41.54,
+      "end": 41.562
+    },
+    {
+      "segment": "payoff",
+      "text": "missing",
+      "start": 41.573,
+      "end": 41.888
+    },
+    {
+      "segment": "payoff",
+      "text": "key",
+      "start": 41.899,
+      "end": 42.182
+    },
+    {
+      "segment": "payoff",
+      "text": "while",
+      "start": 42.193,
+      "end": 42.334
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 42.345,
+      "end": 42.41
+    },
+    {
+      "segment": "payoff",
+      "text": "rest",
+      "start": 42.421,
+      "end": 42.671
+    },
+    {
+      "segment": "payoff",
+      "text": "wait",
+      "start": 42.682,
+      "end": 42.921
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 43.527,
+      "end": 43.657
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 43.668,
+      "end": 43.701
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 43.711,
+      "end": 43.788
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 43.798,
+      "end": 44.168
+    },
+    {
+      "segment": "closing",
+      "text": "Is",
+      "start": 44.477,
+      "end": 44.661
+    },
+    {
+      "segment": "closing",
+      "text": "Redis",
+      "start": 44.672,
+      "end": 44.911
+    },
+    {
+      "segment": "closing",
+      "text": "a",
+      "start": 44.922,
+      "end": 44.966
+    },
+    {
+      "segment": "closing",
+      "text": "bodyguard",
+      "start": 44.977,
+      "end": 45.509
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 45.738,
+      "end": 45.803
+    },
+    {
+      "segment": "closing",
+      "text": "a",
+      "start": 45.814,
+      "end": 45.868
+    },
+    {
+      "segment": "closing",
+      "text": "real",
+      "start": 45.879,
+      "end": 46.096
+    },
+    {
+      "segment": "closing",
+      "text": "database",
+      "start": 46.107,
+      "end": 46.694
+    }
+  ]
+}
