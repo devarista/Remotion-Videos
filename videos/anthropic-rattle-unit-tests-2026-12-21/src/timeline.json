@@ -1,0 +1,835 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1463,
+  "totalDurationSec": 48.767,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Anthropic just built a language to kill unit tests.",
+      "startFrame": 0,
+      "durationInFrames": 87,
+      "startSec": 0.0,
+      "narrationSec": 2.6008
+    },
+    {
+      "id": "delay1",
+      "text": "Everyone says write more tests. Nobody mentions the inputs you didn't test.",
+      "startFrame": 87,
+      "durationInFrames": 125,
+      "startSec": 2.9,
+      "narrationSec": 3.886
+    },
+    {
+      "id": "delay2",
+      "text": "Anthropic's Rattle adds requires and ensures contracts to functions, then proves the compiled x86-64 code meets them. Its verified zlib decompresses whole files about 1.5 times faster than libdeflate in preliminary benchmarks.",
+      "startFrame": 212,
+      "durationInFrames": 425,
+      "startSec": 7.0667,
+      "narrationSec": 13.8751
+    },
+    {
+      "id": "rehook",
+      "text": "The next day, a researcher reported three bugs in Rattle's verified parser.",
+      "startFrame": 637,
+      "durationInFrames": 130,
+      "startSec": 21.2333,
+      "narrationSec": 4.0465
+    },
+    {
+      "id": "answer",
+      "text": "The parser matched its grammar. The grammar was wrong. Imagine an inspector checking every beam against the blueprint. Tests spot-check rooms. Rattle proves every input meets the contract.",
+      "startFrame": 767,
+      "durationInFrames": 318,
+      "startSec": 25.5667,
+      "narrationSec": 10.2415
+    },
+    {
+      "id": "payoff",
+      "text": "Rattle doesn't kill unit tests. It's an unmaintained research preview, not security audited. It proves code matches the blueprint, not that the blueprint is right.",
+      "startFrame": 1085,
+      "durationInFrames": 270,
+      "startSec": 36.1667,
+      "narrationSec": 8.6495
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Proofs over tests, or too early?",
+      "startFrame": 1355,
+      "durationInFrames": 108,
+      "startSec": 45.1667,
+      "narrationSec": 2.9202
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Anthropic",
+      "start": 0.06,
+      "end": 0.571
+    },
+    {
+      "segment": "hook",
+      "text": "just",
+      "start": 0.593,
+      "end": 0.777
+    },
+    {
+      "segment": "hook",
+      "text": "built",
+      "start": 0.788,
+      "end": 0.951
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 0.962,
+      "end": 0.995
+    },
+    {
+      "segment": "hook",
+      "text": "language",
+      "start": 1.006,
+      "end": 1.419
+    },
+    {
+      "segment": "hook",
+      "text": "to",
+      "start": 1.43,
+      "end": 1.506
+    },
+    {
+      "segment": "hook",
+      "text": "kill",
+      "start": 1.516,
+      "end": 1.745
+    },
+    {
+      "segment": "hook",
+      "text": "unit",
+      "start": 1.756,
+      "end": 1.984
+    },
+    {
+      "segment": "hook",
+      "text": "tests",
+      "start": 1.995,
+      "end": 2.419
+    },
+    {
+      "segment": "delay1",
+      "text": "Everyone",
+      "start": 2.96,
+      "end": 3.33
+    },
+    {
+      "segment": "delay1",
+      "text": "says",
+      "start": 3.34,
+      "end": 3.547
+    },
+    {
+      "segment": "delay1",
+      "text": "write",
+      "start": 3.558,
+      "end": 3.743
+    },
+    {
+      "segment": "delay1",
+      "text": "more",
+      "start": 3.753,
+      "end": 3.873
+    },
+    {
+      "segment": "delay1",
+      "text": "tests",
+      "start": 3.884,
+      "end": 4.319
+    },
+    {
+      "segment": "delay1",
+      "text": "Nobody",
+      "start": 4.789,
+      "end": 5.137
+    },
+    {
+      "segment": "delay1",
+      "text": "mentions",
+      "start": 5.147,
+      "end": 5.484
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 5.495,
+      "end": 5.582
+    },
+    {
+      "segment": "delay1",
+      "text": "inputs",
+      "start": 5.593,
+      "end": 5.941
+    },
+    {
+      "segment": "delay1",
+      "text": "you",
+      "start": 5.952,
+      "end": 6.017
+    },
+    {
+      "segment": "delay1",
+      "text": "didn't",
+      "start": 6.028,
+      "end": 6.256
+    },
+    {
+      "segment": "delay1",
+      "text": "test",
+      "start": 6.267,
+      "end": 6.604
+    },
+    {
+      "segment": "delay2",
+      "text": "Anthropic's",
+      "start": 7.127,
+      "end": 7.714
+    },
+    {
+      "segment": "delay2",
+      "text": "Rattle",
+      "start": 7.724,
+      "end": 8.029
+    },
+    {
+      "segment": "delay2",
+      "text": "adds",
+      "start": 8.04,
+      "end": 8.203
+    },
+    {
+      "segment": "delay2",
+      "text": "requires",
+      "start": 8.214,
+      "end": 8.779
+    },
+    {
+      "segment": "delay2",
+      "text": "and",
+      "start": 8.801,
+      "end": 8.92
+    },
+    {
+      "segment": "delay2",
+      "text": "ensures",
+      "start": 8.931,
+      "end": 9.311
+    },
+    {
+      "segment": "delay2",
+      "text": "contracts",
+      "start": 9.322,
+      "end": 9.877
+    },
+    {
+      "segment": "delay2",
+      "text": "to",
+      "start": 9.888,
+      "end": 9.975
+    },
+    {
+      "segment": "delay2",
+      "text": "functions",
+      "start": 9.985,
+      "end": 10.485
+    },
+    {
+      "segment": "delay2",
+      "text": "then",
+      "start": 10.681,
+      "end": 10.801
+    },
+    {
+      "segment": "delay2",
+      "text": "proves",
+      "start": 10.811,
+      "end": 11.083
+    },
+    {
+      "segment": "delay2",
+      "text": "the",
+      "start": 11.094,
+      "end": 11.17
+    },
+    {
+      "segment": "delay2",
+      "text": "compiled",
+      "start": 11.181,
+      "end": 11.703
+    },
+    {
+      "segment": "delay2",
+      "text": "x86-64",
+      "start": 11.735,
+      "end": 13.442
+    },
+    {
+      "segment": "delay2",
+      "text": "code",
+      "start": 13.453,
+      "end": 13.801
+    },
+    {
+      "segment": "delay2",
+      "text": "meets",
+      "start": 13.833,
+      "end": 14.061
+    },
+    {
+      "segment": "delay2",
+      "text": "them",
+      "start": 14.072,
+      "end": 14.246
+    },
+    {
+      "segment": "delay2",
+      "text": "Its",
+      "start": 14.716,
+      "end": 14.923
+    },
+    {
+      "segment": "delay2",
+      "text": "verified",
+      "start": 14.934,
+      "end": 15.466
+    },
+    {
+      "segment": "delay2",
+      "text": "zlib",
+      "start": 15.477,
+      "end": 15.749
+    },
+    {
+      "segment": "delay2",
+      "text": "decompresses",
+      "start": 15.76,
+      "end": 16.39
+    },
+    {
+      "segment": "delay2",
+      "text": "whole",
+      "start": 16.401,
+      "end": 16.662
+    },
+    {
+      "segment": "delay2",
+      "text": "files",
+      "start": 16.673,
+      "end": 17.064
+    },
+    {
+      "segment": "delay2",
+      "text": "about",
+      "start": 17.075,
+      "end": 17.314
+    },
+    {
+      "segment": "delay2",
+      "text": "1.5",
+      "start": 17.325,
+      "end": 18.075
+    },
+    {
+      "segment": "delay2",
+      "text": "times",
+      "start": 18.086,
+      "end": 18.412
+    },
+    {
+      "segment": "delay2",
+      "text": "faster",
+      "start": 18.423,
+      "end": 18.825
+    },
+    {
+      "segment": "delay2",
+      "text": "than",
+      "start": 18.836,
+      "end": 18.999
+    },
+    {
+      "segment": "delay2",
+      "text": "libdeflate",
+      "start": 19.01,
+      "end": 19.521
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 19.531,
+      "end": 19.608
+    },
+    {
+      "segment": "delay2",
+      "text": "preliminary",
+      "start": 19.618,
+      "end": 20.129
+    },
+    {
+      "segment": "delay2",
+      "text": "benchmarks",
+      "start": 20.14,
+      "end": 20.76
+    },
+    {
+      "segment": "rehook",
+      "text": "The",
+      "start": 21.293,
+      "end": 21.424
+    },
+    {
+      "segment": "rehook",
+      "text": "next",
+      "start": 21.435,
+      "end": 21.641
+    },
+    {
+      "segment": "rehook",
+      "text": "day",
+      "start": 21.652,
+      "end": 21.935
+    },
+    {
+      "segment": "rehook",
+      "text": "a",
+      "start": 22.076,
+      "end": 22.109
+    },
+    {
+      "segment": "rehook",
+      "text": "researcher",
+      "start": 22.119,
+      "end": 22.587
+    },
+    {
+      "segment": "rehook",
+      "text": "reported",
+      "start": 22.598,
+      "end": 22.989
+    },
+    {
+      "segment": "rehook",
+      "text": "three",
+      "start": 23.0,
+      "end": 23.304
+    },
+    {
+      "segment": "rehook",
+      "text": "bugs",
+      "start": 23.315,
+      "end": 23.641
+    },
+    {
+      "segment": "rehook",
+      "text": "in",
+      "start": 23.652,
+      "end": 23.75
+    },
+    {
+      "segment": "rehook",
+      "text": "Rattle's",
+      "start": 23.761,
+      "end": 24.13
+    },
+    {
+      "segment": "rehook",
+      "text": "verified",
+      "start": 24.141,
+      "end": 24.63
+    },
+    {
+      "segment": "rehook",
+      "text": "parser",
+      "start": 24.641,
+      "end": 25.098
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 25.627,
+      "end": 25.79
+    },
+    {
+      "segment": "answer",
+      "text": "parser",
+      "start": 25.801,
+      "end": 26.159
+    },
+    {
+      "segment": "answer",
+      "text": "matched",
+      "start": 26.17,
+      "end": 26.442
+    },
+    {
+      "segment": "answer",
+      "text": "its",
+      "start": 26.453,
+      "end": 26.561
+    },
+    {
+      "segment": "answer",
+      "text": "grammar",
+      "start": 26.572,
+      "end": 26.953
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 27.423,
+      "end": 27.575
+    },
+    {
+      "segment": "answer",
+      "text": "grammar",
+      "start": 27.586,
+      "end": 27.847
+    },
+    {
+      "segment": "answer",
+      "text": "was",
+      "start": 27.858,
+      "end": 27.977
+    },
+    {
+      "segment": "answer",
+      "text": "wrong",
+      "start": 27.988,
+      "end": 28.325
+    },
+    {
+      "segment": "answer",
+      "text": "Imagine",
+      "start": 28.795,
+      "end": 29.251
+    },
+    {
+      "segment": "answer",
+      "text": "an",
+      "start": 29.262,
+      "end": 29.327
+    },
+    {
+      "segment": "answer",
+      "text": "inspector",
+      "start": 29.338,
+      "end": 29.773
+    },
+    {
+      "segment": "answer",
+      "text": "checking",
+      "start": 29.784,
+      "end": 30.121
+    },
+    {
+      "segment": "answer",
+      "text": "every",
+      "start": 30.143,
+      "end": 30.371
+    },
+    {
+      "segment": "answer",
+      "text": "beam",
+      "start": 30.382,
+      "end": 30.599
+    },
+    {
+      "segment": "answer",
+      "text": "against",
+      "start": 30.61,
+      "end": 30.849
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 30.86,
+      "end": 30.925
+    },
+    {
+      "segment": "answer",
+      "text": "blueprint",
+      "start": 30.936,
+      "end": 31.393
+    },
+    {
+      "segment": "answer",
+      "text": "Tests",
+      "start": 31.863,
+      "end": 32.2
+    },
+    {
+      "segment": "answer",
+      "text": "spot-check",
+      "start": 32.211,
+      "end": 32.667
+    },
+    {
+      "segment": "answer",
+      "text": "rooms",
+      "start": 32.678,
+      "end": 33.026
+    },
+    {
+      "segment": "answer",
+      "text": "Rattle",
+      "start": 33.496,
+      "end": 33.844
+    },
+    {
+      "segment": "answer",
+      "text": "proves",
+      "start": 33.854,
+      "end": 34.191
+    },
+    {
+      "segment": "answer",
+      "text": "every",
+      "start": 34.202,
+      "end": 34.452
+    },
+    {
+      "segment": "answer",
+      "text": "input",
+      "start": 34.463,
+      "end": 34.757
+    },
+    {
+      "segment": "answer",
+      "text": "meets",
+      "start": 34.768,
+      "end": 34.963
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 34.974,
+      "end": 35.05
+    },
+    {
+      "segment": "answer",
+      "text": "contract",
+      "start": 35.061,
+      "end": 35.626
+    },
+    {
+      "segment": "payoff",
+      "text": "Rattle",
+      "start": 36.227,
+      "end": 36.564
+    },
+    {
+      "segment": "payoff",
+      "text": "doesn't",
+      "start": 36.574,
+      "end": 36.814
+    },
+    {
+      "segment": "payoff",
+      "text": "kill",
+      "start": 36.824,
+      "end": 37.009
+    },
+    {
+      "segment": "payoff",
+      "text": "unit",
+      "start": 37.02,
+      "end": 37.216
+    },
+    {
+      "segment": "payoff",
+      "text": "tests",
+      "start": 37.227,
+      "end": 37.672
+    },
+    {
+      "segment": "payoff",
+      "text": "It's",
+      "start": 38.142,
+      "end": 38.327
+    },
+    {
+      "segment": "payoff",
+      "text": "an",
+      "start": 38.338,
+      "end": 38.403
+    },
+    {
+      "segment": "payoff",
+      "text": "unmaintained",
+      "start": 38.414,
+      "end": 38.958
+    },
+    {
+      "segment": "payoff",
+      "text": "research",
+      "start": 38.968,
+      "end": 39.381
+    },
+    {
+      "segment": "payoff",
+      "text": "preview",
+      "start": 39.392,
+      "end": 39.762
+    },
+    {
+      "segment": "payoff",
+      "text": "not",
+      "start": 40.077,
+      "end": 40.186
+    },
+    {
+      "segment": "payoff",
+      "text": "security",
+      "start": 40.197,
+      "end": 40.653
+    },
+    {
+      "segment": "payoff",
+      "text": "audited",
+      "start": 40.664,
+      "end": 41.001
+    },
+    {
+      "segment": "payoff",
+      "text": "It",
+      "start": 41.471,
+      "end": 41.623
+    },
+    {
+      "segment": "payoff",
+      "text": "proves",
+      "start": 41.634,
+      "end": 41.917
+    },
+    {
+      "segment": "payoff",
+      "text": "code",
+      "start": 41.928,
+      "end": 42.254
+    },
+    {
+      "segment": "payoff",
+      "text": "matches",
+      "start": 42.264,
+      "end": 42.58
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 42.591,
+      "end": 42.667
+    },
+    {
+      "segment": "payoff",
+      "text": "blueprint",
+      "start": 42.678,
+      "end": 43.145
+    },
+    {
+      "segment": "payoff",
+      "text": "not",
+      "start": 43.428,
+      "end": 43.591
+    },
+    {
+      "segment": "payoff",
+      "text": "that",
+      "start": 43.601,
+      "end": 43.71
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 43.721,
+      "end": 43.797
+    },
+    {
+      "segment": "payoff",
+      "text": "blueprint",
+      "start": 43.808,
+      "end": 44.21
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 44.221,
+      "end": 44.33
+    },
+    {
+      "segment": "payoff",
+      "text": "right",
+      "start": 44.341,
+      "end": 44.634
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 45.227,
+      "end": 45.357
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 45.368,
+      "end": 45.401
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 45.411,
+      "end": 45.488
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 45.498,
+      "end": 45.868
+    },
+    {
+      "segment": "closing",
+      "text": "Proofs",
+      "start": 46.177,
+      "end": 46.503
+    },
+    {
+      "segment": "closing",
+      "text": "over",
+      "start": 46.514,
+      "end": 46.655
+    },
+    {
+      "segment": "closing",
+      "text": "tests",
+      "start": 46.666,
+      "end": 47.057
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 47.242,
+      "end": 47.329
+    },
+    {
+      "segment": "closing",
+      "text": "too",
+      "start": 47.34,
+      "end": 47.557
+    },
+    {
+      "segment": "closing",
+      "text": "early",
+      "start": 47.568,
+      "end": 47.905
+    }
+  ]
+}

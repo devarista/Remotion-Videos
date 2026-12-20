@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "anthropic-rattle-unit-tests-2026-12-21",
+  "status": "approved",
+  "narration": {
+    "hook": "Anthropic just built a language to kill unit tests.",
+    "delay1": "Everyone says write more tests. Nobody mentions the inputs you didn't test.",
+    "delay2": "Anthropic's Rattle adds requires and ensures contracts to functions, then proves the compiled x86-64 code meets them. Its verified zlib decompresses whole files about 1.5 times faster than libdeflate in preliminary benchmarks.",
+    "rehook": "The next day, a researcher reported three bugs in Rattle's verified parser.",
+    "answer": "The parser matched its grammar. The grammar was wrong. Imagine an inspector checking every beam against the blueprint. Tests spot-check rooms. Rattle proves every input meets the contract.",
+    "payoff": "Rattle doesn't kill unit tests. It's an unmaintained research preview, not security audited. It proves code matches the blueprint, not that the blueprint is right.",
+    "closing": "What do you think? Proofs over tests, or too early?"
+  },
+  "narrationSha256": "8e5f57963f58e55526f0745bc08bae5c19040abdc6024810443b48797cbc09ae",
+  "note": "Workspace gate bound to videos/anthropic-rattle-unit-tests-2026-12-21. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal anthropic-rattle-unit-tests-2026-12-21`, then approve with --quote.",
+  "sealedAt": "2026-12-20T03:11:58+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-20T03:15:04+00:00",
+    "quote": "Good, proceed"
+  }
+}

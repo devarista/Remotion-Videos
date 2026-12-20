@@ -1,0 +1,526 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for anthropic-rattle-unit-tests-2026-12-21 (48.767 s cut, 1463 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word index inside the beat narration (same indices as src/cues.ts + caption chunks) and `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Key-line protection: inside answer 31.86-35.65 s there are no SFX cues at all (only VO + the visual green cascade); inside closing 45.17-48.77 s only the three soft pops and one settle_chime placed after narration ends (word 9 +700 ms). No SFX at hook frame 0, no whip.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "unit_tests card enters on \"built\""
+    },
+    {
+      "beat": "hook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "requires/ensures contract card enters on \"language\""
+    },
+    {
+      "beat": "hook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -5.5,
+      "pan": 0.0,
+      "note": "green 'for all inputs' proof seal lands on \"tests\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "bubble 1 enters on \"Everyone\""
+    },
+    {
+      "beat": "delay1",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "bubble 2 enters on \"write\""
+    },
+    {
+      "beat": "delay1",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "bubble 3 enters on \"more\""
+    },
+    {
+      "beat": "delay1",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "bubbles dim + dashed slot enters on \"Nobody\""
+    },
+    {
+      "beat": "delay1",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "? pops + 'the missing condition' tag on \"inputs\""
+    },
+    {
+      "beat": "delay1",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red underline draws on \"didn't\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "date/AnTT kicker row enters on \"Rattle\""
+    },
+    {
+      "beat": "delay2",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "contract card enters on \"requires\""
+    },
+    {
+      "beat": "delay2",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "ensures line highlights on \"ensures\""
+    },
+    {
+      "beat": "delay2",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "AnTT chip pops on \"contracts\""
+    },
+    {
+      "beat": "delay2",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "MIR -> x86-64 proof chain enters on \"proves\""
+    },
+    {
+      "beat": "delay2",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "x86-64 node highlights on \"x86-64\""
+    },
+    {
+      "beat": "delay2",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "green PROVED seal lands on \"meets\""
+    },
+    {
+      "beat": "delay2",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "model-caveat chip enters on \"them\""
+    },
+    {
+      "beat": "delay2",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "Phase B header enters / benchmark phase swap on \"Its\""
+    },
+    {
+      "beat": "delay2",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "zlib chart block grows on \"zlib\""
+    },
+    {
+      "beat": "delay2",
+      "word": 21,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "zlib bar starts on \"whole\""
+    },
+    {
+      "beat": "delay2",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -5.5,
+      "pan": 0.0,
+      "note": "orange ~1.5x hero count-up on \"1.5\""
+    },
+    {
+      "beat": "delay2",
+      "word": 28,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.15,
+      "note": "libdeflate baseline bar pops on \"libdeflate\""
+    },
+    {
+      "beat": "delay2",
+      "word": 30,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "preliminary benchmark chip pulses on \"preliminary\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "parser/grammar panels enter on \"researcher\""
+    },
+    {
+      "beat": "rehook",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "green MATCH check link appears on \"reported\""
+    },
+    {
+      "beat": "rehook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -5.5,
+      "pan": 0.0,
+      "note": "three red bug pins drop on \"three\""
+    },
+    {
+      "beat": "rehook",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "grammar rules turn red on \"bugs\""
+    },
+    {
+      "beat": "rehook",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "green 'proof still passes' tag pops on \"verified\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "Phase A parser/grammar pair enters on \"The\""
+    },
+    {
+      "beat": "answer",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "MATCH check pops on \"matched\""
+    },
+    {
+      "beat": "answer",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "grammar panel cracks red on \"wrong\""
+    },
+    {
+      "beat": "answer",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "blueprint sheet grows on \"Imagine\""
+    },
+    {
+      "beat": "answer",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "inspector scanner enters on \"inspector\""
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "unit tests still-standing banner enters on \"doesn't\""
+    },
+    {
+      "beat": "payoff",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "caveat row 1 enters / unmaintained chip on \"unmaintained\""
+    },
+    {
+      "beat": "payoff",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "research preview chip enters on \"research\""
+    },
+    {
+      "beat": "payoff",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.05,
+      "note": "caveat row 2 enters on \"not\""
+    },
+    {
+      "beat": "payoff",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "not security audited chip pops on \"audited\""
+    },
+    {
+      "beat": "payoff",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "payoff block enters on \"It\""
+    },
+    {
+      "beat": "payoff",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "green 'matches blueprint' check on \"matches\""
+    },
+    {
+      "beat": "payoff",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red 'not that the blueprint is right' line enters on \"not\""
+    },
+    {
+      "beat": "payoff",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "red underline lands on \"right\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "blueprint + question enters on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "PROOFS OVER TESTS? option enters on \"Proofs\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "TOO EARLY? option enters on \"or\""
+    },
+    {
+      "beat": "closing",
+      "word": 9,
+      "offsetMs": 700,
+      "sound": "settle_chime_01",
+      "stem": "signature",
+      "gainDb": -9.0,
+      "pan": 0.0,
+      "note": "settle chime after narration ends"
+    }
+  ]
+}
