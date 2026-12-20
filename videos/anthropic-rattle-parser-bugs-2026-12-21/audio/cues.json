@@ -124,13 +124,13 @@
     },
     {
       "beat": "delay2",
-      "word": 9,
+      "word": 8,
       "offsetMs": 0,
       "sound": "pop_card_03",
       "stem": "signature",
       "gainDb": -8.0,
       "pan": 0.1,
-      "note": "rejected code sample + ONE LETTER callout on second \"A\""
+      "note": "rejected code sample (panel A) enters on \"reader\""
     },
     {
       "beat": "delay2",
