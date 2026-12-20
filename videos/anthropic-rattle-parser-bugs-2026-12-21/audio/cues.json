@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for anthropic-rattle-parser-bugs-2026-12-21 (40.067 s cut, 1202 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word boundary index inside the beat's timeline words (same indices as src/cues.ts / timeline.json); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Hook quirk: timeline treats '2 days' as one boundary and 'Why' as index 13; the narration's caption token 14 'Why?' maps to timeline word 13. Key-line protection: inside answer 24.76-29.15 s there are no SFX events (formula animates silently); inside closing 37.33-40.05 s only three soft pop_card cues at -9.5 dB while narration speaks.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "proof seal tile enters on \"math\""
+    },
+    {
+      "beat": "hook",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.15,
+      "note": "Rattle code-reader tile enters on \"Anthropic's\""
+    },
+    {
+      "beat": "hook",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -5.5,
+      "pan": 0.0,
+      "note": "red crack + 3 bug chips on \"broke\""
+    },
+    {
+      "beat": "hook",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.15,
+      "note": "orange 2 DAYS stat on \"2 days\""
+    },
+    {
+      "beat": "hook",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "blue WHY? tag pops on timeline boundary for \"Why?\" (caption token 14)"
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "conveyor/lever + patch tray enter on \"fixes\""
+    },
+    {
+      "beat": "delay1",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "red rulebook-gaps pile + climbing meter on \"rulebook\""
+    },
+    {
+      "beat": "delay1",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "blue 'moved, not gone' tag pops on \"moves\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.15,
+      "note": "Modestas Valauskas nameplate/card enters on \"found\""
+    },
+    {
+      "beat": "delay2",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "three bug tabs enter on \"bugs\""
+    },
+    {
+      "beat": "delay2",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "rejected code sample + ONE LETTER callout on second \"A\""
+    },
+    {
+      "beat": "delay2",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "red ERROR row slams on \"caused\""
+    },
+    {
+      "beat": "delay2",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "accepted control sample + A NUMBER callout on \"The\""
+    },
+    {
+      "beat": "delay2",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "green WORKS check lands on \"worked\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "left 7-bug ledger + four new chips cascade on \"bugs\""
+    },
+    {
+      "beat": "rehook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "DEC 19 chip + 3->7 count roll on \"day\""
+    },
+    {
+      "beat": "rehook",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.05,
+      "note": "green 0 BAD CODE PASSED shield enters on \"None\""
+    },
+    {
+      "beat": "rehook",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "green check locks on \"pass\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "referee tile enters on \"Rattle's\""
+    },
+    {
+      "beat": "answer",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "rulebook tile enters on \"grammar\""
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff (starts 29.525 s, after protected formula window)"
+    },
+    {
+      "beat": "payoff",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "threat-model document card enters on \"documents\""
+    },
+    {
+      "beat": "payoff",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red gap highlight on \"everything\""
+    },
+    {
+      "beat": "payoff",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "creator quote card enters on \"One\""
+    },
+    {
+      "beat": "payoff",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "plain 'unsolved' tag pops on \"unsolved\""
+    },
+    {
+      "beat": "payoff",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "payoff strip enters on \"Someone\""
+    },
+    {
+      "beat": "payoff",
+      "word": 22,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "blue pencil underline + green correction check on \"rulebook\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "question card enters on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "question text enters on \"Who\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "doodle circle starts on \"rulebook\""
+    }
+  ]
+}

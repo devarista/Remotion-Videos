@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "anthropic-rattle-parser-bugs-2026-12-21",
+  "status": "approved",
+  "narration": {
+    "hook": "Before you trust math proofs, see how Anthropic's new language broke in 2 days. Why?",
+    "delay1": "Everyone fixes the code reader. The rulebook stays wrong; the problem moves.",
+    "delay2": "A developer found three bugs in Rattle's code reader. A harmless hint before one letter caused an error. The same hint before a number worked.",
+    "rehook": "Four more bugs appeared the next day. None let bad code pass.",
+    "answer": "Rattle's code reader is like a referee; its grammar is the rulebook. The proof shows the referee follows the rulebook, not that the rulebook matches what coders meant.",
+    "payoff": "Anthropic's own documents say the proof doesn't cover everything. One creator says that gap is still unsolved. Someone has to check the rulebook.",
+    "closing": "What do you think? Who checks the rulebook?"
+  },
+  "narrationSha256": "5be16d90e55550faa79d4db58c5c0e21f853b3eba98f1a05b848c937b0808579",
+  "note": "Workspace gate bound to videos/anthropic-rattle-parser-bugs-2026-12-21. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal anthropic-rattle-parser-bugs-2026-12-21`, then approve with --quote.",
+  "sealedAt": "2026-12-20T11:36:36+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-20T11:38:06+00:00",
+    "quote": "I like this, keep this formula. Approve and proceed"
+  }
+}

@@ -1,0 +1,799 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1202,
+  "totalDurationSec": 40.067,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Before you trust math proofs, see how Anthropic's new language broke in 2 days. Why?",
+      "startFrame": 0,
+      "durationInFrames": 149,
+      "startSec": 0.0,
+      "narrationSec": 4.6902
+    },
+    {
+      "id": "delay1",
+      "text": "Everyone fixes the code reader. The rulebook stays wrong; the problem moves.",
+      "startFrame": 149,
+      "durationInFrames": 138,
+      "startSec": 4.9667,
+      "narrationSec": 4.31
+    },
+    {
+      "id": "delay2",
+      "text": "A developer found three bugs in Rattle's code reader. A harmless hint before one letter caused an error. The same hint before a number worked.",
+      "startFrame": 287,
+      "durationInFrames": 232,
+      "startSec": 9.5667,
+      "narrationSec": 7.4645
+    },
+    {
+      "id": "rehook",
+      "text": "Four more bugs appeared the next day. None let bad code pass.",
+      "startFrame": 519,
+      "durationInFrames": 112,
+      "startSec": 17.3,
+      "narrationSec": 3.4403
+    },
+    {
+      "id": "answer",
+      "text": "Rattle's code reader is like a referee; its grammar is the rulebook. The proof shows the referee follows the rulebook, not that the rulebook matches what coders meant.",
+      "startFrame": 631,
+      "durationInFrames": 257,
+      "startSec": 21.0333,
+      "narrationSec": 8.2012
+    },
+    {
+      "id": "payoff",
+      "text": "Anthropic's own documents say the proof doesn't cover everything. One creator says that gap is still unsolved. Someone has to check the rulebook.",
+      "startFrame": 888,
+      "durationInFrames": 232,
+      "startSec": 29.6,
+      "narrationSec": 7.3776
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Who checks the rulebook?",
+      "startFrame": 1120,
+      "durationInFrames": 82,
+      "startSec": 37.3333,
+      "narrationSec": 2.0398
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Before",
+      "start": 0.06,
+      "end": 0.375
+    },
+    {
+      "segment": "hook",
+      "text": "you",
+      "start": 0.386,
+      "end": 0.462
+    },
+    {
+      "segment": "hook",
+      "text": "trust",
+      "start": 0.473,
+      "end": 0.723
+    },
+    {
+      "segment": "hook",
+      "text": "math",
+      "start": 0.734,
+      "end": 0.919
+    },
+    {
+      "segment": "hook",
+      "text": "proofs",
+      "start": 0.93,
+      "end": 1.245
+    },
+    {
+      "segment": "hook",
+      "text": "see",
+      "start": 1.462,
+      "end": 1.614
+    },
+    {
+      "segment": "hook",
+      "text": "how",
+      "start": 1.625,
+      "end": 1.788
+    },
+    {
+      "segment": "hook",
+      "text": "Anthropic's",
+      "start": 1.799,
+      "end": 2.234
+    },
+    {
+      "segment": "hook",
+      "text": "new",
+      "start": 2.245,
+      "end": 2.419
+    },
+    {
+      "segment": "hook",
+      "text": "language",
+      "start": 2.43,
+      "end": 2.799
+    },
+    {
+      "segment": "hook",
+      "text": "broke",
+      "start": 2.81,
+      "end": 3.071
+    },
+    {
+      "segment": "hook",
+      "text": "in",
+      "start": 3.082,
+      "end": 3.158
+    },
+    {
+      "segment": "hook",
+      "text": "2 days",
+      "start": 3.169,
+      "end": 3.734
+    },
+    {
+      "segment": "hook",
+      "text": "Why",
+      "start": 4.204,
+      "end": 4.508
+    },
+    {
+      "segment": "delay1",
+      "text": "Everyone",
+      "start": 5.027,
+      "end": 5.44
+    },
+    {
+      "segment": "delay1",
+      "text": "fixes",
+      "start": 5.451,
+      "end": 5.777
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 5.788,
+      "end": 5.864
+    },
+    {
+      "segment": "delay1",
+      "text": "code",
+      "start": 5.874,
+      "end": 6.157
+    },
+    {
+      "segment": "delay1",
+      "text": "reader",
+      "start": 6.168,
+      "end": 6.494
+    },
+    {
+      "segment": "delay1",
+      "text": "The",
+      "start": 6.964,
+      "end": 7.116
+    },
+    {
+      "segment": "delay1",
+      "text": "rulebook",
+      "start": 7.127,
+      "end": 7.464
+    },
+    {
+      "segment": "delay1",
+      "text": "stays",
+      "start": 7.475,
+      "end": 7.757
+    },
+    {
+      "segment": "delay1",
+      "text": "wrong",
+      "start": 7.768,
+      "end": 8.084
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 8.279,
+      "end": 8.355
+    },
+    {
+      "segment": "delay1",
+      "text": "problem",
+      "start": 8.366,
+      "end": 8.714
+    },
+    {
+      "segment": "delay1",
+      "text": "moves",
+      "start": 8.725,
+      "end": 9.094
+    },
+    {
+      "segment": "delay2",
+      "text": "A",
+      "start": 9.627,
+      "end": 9.768
+    },
+    {
+      "segment": "delay2",
+      "text": "developer",
+      "start": 9.779,
+      "end": 10.203
+    },
+    {
+      "segment": "delay2",
+      "text": "found",
+      "start": 10.214,
+      "end": 10.485
+    },
+    {
+      "segment": "delay2",
+      "text": "three",
+      "start": 10.496,
+      "end": 10.757
+    },
+    {
+      "segment": "delay2",
+      "text": "bugs",
+      "start": 10.768,
+      "end": 11.116
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 11.127,
+      "end": 11.224
+    },
+    {
+      "segment": "delay2",
+      "text": "Rattle's",
+      "start": 11.235,
+      "end": 11.551
+    },
+    {
+      "segment": "delay2",
+      "text": "code",
+      "start": 11.561,
+      "end": 11.866
+    },
+    {
+      "segment": "delay2",
+      "text": "reader",
+      "start": 11.877,
+      "end": 12.235
+    },
+    {
+      "segment": "delay2",
+      "text": "A",
+      "start": 12.705,
+      "end": 12.836
+    },
+    {
+      "segment": "delay2",
+      "text": "harmless",
+      "start": 12.847,
+      "end": 13.249
+    },
+    {
+      "segment": "delay2",
+      "text": "hint",
+      "start": 13.26,
+      "end": 13.423
+    },
+    {
+      "segment": "delay2",
+      "text": "before",
+      "start": 13.434,
+      "end": 13.76
+    },
+    {
+      "segment": "delay2",
+      "text": "one",
+      "start": 13.771,
+      "end": 13.988
+    },
+    {
+      "segment": "delay2",
+      "text": "letter",
+      "start": 13.999,
+      "end": 14.195
+    },
+    {
+      "segment": "delay2",
+      "text": "caused",
+      "start": 14.205,
+      "end": 14.488
+    },
+    {
+      "segment": "delay2",
+      "text": "an",
+      "start": 14.499,
+      "end": 14.575
+    },
+    {
+      "segment": "delay2",
+      "text": "error",
+      "start": 14.586,
+      "end": 14.89
+    },
+    {
+      "segment": "delay2",
+      "text": "The",
+      "start": 15.36,
+      "end": 15.512
+    },
+    {
+      "segment": "delay2",
+      "text": "same",
+      "start": 15.523,
+      "end": 15.762
+    },
+    {
+      "segment": "delay2",
+      "text": "hint",
+      "start": 15.773,
+      "end": 15.925
+    },
+    {
+      "segment": "delay2",
+      "text": "before",
+      "start": 15.936,
+      "end": 16.208
+    },
+    {
+      "segment": "delay2",
+      "text": "a",
+      "start": 16.219,
+      "end": 16.241
+    },
+    {
+      "segment": "delay2",
+      "text": "number",
+      "start": 16.251,
+      "end": 16.534
+    },
+    {
+      "segment": "delay2",
+      "text": "worked",
+      "start": 16.545,
+      "end": 16.849
+    },
+    {
+      "segment": "rehook",
+      "text": "Four",
+      "start": 17.36,
+      "end": 17.556
+    },
+    {
+      "segment": "rehook",
+      "text": "more",
+      "start": 17.567,
+      "end": 17.751
+    },
+    {
+      "segment": "rehook",
+      "text": "bugs",
+      "start": 17.762,
+      "end": 18.012
+    },
+    {
+      "segment": "rehook",
+      "text": "appeared",
+      "start": 18.023,
+      "end": 18.317
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 18.327,
+      "end": 18.371
+    },
+    {
+      "segment": "rehook",
+      "text": "next",
+      "start": 18.382,
+      "end": 18.61
+    },
+    {
+      "segment": "rehook",
+      "text": "day",
+      "start": 18.621,
+      "end": 18.806
+    },
+    {
+      "segment": "rehook",
+      "text": "None",
+      "start": 19.276,
+      "end": 19.558
+    },
+    {
+      "segment": "rehook",
+      "text": "let",
+      "start": 19.569,
+      "end": 19.7
+    },
+    {
+      "segment": "rehook",
+      "text": "bad",
+      "start": 19.71,
+      "end": 19.895
+    },
+    {
+      "segment": "rehook",
+      "text": "code",
+      "start": 19.906,
+      "end": 20.145
+    },
+    {
+      "segment": "rehook",
+      "text": "pass",
+      "start": 20.156,
+      "end": 20.558
+    },
+    {
+      "segment": "answer",
+      "text": "Rattle's",
+      "start": 21.093,
+      "end": 21.496
+    },
+    {
+      "segment": "answer",
+      "text": "code",
+      "start": 21.506,
+      "end": 21.767
+    },
+    {
+      "segment": "answer",
+      "text": "reader",
+      "start": 21.778,
+      "end": 22.082
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 22.093,
+      "end": 22.246
+    },
+    {
+      "segment": "answer",
+      "text": "like",
+      "start": 22.256,
+      "end": 22.365
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 22.376,
+      "end": 22.409
+    },
+    {
+      "segment": "answer",
+      "text": "referee",
+      "start": 22.419,
+      "end": 22.963
+    },
+    {
+      "segment": "answer",
+      "text": "its",
+      "start": 23.256,
+      "end": 23.343
+    },
+    {
+      "segment": "answer",
+      "text": "grammar",
+      "start": 23.354,
+      "end": 23.669
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 23.68,
+      "end": 23.746
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 23.756,
+      "end": 23.843
+    },
+    {
+      "segment": "answer",
+      "text": "rulebook",
+      "start": 23.854,
+      "end": 24.311
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 24.781,
+      "end": 24.944
+    },
+    {
+      "segment": "answer",
+      "text": "proof",
+      "start": 24.955,
+      "end": 25.194
+    },
+    {
+      "segment": "answer",
+      "text": "shows",
+      "start": 25.205,
+      "end": 25.444
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 25.455,
+      "end": 25.531
+    },
+    {
+      "segment": "answer",
+      "text": "referee",
+      "start": 25.542,
+      "end": 25.933
+    },
+    {
+      "segment": "answer",
+      "text": "follows",
+      "start": 25.944,
+      "end": 26.292
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 26.303,
+      "end": 26.39
+    },
+    {
+      "segment": "answer",
+      "text": "rulebook",
+      "start": 26.4,
+      "end": 26.813
+    },
+    {
+      "segment": "answer",
+      "text": "not",
+      "start": 27.15,
+      "end": 27.313
+    },
+    {
+      "segment": "answer",
+      "text": "that",
+      "start": 27.324,
+      "end": 27.422
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 27.433,
+      "end": 27.509
+    },
+    {
+      "segment": "answer",
+      "text": "rulebook",
+      "start": 27.52,
+      "end": 27.9
+    },
+    {
+      "segment": "answer",
+      "text": "matches",
+      "start": 27.911,
+      "end": 28.248
+    },
+    {
+      "segment": "answer",
+      "text": "what",
+      "start": 28.259,
+      "end": 28.379
+    },
+    {
+      "segment": "answer",
+      "text": "coders",
+      "start": 28.389,
+      "end": 28.737
+    },
+    {
+      "segment": "answer",
+      "text": "meant",
+      "start": 28.748,
+      "end": 29.052
+    },
+    {
+      "segment": "payoff",
+      "text": "Anthropic's",
+      "start": 29.66,
+      "end": 30.236
+    },
+    {
+      "segment": "payoff",
+      "text": "own",
+      "start": 30.247,
+      "end": 30.388
+    },
+    {
+      "segment": "payoff",
+      "text": "documents",
+      "start": 30.399,
+      "end": 30.856
+    },
+    {
+      "segment": "payoff",
+      "text": "say",
+      "start": 30.867,
+      "end": 30.997
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 31.008,
+      "end": 31.084
+    },
+    {
+      "segment": "payoff",
+      "text": "proof",
+      "start": 31.095,
+      "end": 31.41
+    },
+    {
+      "segment": "payoff",
+      "text": "doesn't",
+      "start": 31.421,
+      "end": 31.671
+    },
+    {
+      "segment": "payoff",
+      "text": "cover",
+      "start": 31.682,
+      "end": 31.943
+    },
+    {
+      "segment": "payoff",
+      "text": "everything",
+      "start": 31.954,
+      "end": 32.345
+    },
+    {
+      "segment": "payoff",
+      "text": "One",
+      "start": 32.815,
+      "end": 33.043
+    },
+    {
+      "segment": "payoff",
+      "text": "creator",
+      "start": 33.054,
+      "end": 33.445
+    },
+    {
+      "segment": "payoff",
+      "text": "says",
+      "start": 33.456,
+      "end": 33.706
+    },
+    {
+      "segment": "payoff",
+      "text": "that",
+      "start": 33.717,
+      "end": 33.847
+    },
+    {
+      "segment": "payoff",
+      "text": "gap",
+      "start": 33.858,
+      "end": 34.141
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 34.152,
+      "end": 34.228
+    },
+    {
+      "segment": "payoff",
+      "text": "still",
+      "start": 34.239,
+      "end": 34.489
+    },
+    {
+      "segment": "payoff",
+      "text": "unsolved",
+      "start": 34.499,
+      "end": 34.956
+    },
+    {
+      "segment": "payoff",
+      "text": "Someone",
+      "start": 35.426,
+      "end": 35.785
+    },
+    {
+      "segment": "payoff",
+      "text": "has",
+      "start": 35.796,
+      "end": 35.991
+    },
+    {
+      "segment": "payoff",
+      "text": "to",
+      "start": 36.002,
+      "end": 36.067
+    },
+    {
+      "segment": "payoff",
+      "text": "check",
+      "start": 36.078,
+      "end": 36.274
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 36.285,
+      "end": 36.35
+    },
+    {
+      "segment": "payoff",
+      "text": "rulebook",
+      "start": 36.361,
+      "end": 36.796
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 37.393,
+      "end": 37.524
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 37.535,
+      "end": 37.567
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 37.578,
+      "end": 37.654
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 37.665,
+      "end": 38.035
+    },
+    {
+      "segment": "closing",
+      "text": "Who",
+      "start": 38.343,
+      "end": 38.485
+    },
+    {
+      "segment": "closing",
+      "text": "checks",
+      "start": 38.496,
+      "end": 38.702
+    },
+    {
+      "segment": "closing",
+      "text": "the",
+      "start": 38.713,
+      "end": 38.778
+    },
+    {
+      "segment": "closing",
+      "text": "rulebook",
+      "start": 38.789,
+      "end": 39.191
+    }
+  ]
+}

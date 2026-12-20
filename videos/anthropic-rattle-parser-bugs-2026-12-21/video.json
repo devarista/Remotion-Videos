@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic-rattle-parser-bugs-2026-12-21",
+  "title": "A Dev Broke Anthropic's \"Unbreakable\" Language in 2 Days",
+  "publishDate": "2026-12-21",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Answer formula: The proof shows the referee follows the rulebook / not that the rulebook matches what coders meant",
+        "start": 24.76,
+        "end": 29.15
+      },
+      {
+        "name": "Closing: What do you think? Who checks the rulebook?",
+        "start": 37.33,
+        "end": 40.05
+      }
+    ]
+  },
+  "stills": {
+    "frames": []
+  }
+}
