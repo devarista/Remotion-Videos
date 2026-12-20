@@ -1,0 +1,78 @@
+{
+  "slug": "bun-1-5-js-toolchain-2026-12-20",
+  "title": "Bun 1.5 Just Replaced Your Entire JS Toolchain",
+  "publishDate": "2026-12-20",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Answer formula: JIT cooks to order / AOT preps ahead",
+        "start": 32.3,
+        "end": 34.4
+      },
+      {
+        "name": "Closing: What do you think? One binary, or keep your toolchain?",
+        "start": 44.6,
+        "end": 47.35
+      }
+    ]
+  },
+  "stills": {
+    "frames": [
+      0,
+      12,
+      49,
+      78,
+      98,
+      120,
+      132,
+      140,
+      150,
+      172,
+      196,
+      213,
+      240,
+      250,
+      285,
+      314,
+      362,
+      414,
+      461,
+      492,
+      543,
+      555,
+      600,
+      640,
+      650,
+      660,
+      674,
+      692,
+      710,
+      750,
+      787,
+      820,
+      847,
+      875,
+      897,
+      920,
+      970,
+      1007,
+      1020,
+      1062,
+      1092,
+      1108,
+      1154,
+      1186,
+      1228,
+      1277,
+      1298,
+      1310,
+      1348,
+      1367,
+      1374,
+      1398,
+      1406,
+      1420,
+      1444
+    ]
+  }
+}

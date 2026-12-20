@@ -1,0 +1,456 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for bun-1-5-js-toolchain-2026-12-20 (48.167 s cut, 1445 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word index inside the beat narration (same indices as src/cues.ts + caption chunks) and `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Key-line protection: inside answer 32.30\u201334.40 s only the single pop_card on 'JIT' (word 23); inside closing 44.60\u201347.35 s only the three soft pops and one settle_chime placed after narration ends (word 9 +700 ms). No SFX at hook frame 0, no whip.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "card + row shell enter on \"Bun\""
+    },
+    {
+      "beat": "hook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.15,
+      "note": "tsc tile on \"tsc,\""
+    },
+    {
+      "beat": "hook",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.15,
+      "note": "ESLint tile on \"ESLint,\""
+    },
+    {
+      "beat": "hook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.05,
+      "note": "Prettier tile on \"Prettier,\""
+    },
+    {
+      "beat": "hook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "Vitest tile on \"Vitest\""
+    },
+    {
+      "beat": "hook",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -5.5,
+      "pan": 0.0,
+      "note": "orange bun binary hero lands on \"binary\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "cameo header enters on \"One\""
+    },
+    {
+      "beat": "delay1",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "metric table block enters on \"Claude\""
+    },
+    {
+      "beat": "delay1",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "spotlight + lens + orange 40% pop on \"40%\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "row 1 (bun check) enters on \"bun\""
+    },
+    {
+      "beat": "delay2",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "3.7x chip pops on \"3.7\""
+    },
+    {
+      "beat": "delay2",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.05,
+      "note": "row 2 (bun lint) enters on \"bun\""
+    },
+    {
+      "beat": "delay2",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "30x+ chip pops on \"30\""
+    },
+    {
+      "beat": "delay2",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.05,
+      "note": "row 3 (bun fmt) enters on \"bun\""
+    },
+    {
+      "beat": "delay2",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "chime_draw_03",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "196x chip pops on \"50\""
+    },
+    {
+      "beat": "delay2",
+      "word": 25,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.2,
+      "note": "Vitest footer pill enters on \"milliseconds\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "types strip enters on \"Your\""
+    },
+    {
+      "beat": "rehook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.05,
+      "note": "bun run lane enters on \"bun\""
+    },
+    {
+      "beat": "rehook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "type strip blanks (erased) on \"erases\""
+    },
+    {
+      "beat": "rehook",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.05,
+      "note": "bun compile lane enters on \"bun\""
+    },
+    {
+      "beat": "rehook",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "machine-code block reveals on \"reads\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "JIT cook-to-order tile enters on \"JIT\""
+    },
+    {
+      "beat": "answer",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "bun compile meal-prep tile enters on \"bun\""
+    },
+    {
+      "beat": "answer",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.05,
+      "note": "type tray labels on \"types\""
+    },
+    {
+      "beat": "answer",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "startup bars start growing on \"Express\""
+    },
+    {
+      "beat": "answer",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "22 ms hero counter lands on \"22\""
+    },
+    {
+      "beat": "answer",
+      "word": 23,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "formula strip enters on \"JIT\" (only accent inside answer key line)"
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "GOOD FIT block enters on \"Keep\""
+    },
+    {
+      "beat": "payoff",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.15,
+      "note": "CLIs chip pops on \"CLIs\""
+    },
+    {
+      "beat": "payoff",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.15,
+      "note": "serverless chip pops on \"serverless\""
+    },
+    {
+      "beat": "payoff",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "STAY ON JIT card enters on \"A\""
+    },
+    {
+      "beat": "payoff",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "warmed-up JIT still wins on \"wins\""
+    },
+    {
+      "beat": "payoff",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "11% counter on \"11%\""
+    },
+    {
+      "beat": "payoff",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "20% counter on \"20%\""
+    },
+    {
+      "beat": "payoff",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "caveat panel enters on \"You\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "question headline enters on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "ONE BINARY tile enters on \"One\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "KEEP THE TOOLCHAIN tile enters on \"keep\""
+    },
+    {
+      "beat": "closing",
+      "word": 9,
+      "offsetMs": 700,
+      "sound": "settle_chime_01",
+      "stem": "signature",
+      "gainDb": -9.0,
+      "pan": 0.0,
+      "note": "settle chime after narration ends"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project": "bun-1-5-js-toolchain-2026-12-20",
+  "status": "approved",
+  "narration": {
+    "hook": "Bun 1.5 just replaced tsc, ESLint, Prettier, and Vitest with one binary.",
+    "delay1": "One real app: Claude Code's compiled build uses 40% less memory and CPU.",
+    "delay2": "bun check beats tsc by up to 3.7 times. bun lint beats ESLint by over 30 times, and bun fmt checks Prettier's repo in 50 milliseconds.",
+    "rehook": "Your types do real work now. bun run erases them; bun compile reads them first.",
+    "answer": "JIT cooks each order from scratch. bun compile is meal prep: types do the chopping, so Express answers in 22 milliseconds, not 78. JIT cooks to order; AOT preps ahead.",
+    "payoff": "Keep it for CLIs and serverless. A warmed-up JIT still wins: compiled Express runs 11% slower, Fastify 20%. You only build for your own platform.",
+    "closing": "What do you think? One binary, or keep your toolchain?"
+  },
+  "narrationSha256": "39d448946e070c3ffbbd5be5c359540ba6b9b9f9841da2597c4b8b46cc6a06ec",
+  "note": "Workspace gate bound to videos/bun-1-5-js-toolchain-2026-12-20. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal bun-1-5-js-toolchain-2026-12-20`, then approve with --quote.",
+  "sealedAt": "2026-12-20T01:24:24+00:00",
+  "reopenedAt": "2026-12-20T01:40:55+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-20T01:48:58+00:00",
+    "quote": "approved, proceed"
+  }
+}
