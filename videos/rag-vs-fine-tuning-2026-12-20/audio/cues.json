@@ -1,0 +1,436 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX event schedule for @the_techprofessor Shorts (RAG vs. Fine-Tuning: Most Teams Pick the Wrong One / 46.000 s cut, 1380 frames). Signature sounds resolve from audio/sfx/pack/master (sfx-skill, 48 kHz/24-bit, level-matched); transitions resolve from audio/sfx/remotion (@remotion/sfx CC0 whoosh, -3 dBFS peak-normalized). `word` is the 0-based word index inside the beat narration (same indices as src/cues.ts + caption chunks) and `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to the beat start (negative = pre-beat lead-in). `gainDb` is the final trim on the normalized stem; `pan` is -1..1 constant-power. Transitions: whoosh on the six cuts into delay1..closing (-75 ms lead-in); no SFX at hook frame 0 and no whip. Key-line protection: inside answer 26.91–29.03 s only the two soft chime_draw accents on 'facts' and 'form'; inside closing 41.86–45.15 s only soft pops/ticks plus one soft chime_draw on 'both'.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "quote card enters on \"OpenAI's\""
+    },
+    {
+      "beat": "hook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "blue \"specialized tasks & styles\" chip pops on \"fine-tuning\""
+    },
+    {
+      "beat": "hook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "red \"less reliable for factual recall\" chip pops on \"way\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "two-layer stack enters on \"What\""
+    },
+    {
+      "beat": "delay1",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "stack flips + red crack draws on \"change\""
+    },
+    {
+      "beat": "delay1",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "red ? tag pops on \"week?\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "study header enters on \"In\""
+    },
+    {
+      "beat": "delay2",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "findings card enters on \"models\""
+    },
+    {
+      "beat": "delay2",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "\"learned much slower\" chip pops on \"slowly\""
+    },
+    {
+      "beat": "delay2",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red hallucination line reaches its peak on \"climb\""
+    },
+    {
+      "beat": "delay2",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "RAG result row enters on \"RAG\""
+    },
+    {
+      "beat": "delay2",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "green RAG check lands on \"fine-tuning\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "left \"HOW IT WRITES\" card enters on \"Fine-tuning\""
+    },
+    {
+      "beat": "rehook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "blue chips (formats, tone, tool calls) pop on \"writes\""
+    },
+    {
+      "beat": "rehook",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "right \"WHAT IT KNOWS\" card enters on \"not\""
+    },
+    {
+      "beat": "rehook",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "red \"no new facts\" chip pops on \"knows\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "RAG open-book tile enters on \"RAG\""
+    },
+    {
+      "beat": "answer",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "highlighted page + arrow draws on \"reads\""
+    },
+    {
+      "beat": "answer",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "fine-tuning weights tile enters on \"Fine-tuning\""
+    },
+    {
+      "beat": "answer",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "habit loop draws on \"It builds\""
+    },
+    {
+      "beat": "answer",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "\"not a lookup\" chip pops on \"lookup\""
+    },
+    {
+      "beat": "answer",
+      "word": 27,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": -0.1,
+      "note": "formula pill RAG = FACTS lights on \"facts\" (protected line)"
+    },
+    {
+      "beat": "answer",
+      "word": 30,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.1,
+      "note": "formula pill FINE-TUNING = FORM lights on \"form\" (protected line)"
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "RAG card enters on \"Changing\""
+    },
+    {
+      "beat": "payoff",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "\"citations\" chip pops on \"citations\""
+    },
+    {
+      "beat": "payoff",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "\"re-index · minutes\" stopwatch chip pops on \"Re-index\""
+    },
+    {
+      "beat": "payoff",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.1,
+      "note": "Fine-tuning card enters on \"Formats\""
+    },
+    {
+      "beat": "payoff",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "\"tool calls\" chip pops on \"calls\""
+    },
+    {
+      "beat": "payoff",
+      "word": 21,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "\"hundreds–thousands labeled examples\" chip pops on \"hundreds\""
+    },
+    {
+      "beat": "payoff",
+      "word": 28,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "\"retrain · hours to days\" chip pops on \"hours\""
+    },
+    {
+      "beat": "payoff",
+      "word": 33,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "footer strip enters on \"Many\""
+    },
+    {
+      "beat": "payoff",
+      "word": 36,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "green check pops on \"both\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "title line \"What do you think?\" pops on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": 0.0,
+      "note": "question line enters on \"Is\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.0,
+      "pan": -0.1,
+      "note": "tableau row enters on \"RAG\""
+    },
+    {
+      "beat": "closing",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "fine-tuning highlight pops on \"fine-tuning\""
+    },
+    {
+      "beat": "closing",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.1,
+      "note": "\"both?\" highlight + green check pop on \"both\" (protected line)"
+    }
+  ]
+}

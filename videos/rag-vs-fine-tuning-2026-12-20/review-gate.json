@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "rag-vs-fine-tuning-2026-12-20",
+  "status": "approved",
+  "narration": {
+    "hook": "OpenAI's own cookbook says fine-tuning is the wrong way to teach facts.",
+    "delay1": "What happens when the facts you trained into the model change next week?",
+    "delay2": "In a 2024 study, models learned new facts slowly through fine-tuning, and learning them made hallucinations climb. RAG beat fine-tuning.",
+    "rehook": "Fine-tuning isn't useless. It changes how the model writes, not what it knows.",
+    "answer": "RAG is an open-book exam. The model reads the right page first. Fine-tuning is studying a week early. It builds a habit, not a lookup. RAG is facts; fine-tuning is form.",
+    "payoff": "Changing docs and citations go to RAG. Re-index in minutes. Formats, house tone, and tool calls go to fine-tuning; it needs hundreds to thousands of labeled examples and hours to days to retrain. Many teams need both.",
+    "closing": "What do you think? Is the fix RAG, fine-tuning, or both?"
+  },
+  "narrationSha256": "a927795e5be454d45b486e69d03b7d73300e70b2e0e907b6d3b0b91daf2b9e8e",
+  "note": "Workspace gate bound to videos/rag-vs-fine-tuning-2026-12-20. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal rag-vs-fine-tuning-2026-12-20`, then approve with --quote.",
+  "sealedAt": "2026-12-20T00:09:50+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-20T00:10:58+00:00",
+    "quote": "\"proceed\" (user approval message)"
+  }
+}
