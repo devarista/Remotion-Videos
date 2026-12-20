@@ -73,6 +73,7 @@ Verify the core claim, numbers, dates, names, versions and counterpoints from pr
 - Draft seven beats: Hook → Delay 1 (the rolled v3.8 archetype's narrative recipe — never default to "You picture X. Wrong." / the WrongStamp panel) → Delay 2 (escalation/evidence) → Rehook → Answer → Payoff → Closing. Target 40–48 s, hard cap 50.0 s at +15% edge-tts pace.
 - **Delay 1 archetype roll (mandatory, House Style v3.8):** from the `Remotion-Videos` root run `python scripts/delay1_roll.py <slug>` (seed = proposed slug; deterministic sha256 roll skipping the last two recorded videos' archetypes; canonical ids in `scripts/delay1_archetypes.json`, recipes in `tech-shorts-remotion` House Style v3.8). Write Delay 1 with the rolled archetype's narrative recipe and build its storyboard row + `Delay1Scene` from its visual recipe; `WrongStamp`/the expectation-panel layout is allowed ONLY when the roll lands on `myth-bust-wrong-stamp`. Never re-roll to chase a favourite.
 - Load `humanizer` and rewrite Delay 1 → Closing in plain human speech (no em-dash chains, stock AI words, staged one-liners, aphorism couplets). Keep the Hook verbatim (≤ ~5 s), all facts/numbers/names/versions exact, approximate beat word counts within ~±3 words, and any sound-keyword beat.
+- **Pause markers (mandatory, House Style v3.9):** place `[[pause: 250ms]]` inline immediately after every non-final sentence period inside each beat (e.g. `Everyone says write more tests. [[pause: 250ms]] Nobody mentions...`). No marker at beat end, after `?`/`!`/`;`/`:`, or after decimals like `1.5`. Count markers and include `markers × 250 ms` in the gate's estimated duration and editable narration preview.
 - Closing must ask "What do you think?" and invite debate; no generic CTA.
 
 ### Step 2.5: Hook search (mandatory)
@@ -82,7 +83,7 @@ Generate at least 6 candidates, score each 1–10 on Stop power / Curiosity / Sp
 End your turn and output ONLY the Review Gate in chat:
 - **Default Hook** (RECOMMENDED + score) + **2 scored Alternatives**.
 - **Delay 1 archetype (v3.8, mandatory):** `Delay 1 archetype: <id> — <name>` + the roll line (`roll <k>/<N>, seed "<slug>", skipped <ids>` from `python scripts/delay1_roll.py <slug>`); the Delay 1 narration and storyboard row follow that archetype's narrative + visual recipe.
-- **Full 7-beat script** (humanized Delay 1 → Closing, Hook verbatim, facts intact) with word count and estimated duration inside 40–50 s, plus a preview of the editable narration including any `[[pause: Nms]]` / custom `[[markers]]` notes. Workspace rule: do NOT create `videos/<slug>/` or write `script-editable.md`/`script.md` before approval — show everything in chat.
+- **Full 7-beat script** (humanized Delay 1 → Closing, Hook verbatim, facts intact) with word count and estimated duration inside 40–50 s, plus a preview of the editable narration including the mandatory `[[pause: 250ms]]` markers after every non-final sentence period and any custom `[[markers]]` notes. Workspace rule: do NOT create `videos/<slug>/` or write `script-editable.md`/`script.md` before approval — show everything in chat.
 - **Storyboard table** per beat: green-box headline, one hero visual, on-screen copy, narration cue words, sound cue, negative/positive colour roles.
 - **Verified facts & sources** (URLs).
 - The question: **"Adjust the hook/script or proceed?"**
@@ -99,7 +100,7 @@ Then stop and wait for a NEW user message explicitly approving. Never self-appro
 
    ## 1 · Hook
    Narration:
-   <exact approved spoken text with optional [[pause: 300ms]] markers>
+   <exact approved spoken text with mandatory [[pause: 250ms]] after every non-final sentence period>
 
    Markers: production notes only (optional)
    ```
@@ -143,4 +144,5 @@ Rendering/QA never uploads. When the user is satisfied, they run `/upload <slug>
 - **Motion:** `useCurrentFrame()` inside `<Sequence>` is sequence-local; `Layout` adds `beat.startFrame` only for the global progress bar; cues come from `cue(beatId, wordIndex)`; progress bars `scaleX` with `easeProgress`; counters ease-out `countUp`; no `hit`/`ping` for progress; no same-frame major starts.
 - **Colour semantics:** red `#EF4444` = negative/wrong/bad only; green `#18B46B` = good/fix/safe; blue `accent` = neutral UI/facts/annotation; rust/orange = neutral brand/hero stats/Rust; terracotta `#C9654A` = PixelBuddy only.
 - **Delay 1 variety (v3.8):** every video rolls its Delay 1 archetype with `python scripts/delay1_roll.py <slug>` (deterministic random from the slug, skipping the last two recorded videos); the expectation-panel + round `WrongStamp` layout is allowed ONLY for `myth-bust-wrong-stamp`; record `Delay 1 archetype: <id>` in the gate, `script.md` and `script-editable.md` Markers.
+- **Pause markers (v3.9):** every beat places `[[pause: 250ms]]` after every non-final sentence period inside the beat; none at beat end, after `?`, or after decimals; count them in the gate duration and list them in `script.md`'s pause table.
 - **No shortcuts:** if anything is stale, blocked, or mismatched, STOP and report it rather than working around the gate.
