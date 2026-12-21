@@ -1,5 +1,5 @@
 import type {FC} from 'react';
-import {CheckCircle, Warning} from '@phosphor-icons/react';
+import {CheckCircle, ShieldCheck, Warning} from '@phosphor-icons/react';
 import {interpolateColors, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {SceneCard} from '../../../../src/shared/components/SceneKit';
@@ -61,6 +61,10 @@ export const Delay2Scene: FC = () => {
   const minutesPop = springPop(frame, fps, cMinutes, 11, 240, 0.65);
   const minutesPulse = hit(frame, cMinutes, 8, 0.55);
   const weekStrike = easeProgress(frame, cMinutes, 14);
+  // Timeline bar: full width at "test a patch" (cTest), compresses to a ~6%
+  // red sliver across the "Now ... minutes" stretch (cNow -> cMinutes).
+  const barCompress = tween(frame, cPatch, Math.max(6, cMinutes - cPatch), 0, 1);
+  const barWidth = 1 - 0.94 * barCompress;
   const flawIn = enterAt(frame, cOne, 10);
   const flawPop = springPop(frame, fps, cFlaw, 11, 240, 0.65);
   const flawPulse = hit(frame, cAttacker, 7, 0.55);
@@ -80,7 +84,7 @@ export const Delay2Scene: FC = () => {
     5 * hit(frame, cEvery + 1, 8, 0.55);
   const buddyTilt = wiggle(frame, cMinutes, 6, 8, 0.85);
 
-  const FIX_DOTS = 12;
+  const FIX_DOTS = 8;
 
   return (
     <Layout beatIndex={2}>
@@ -231,20 +235,64 @@ export const Delay2Scene: FC = () => {
             </span>
           </div>
 
+          {/* compressing timeline bar: test window shrinks as minutes land */}
           <div
             style={{
-              marginTop: 22,
-              fontFamily: headingFontFamily,
-              fontSize: 30,
-              fontWeight: 700,
-              letterSpacing: '-0.015em',
-              color: COLORS.secondary,
-              lineHeight: 1,
-              whiteSpace: 'nowrap',
-              opacity: enterAt(frame, cNow, 8),
+              marginTop: 20,
+              height: 16,
+              borderRadius: 8,
+              backgroundColor: '#F0EDE6',
+              overflow: 'hidden',
+              opacity: testIn,
             }}
           >
-            had a week. now minutes.
+            <div
+              style={{
+                width: '100%',
+                height: '100%',
+                borderRadius: 8,
+                background: `linear-gradient(90deg, #3b82f6 0%, #3b82f6 62%, #ef4444 100%)`,
+                transformOrigin: 'left center',
+                transform: `scaleX(${barWidth})`,
+              }}
+            />
+          </div>
+          <div
+            style={{
+              marginTop: 10,
+              display: 'flex',
+              alignItems: 'baseline',
+              gap: 14,
+            }}
+          >
+            <span
+              style={{
+                fontFamily: headingFontFamily,
+                fontSize: 30,
+                fontWeight: 700,
+                letterSpacing: '-0.015em',
+                color: COLORS.secondary,
+                lineHeight: 1,
+                whiteSpace: 'nowrap',
+                opacity: enterAt(frame, cNow, 8),
+              }}
+            >
+              had a week. now minutes.
+            </span>
+            <span
+              style={{
+                marginLeft: 'auto',
+                fontFamily: monoFontFamily,
+                fontSize: 24,
+                fontWeight: 700,
+                color: '#D92D2D',
+                lineHeight: 1,
+                whiteSpace: 'nowrap',
+                opacity: barCompress,
+              }}
+            >
+              window closing
+            </span>
           </div>
         </div>
 
@@ -387,10 +435,11 @@ export const Delay2Scene: FC = () => {
                   <span
                     key={i}
                     style={{
-                      width: 34,
-                      height: 34,
-                      borderRadius: 17,
-                      backgroundColor: COLORS.pass,
+                      width: 36,
+                      height: 36,
+                      borderRadius: 10,
+                      backgroundColor: '#10b981',
+                      border: '2px solid #059669',
                       display: 'flex',
                       alignItems: 'center',
                       justifyContent: 'center',
@@ -398,7 +447,7 @@ export const Delay2Scene: FC = () => {
                       transform: `scale(${0.6 + 0.4 * on})`,
                     }}
                   >
-                    <CheckCircle size={20} weight="fill" color="#FFFFFF" />
+                    <ShieldCheck size={20} weight="fill" color="#FFFFFF" />
                   </span>
                 );
               })}

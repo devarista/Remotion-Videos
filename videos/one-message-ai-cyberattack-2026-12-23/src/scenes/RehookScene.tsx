@@ -67,6 +67,58 @@ export const RehookScene: FC = () => {
         buddyTilt={buddyTilt}
         contentStyle={{backgroundColor: COLORS.ink}}
       >
+        {/* rising staircase — climbing tax per release, behind the hero */}
+        <svg
+          width={782}
+          height={320}
+          viewBox="0 0 782 320"
+          fill="none"
+          style={{position: 'absolute', left: 0, top: 148, overflow: 'visible'}}
+        >
+          {[0, 1, 2, 3, 4, 5].map((i) => {
+            const p = easeProgress(frame, cInto + i * 4, 14);
+            const w = 92;
+            const h = 34 + i * 46;
+            const x = 30 + i * 122;
+            const y = 320 - h;
+            return (
+              <g key={i} opacity={0.25 + 0.75 * p}>
+                <rect
+                  x={x}
+                  y={y + (1 - p) * 14}
+                  width={w}
+                  height={h * p}
+                  rx={10}
+                  fill="#ef4444"
+                  opacity={0.14 + 0.1 * i}
+                />
+                <rect
+                  x={x}
+                  y={y + (1 - p) * 14}
+                  width={w}
+                  height={8}
+                  rx={4}
+                  fill="#ef4444"
+                  opacity={0.5 + 0.5 * p}
+                />
+              </g>
+            );
+          })}
+          {/* rising trend line */}
+          <polyline
+            points={Array.from({length: 6}, (_, i) => {
+              const x = 30 + i * 122 + 46;
+              const y = 320 - (34 + i * 46) - 14;
+              return `${x},${y}`;
+            }).join(' ')}
+            stroke="#ef4444"
+            strokeWidth={4}
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            fill="none"
+            opacity={enterAt(frame, cEvery, 10)}
+          />
+        </svg>
         {/* unchecked lever */}
         <div
           style={{
@@ -136,8 +188,8 @@ export const RehookScene: FC = () => {
               transformOrigin: 'right center',
             }}
           >
+            ESCALATES
             <TrendUp size={20} weight="bold" color="#FFFFFF" />
-            turns
           </span>
         </div>
 
@@ -261,6 +313,9 @@ export const RehookScene: FC = () => {
           >
             <span
               style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: 8,
                 fontFamily: monoFontFamily,
                 fontSize: 26,
                 fontWeight: 700,
@@ -269,6 +324,21 @@ export const RehookScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
+              <svg width={44} height={28} viewBox="0 0 44 28" fill="none" style={{overflow: 'visible'}}>
+                <path
+                  d="M4 24 L16 16 L24 19 L36 6"
+                  stroke="#ef4444"
+                  strokeWidth={4}
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  fill="none"
+                  style={{
+                    strokeDasharray: 44,
+                    strokeDashoffset: 44 * (1 - spend / 100),
+                  }}
+                />
+                <path d="M30 4 L38 5 L37 13" stroke="#ef4444" strokeWidth={4} strokeLinecap="round" strokeLinejoin="round" fill="none" />
+              </svg>
               spend climbs
             </span>
             <span

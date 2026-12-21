@@ -1,5 +1,5 @@
 import type {FC} from 'react';
-import {Wind, X} from '@phosphor-icons/react';
+import {Wind} from '@phosphor-icons/react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {SceneCard} from '../../../../src/shared/components/SceneKit';
@@ -15,7 +15,7 @@ import {
   wiggle,
 } from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {ExtinguisherGlyph} from '../illustrations';
+import {ExtinguisherGlyph, FlameBadge} from '../illustrations';
 
 /**
  * HOOK — "Jamie Dimon called AI defense buying a fire extinguisher from the arsonists."
@@ -49,6 +49,9 @@ export const HookScene: FC = () => {
   const tagPop = springPop(frame, fps, cArsonists, 11, 240, 0.65);
   const tagPulse = hit(frame, cArsonists, 8, 0.55);
   const sprayTone = tween(frame, cArsonists, 10, 0, 1);
+  const badgeIn = enterAt(frame, cArsonists, 10);
+  const badgePop = springPop(frame, fps, cArsonists, 11, 240, 0.65);
+  const linkP = easeProgress(frame, cArsonists, 16);
 
   // extinguisher body shakes slightly on the arsonist cue
   const glyphShake =
@@ -214,13 +217,31 @@ export const HookScene: FC = () => {
           >
             the seller is the attacker
           </span>
+          {/* flame badge links the extinguisher to the arsonist */}
           <span
             style={{
               marginLeft: 'auto',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 12,
               flexShrink: 0,
+              opacity: badgeIn,
+              transform: `translateY(${(1 - badgeIn) * 8}px) scale(${0.92 + 0.08 * badgePop})`,
+              transformOrigin: 'center center',
             }}
           >
-            <X size={30} weight="bold" color={COLORS.error} />
+            <span
+              style={{
+                width: 44,
+                height: 4,
+                borderRadius: 2,
+                backgroundColor: '#ef4444',
+                transformOrigin: 'left center',
+                transform: `scaleX(${linkP})`,
+                opacity: linkP > 0 ? 1 : 0,
+              }}
+            />
+            <FlameBadge size={44} />
           </span>
         </div>
       </SceneCard>

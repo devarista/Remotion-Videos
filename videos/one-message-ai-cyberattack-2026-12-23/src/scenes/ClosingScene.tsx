@@ -158,16 +158,18 @@ export const ClosingScene: FC = () => {
           >
             <span
               style={{
-                width: 84,
-                height: 84,
-                borderRadius: 24,
+                width: 96,
+                height: 96,
+                borderRadius: 26,
                 backgroundColor: COLORS.error,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
+                transform: `scale(${0.88 + 0.12 * attackPop})`,
+                transformOrigin: 'center center',
               }}
             >
-              <Skull size={48} weight="fill" color="#FFFFFF" />
+              <Skull size={54} weight="fill" color="#FFFFFF" />
             </span>
             <span
               style={{
@@ -220,16 +222,18 @@ export const ClosingScene: FC = () => {
           >
             <span
               style={{
-                width: 84,
-                height: 84,
-                borderRadius: 24,
+                width: 96,
+                height: 96,
+                borderRadius: 26,
                 backgroundColor: COLORS.pass,
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
+                transform: `scale(${0.88 + 0.12 * defendPop})`,
+                transformOrigin: 'center center',
               }}
             >
-              <ShieldCheck size={48} weight="fill" color="#FFFFFF" />
+              <ShieldCheck size={54} weight="fill" color="#FFFFFF" />
             </span>
             <span
               style={{
@@ -257,6 +261,40 @@ export const ClosingScene: FC = () => {
               first?
             </span>
           </div>
+        </div>
+
+        {/* centered VS pill bridging the two doors */}
+        <div
+          style={{
+            position: 'absolute',
+            left: '50%',
+            top: 150 + 165 - 30,
+            transform: `translate(-50%, 0) scale(${0.9 + 0.1 * enterAt(frame, cThink, 12)})`,
+            width: 76,
+            height: 60,
+            borderRadius: 999,
+            backgroundColor: '#1e293b',
+            border: '2px solid #3b82f6',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            opacity: enterAt(frame, cThink, 12),
+            zIndex: 5,
+          }}
+        >
+          <span
+            style={{
+              fontFamily: headingFontFamily,
+              fontSize: 30,
+              fontWeight: 700,
+              letterSpacing: '-0.02em',
+              color: '#FFFFFF',
+              lineHeight: 1,
+              whiteSpace: 'nowrap',
+            }}
+          >
+            VS
+          </span>
         </div>
       </SceneCard>
     </Layout>

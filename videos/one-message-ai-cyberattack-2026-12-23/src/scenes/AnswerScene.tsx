@@ -16,7 +16,7 @@ import {
 import {cue} from '../cues';
 
 /**
- * ANSWER — "So Nadella wants a structural advantage for defence. Powerful models
+ * ANSWER — "So Nadella wants a structural advantage for defense. Powerful models
  * reach defenders early. Defence mixes models from many labs, priced by compute,
  * not token profit."
  * Three stacked rows: structural-advantage shield card; "defenders get it
@@ -35,7 +35,7 @@ export const AnswerScene: FC = () => {
   const cStructural = cue('answer', 4); // "structural"
   const cAdvantage = cue('answer', 5); // "advantage"
   const cFor = cue('answer', 6); // "for"
-  const cDefence = cue('answer', 7); // "defence."
+  const cDefence = cue('answer', 7); // "defence." (spoken; display uses US spelling)
   const cPowerful = cue('answer', 8); // "Powerful"
   const cModels = cue('answer', 9); // "models"
   const cReach = cue('answer', 10); // "reach"
@@ -125,10 +125,10 @@ export const AnswerScene: FC = () => {
         >
           <span
             style={{
-              width: 72,
-              height: 72,
-              borderRadius: 20,
-              backgroundColor: COLORS.pass,
+              width: 36,
+              height: 36,
+              borderRadius: 10,
+              backgroundColor: '#10b981',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -137,7 +137,7 @@ export const AnswerScene: FC = () => {
               transformOrigin: 'center center',
             }}
           >
-            <ShieldCheck size={42} weight="fill" color="#FFFFFF" />
+            <ShieldCheck size={20} weight="fill" color="#FFFFFF" />
           </span>
           <div style={{minWidth: 0}}>
             <div
@@ -192,7 +192,7 @@ export const AnswerScene: FC = () => {
             }}
           >
             <Sparkle size={19} weight="fill" color={COLORS.pass} />
-            for defence
+            for defense
           </span>
         </div>
 
@@ -218,11 +218,11 @@ export const AnswerScene: FC = () => {
         >
           <span
             style={{
-              width: 72,
-              height: 72,
-              borderRadius: 20,
-              backgroundColor: COLORS.accentSoft,
-              border: '2px solid rgba(47,91,255,0.24)',
+              width: 36,
+              height: 36,
+              borderRadius: 10,
+              backgroundColor: '#eff6ff',
+              border: '2px solid #3b82f6',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -231,7 +231,7 @@ export const AnswerScene: FC = () => {
               transformOrigin: 'center center',
             }}
           >
-            <Sparkle size={40} weight="fill" color={COLORS.accent} />
+            <Sparkle size={20} weight="fill" color="#3b82f6" />
           </span>
           <div
             style={{
@@ -323,7 +323,21 @@ export const AnswerScene: FC = () => {
               height: 36,
             }}
           >
-            <Stack size={28} weight="fill" color={COLORS.accent} />
+            <span
+              style={{
+                width: 36,
+                height: 36,
+                borderRadius: 10,
+                backgroundColor: '#eff6ff',
+                border: '2px solid #3b82f6',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                flexShrink: 0,
+              }}
+            >
+              <Stack size={20} weight="fill" color="#3b82f6" />
+            </span>
             <span
               style={{
                 fontFamily: headingFontFamily,
@@ -335,7 +349,7 @@ export const AnswerScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              defence mixes models
+              defense mixes models
             </span>
             <span
               style={{
@@ -352,33 +366,103 @@ export const AnswerScene: FC = () => {
             </span>
           </div>
 
-          <div style={{display: 'flex', gap: 10}}>
-            {CHIPS.map((chip, i) => (
+          <div style={{position: 'relative'}}>
+            {/* flow lines converge from the lab chips down into the defense node */}
+            <svg
+              width={742}
+              height={118}
+              viewBox="0 0 742 118"
+              fill="none"
+              style={{position: 'absolute', left: 0, top: 56, overflow: 'visible'}}
+            >
+              {[121, 371, 621].map((cx, i) => {
+                const p = enterAt(frame, [cMixes, cFrom, cLabs][i], 14);
+                return (
+                  <path
+                    key={cx}
+                    d={`M${cx} 6 V40 Q${cx} 58 371 62 H384`}
+                    stroke="#3b82f6"
+                    strokeWidth={3}
+                    strokeLinecap="round"
+                    fill="none"
+                    opacity={0.55 * p}
+                    style={{
+                      strokeDasharray: 70,
+                      strokeDashoffset: 70 * (1 - p),
+                    }}
+                  />
+                );
+              })}
+              <circle cx={371} cy={62} r={6} fill="#10b981" opacity={enterAt(frame, cLabs, 10)} />
+            </svg>
+            <div style={{display: 'flex', gap: 10}}>
+              {CHIPS.map((chip, i) => (
+                <span
+                  key={chip.label}
+                  style={{
+                    flex: 1,
+                    height: 64,
+                    borderRadius: 18,
+                    backgroundColor: COLORS.accentSoft,
+                    border: '2px solid rgba(47,91,255,0.30)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontFamily: headingFontFamily,
+                    fontSize: 30,
+                    fontWeight: 700,
+                    color: COLORS.accent,
+                    lineHeight: 1,
+                    whiteSpace: 'nowrap',
+                    opacity: 0.55 + 0.45 * chipDims[i],
+                    transform: `scale(${0.94 + 0.06 * chipPops[i]})`,
+                    transformOrigin: 'center center',
+                  }}
+                >
+                  {chip.label}
+                </span>
+              ))}
+            </div>
+            {/* defense node the flows converge into */}
+            <div
+              style={{
+                marginTop: 62,
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                gap: 10,
+                opacity: enterAt(frame, cLabs, 12),
+                transform: `scale(${0.94 + 0.06 * enterAt(frame, cLabs, 14)})`,
+                transformOrigin: 'center center',
+              }}
+            >
               <span
-                key={chip.label}
                 style={{
-                  flex: 1,
-                  height: 64,
-                  borderRadius: 18,
-                  backgroundColor: COLORS.accentSoft,
-                  border: '2px solid rgba(47,91,255,0.30)',
+                  width: 36,
+                  height: 36,
+                  borderRadius: 10,
+                  backgroundColor: '#10b981',
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
+                  flexShrink: 0,
+                }}
+              >
+                <ShieldCheck size={20} weight="fill" color="#FFFFFF" />
+              </span>
+              <span
+                style={{
                   fontFamily: headingFontFamily,
                   fontSize: 30,
                   fontWeight: 700,
-                  color: COLORS.accent,
+                  color: '#0E8A54',
                   lineHeight: 1,
                   whiteSpace: 'nowrap',
-                  opacity: 0.55 + 0.45 * chipDims[i],
-                  transform: `scale(${0.94 + 0.06 * chipPops[i]})`,
-                  transformOrigin: 'center center',
                 }}
               >
-                {chip.label}
+                one defense
               </span>
-            ))}
+            </div>
           </div>
 
           {/* pricing row */}

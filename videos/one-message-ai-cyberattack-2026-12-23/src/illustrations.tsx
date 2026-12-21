@@ -1,82 +1,111 @@
 import type {CSSProperties, FC} from 'react';
-import {COLORS} from './constants';
 
 /**
- * Local, video-specific bespoke marks for this Short. Crisp geometric vector
- * shapes on the House Style palette: red = attacker/flaw/tax (negative only),
- * blue = neutral facts/UI, green = defender fix, rust/orange = hero units only.
+ * Local, video-specific bespoke marks for this Short (paste palette):
+ * slate #1e293b body, danger red #ef4444, defense green #10b981, neutral
+ * blue #3b82f6, amber #f59e0b. Clean geometric shapes, no gradients,
+ * no electric blue, no brown. Strokes 2px at base size, rounded caps/joins.
  */
+export const INK2 = '#1e293b';
+export const RED2 = '#ef4444';
+export const GREEN2 = '#10b981';
+export const BLUE2 = '#3b82f6';
+export const AMBER2 = '#f59e0b';
 
 /**
- * Fire extinguisher glyph: ink body, red top/nozzle, blue hose.
- * `scale` lets a scene recolour the nozzle red when the metaphor flips.
+ * Fire extinguisher — flat geometric: slate body, red collar/label,
+ * slate-curved hose (no electric blue). `bold` thickens strokes for
+ * tiny renders (thumbnail badge).
  */
 export const ExtinguisherGlyph: FC<{
   width?: number;
-  /** 0..1 stroke emphasis for tiny renders (thumbnail badge). */
   bold?: number;
   style?: CSSProperties;
 }> = ({width = 200, bold = 0, style}) => {
   const b = Math.max(0, Math.min(1, bold));
-  const bodySw = 4 + 4 * b;
-  const hoseSw = 10 + 6 * b;
+  const hoseSw = 10 + 10 * b;
+  const labelSw = 5 + 5 * b;
   return (
+    <svg
+      width={width}
+      height={(width * 260) / 200}
+      viewBox="0 0 200 260"
+      fill="none"
+      style={{display: 'block', overflow: 'visible', ...style}}
+      aria-hidden="true"
+    >
+      <ellipse cx="100" cy="248" rx="68" ry="8" fill={INK2} opacity="0.12" />
+      {/* hose — smooth slate curve on the left */}
+      <path
+        d="M64 96 C30 112 28 150 42 186 C48 202 58 212 68 214"
+        stroke="#334155"
+        strokeWidth={hoseSw}
+        strokeLinecap="round"
+        fill="none"
+      />
+      {/* body — slate capsule */}
+      <rect x="62" y="78" width="76" height="168" rx="24" fill={INK2} />
+      {/* neck */}
+      <rect x="90" y="54" width="20" height="26" fill="#334155" />
+      {/* valve handles */}
+      <rect x="66" y="44" width="50" height="12" rx="6" fill={RED2} />
+      <rect x="90" y="22" width="20" height="22" rx="4" fill="#334155" transform="rotate(18 100 33)" />
+      {/* nozzle — red */}
+      <polygon points="100,24 134,48 106,56" fill={RED2} stroke={RED2} strokeWidth="3" strokeLinejoin="round" />
+      {/* collar band */}
+      <rect x="62" y="78" width="76" height="18" rx="9" fill={RED2} />
+      {/* label — red outline, white face, slate lines */}
+      <rect x="76" y="120" width="48" height="62" rx="8" fill="#FFFFFF" stroke={RED2} strokeWidth={labelSw} />
+      <line x1="86" y1="134" x2="114" y2="134" stroke={INK2} strokeWidth="5" strokeLinecap="round" />
+      <line x1="86" y1="147" x2="114" y2="147" stroke={INK2} strokeWidth="5" strokeLinecap="round" opacity="0.55" />
+      <line x1="86" y1="160" x2="104" y2="160" stroke={INK2} strokeWidth="5" strokeLinecap="round" opacity="0.35" />
+      {/* base */}
+      <rect x="62" y="234" width="76" height="12" rx="6" fill={RED2} />
+    </svg>
+  );
+};
+
+/** Small flame badge linking the extinguisher to the arsonist tag. */
+export const FlameBadge: FC<{
+  size?: number;
+  style?: CSSProperties;
+}> = ({size = 44, style}) => (
   <svg
-    width={width}
-    height={(width * 260) / 200}
-    viewBox="0 0 200 260"
+    width={size}
+    height={size}
+    viewBox="0 0 48 48"
     fill="none"
     style={{display: 'block', overflow: 'visible', ...style}}
     aria-hidden="true"
   >
-    <ellipse cx="100" cy="248" rx="70" ry="8" fill={COLORS.ink} opacity="0.10" />
-    {/* body */}
-    <rect
-      x="62"
-      y="76"
-      width="76"
-      height="168"
-      rx="26"
-      fill="#151821"
-      stroke="#2A2E3A"
-      strokeWidth={bodySw}
-    />
-    {/* hose on the left */}
+    <rect x="2" y="2" width="44" height="44" rx="12" fill={RED2} />
     <path
-      d="M62 92 C28 108 26 150 40 186 C46 202 58 212 66 214"
-      stroke={COLORS.accent}
-      strokeWidth={hoseSw}
-      strokeLinecap="round"
-      fill="none"
+      d="M24 8 C31 16 34 21 34 27 C34 33 29.5 37 24 37 C18.5 37 14 33 14 27 C14 21 17 16 24 8 Z"
+      fill="#FFFFFF"
     />
-    {/* neck + valve + handles */}
-    <rect x="90" y="48" width="20" height="30" fill="#2A2E3A" />
-    <rect x="64" y="38" width="52" height="12" rx="6" fill={COLORS.accent} />
-    <rect x="90" y="18" width="20" height="20" rx="4" fill="#2A2E3A" transform="rotate(20 100 28)" />
-    {/* nozzle (red when red-hot) */}
-    <polygon points="100,20 132,44 104,52" fill={COLORS.error} stroke="#C92A2A" strokeWidth="3" strokeLinejoin="round" />
-    {/* label */}
-    <rect x="76" y="118" width="48" height="62" rx="8" fill="#FFFFFF" />
-    <line x1="86" y1="132" x2="114" y2="132" stroke={COLORS.secondary} strokeWidth="4" strokeLinecap="round" />
-    <line x1="86" y1="144" x2="114" y2="144" stroke={COLORS.secondary} strokeWidth="4" strokeLinecap="round" opacity="0.6" />
-    <line x1="86" y1="156" x2="106" y2="156" stroke={COLORS.secondary} strokeWidth="4" strokeLinecap="round" opacity="0.35" />
-    {/* contact shadow ticks */}
-    <rect x="62" y="236" width="76" height="6" rx="3" fill={COLORS.accent} opacity="0.25" />
+    <path
+      d="M24 20 C27.5 24 29 26.5 29 29.5 C29 32.5 26.8 34.5 24 34.5 C21.2 34.5 19 32.5 19 29.5 C19 26.5 20.5 24 24 20 Z"
+      fill={AMBER2}
+    />
   </svg>
-  );
-};
+);
 
 /**
- * Hearth/fireplace glyph: ink brick surround, warm fire inside.
- * `heat` 0..1 drives flame height/opacity and glow.
+ * Brick fireplace/hearth — flat vector: slate surround, arched firebox,
+ * base sill, masonry lines, animated multi-layer flickering flame.
+ * `heat` 0..1 grows the flame; `flick` is a per-frame 0..1 wobble so the
+ * layers shimmer without freezing.
  */
 export const HearthGlyph: FC<{
   width?: number;
   heat?: number;
+  flick?: number;
   style?: CSSProperties;
-}> = ({width = 240, heat = 0, style}) => {
+}> = ({width = 240, heat = 0, flick = 0, style}) => {
   const h = Math.max(0, Math.min(1, heat));
-  const flameH = 34 + 58 * h;
+  const f = Math.max(0, Math.min(1, flick));
+  const flameH = (30 + 62 * h) * (0.92 + 0.16 * f);
+  const baseY = 196;
   return (
     <svg
       width={width}
@@ -86,67 +115,101 @@ export const HearthGlyph: FC<{
       style={{display: 'block', overflow: 'visible', ...style}}
       aria-hidden="true"
     >
-      <ellipse cx="120" cy="226" rx="96" ry="9" fill={COLORS.ink} opacity="0.10" />
-      {/* brick surround */}
-      <rect x="34" y="26" width="172" height="190" rx="14" fill="#151821" stroke="#2A2E3A" strokeWidth="4" />
-      <rect x="34" y="26" width="172" height="26" rx="14" fill="#232836" />
-      {/* firebox */}
-      <rect x="62" y="86" width="116" height="112" rx="10" fill="#0B0D12" />
-      {/* logs */}
-      <rect x="84" y="182" width="72" height="12" rx="6" fill="#3A2E24" transform="rotate(-8 120 188)" />
-      <rect x="84" y="182" width="72" height="12" rx="6" fill="#4A3A2A" transform="rotate(8 120 188)" />
-      {/* flame */}
+      <ellipse cx="120" cy="228" rx="98" ry="8" fill={INK2} opacity="0.12" />
+      {/* surround */}
       <path
-        d={`M120 ${198 - flameH} C${150} ${198 - flameH * 0.55} ${158} ${198 - flameH * 0.28} 158 198 L82 198 C82 ${198 - flameH * 0.28} ${90} ${198 - flameH * 0.55} 120 ${198 - flameH} Z`}
-        fill={COLORS.rust}
-        opacity={0.45 + 0.55 * h}
+        d="M36 216 V64 Q36 36 64 36 H176 Q204 36 204 64 V216 Z"
+        fill={INK2}
       />
+      {/* masonry courses */}
+      <line x1="36" y1="76" x2="204" y2="76" stroke="#334155" strokeWidth="3" />
+      <line x1="36" y1="116" x2="204" y2="116" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      <line x1="36" y1="156" x2="204" y2="156" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      <line x1="86" y1="36" x2="86" y2="76" stroke="#334155" strokeWidth="3" />
+      <line x1="154" y1="36" x2="154" y2="76" stroke="#334155" strokeWidth="3" />
+      <line x1="66" y1="76" x2="66" y2="116" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      <line x1="174" y1="76" x2="174" y2="116" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      <line x1="52" y1="116" x2="52" y2="156" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      <line x1="188" y1="116" x2="188" y2="156" stroke="#334155" strokeWidth="3" opacity="0.7" />
+      {/* arched firebox */}
       <path
-        d={`M120 ${198 - flameH * 0.62} C${136} ${198 - flameH * 0.38} ${140} ${198 - flameH * 0.18} 140 198 L100 198 C100 ${198 - flameH * 0.18} ${104} ${198 - flameH * 0.38} 120 ${198 - flameH * 0.62} Z`}
-        fill={COLORS.rustBright}
+        d="M78 196 V122 Q78 86 120 86 Q162 86 162 122 V196 Z"
+        fill="#0f172a"
+      />
+      {/* flame — 3 layers */}
+      <path
+        d={`M120 ${baseY - flameH} C146 ${baseY - flameH * 0.5} 158 ${baseY - flameH * 0.26} 158 ${baseY} L82 ${baseY} C82 ${baseY - flameH * 0.26} 94 ${baseY - flameH * 0.5} 120 ${baseY - flameH} Z`}
+        fill={RED2}
         opacity={0.5 + 0.5 * h}
       />
-      {/* chimney opening */}
-      <rect x="94" y="52" width="52" height="34" rx="6" fill="#0B0D12" />
-      {/* brick courses */}
-      <line x1="44" y1="66" x2="196" y2="66" stroke="#2A2E3A" strokeWidth="3" />
-      <line x1="44" y1="106" x2="196" y2="106" stroke="#2A2E3A" strokeWidth="3" opacity="0.6" />
+      <path
+        d={`M120 ${baseY - flameH * 0.66} C136 ${baseY - flameH * 0.4} 142 ${baseY - flameH * 0.18} 142 ${baseY} L98 ${baseY} C98 ${baseY - flameH * 0.18} 104 ${baseY - flameH * 0.4} 120 ${baseY - flameH * 0.66} Z`}
+        fill={AMBER2}
+        opacity={0.55 + 0.45 * h}
+      />
+      <path
+        d={`M120 ${baseY - flameH * 0.34} C128 ${baseY - flameH * 0.2} 131 ${baseY - flameH * 0.1} 131 ${baseY} L109 ${baseY} C109 ${baseY - flameH * 0.1} 112 ${baseY - flameH * 0.2} 120 ${baseY - flameH * 0.34} Z`}
+        fill="#fde68a"
+        opacity={0.6 + 0.4 * h}
+      />
+      {/* logs — slate */}
+      <rect x="86" y="184" width="68" height="11" rx="5.5" fill="#334155" transform="rotate(-7 120 189)" />
+      <rect x="86" y="184" width="68" height="11" rx="5.5" fill={INK2} transform="rotate(7 120 189)" />
+      {/* base sill */}
+      <rect x="24" y="208" width="192" height="14" rx="7" fill="#334155" />
+      <rect x="24" y="208" width="192" height="5" rx="2.5" fill="#475569" />
     </svg>
   );
 };
 
-/** Flaming match glyph for the payoff beat ("the fire is burning"). */
-export const FlameMatchGlyph: FC<{
+/** Animated 3-flame cluster replacing the matchstick ("fire already burning"). */
+export const FlameCluster: FC<{
   width?: number;
+  /** 0..1 global flame growth. */
+  heat?: number;
+  /** Per-frame 0..1 flicker phase from the parent. */
+  flick?: number;
   style?: CSSProperties;
-}> = ({width = 160, style}) => (
-  <svg
-    width={width}
-    height={(width * 220) / 160}
-    viewBox="0 0 160 220"
-    fill="none"
-    style={{display: 'block', overflow: 'visible', ...style}}
-    aria-hidden="true"
-  >
-    <ellipse cx="80" cy="208" rx="52" ry="7" fill={COLORS.ink} opacity="0.10" />
-    {/* stick */}
-    <rect x="72" y="78" width="16" height="124" rx="8" fill="#C9A882" />
-    <rect x="72" y="78" width="16" height="124" rx="8" fill="none" stroke="#A8875F" strokeWidth="2" />
-    {/* flame head */}
-    <path
-      d="M80 6 C104 34 112 52 112 72 C112 88 97 96 80 96 C63 96 48 88 48 72 C48 52 56 34 80 6 Z"
-      fill={COLORS.rust}
-      stroke={COLORS.rust}
-      strokeWidth="2"
-      strokeLinejoin="round"
-    />
-    <path
-      d="M80 44 C92 58 96 66 96 76 C96 84 89 88 80 88 C71 88 64 84 64 76 C64 66 68 58 80 44 Z"
-      fill={COLORS.rustBright}
-    />
-    {/* struck sparks */}
-    <circle cx="40" cy="30" r="4" fill={COLORS.rustBright} />
-    <circle cx="122" cy="24" r="3" fill={COLORS.rustBright} opacity="0.7" />
-    <circle cx="128" cy="58" r="3" fill={COLORS.rustBright} opacity="0.5" />
-  </svg>
-);
+}> = ({width = 120, heat = 0, flick = 0, style}) => {
+  const h = Math.max(0, Math.min(1, heat));
+  const f = Math.max(0, Math.min(1, flick));
+  const flames = [
+    {cx: 34, w: 26, h: 34, delay: 0},
+    {cx: 62, w: 32, h: 48, delay: 0.33},
+    {cx: 90, w: 26, h: 38, delay: 0.66},
+  ];
+  return (
+    <svg
+      width={width}
+      height={(width * 64) / 124}
+      viewBox="0 0 124 64"
+      fill="none"
+      style={{display: 'block', overflow: 'visible', ...style}}
+      aria-hidden="true"
+    >
+      {/* burning bar base */}
+      <rect x="10" y="52" width="104" height="8" rx="4" fill={INK2} />
+      <rect x="10" y="52" width="104" height="3" rx="1.5" fill={AMBER2} opacity={0.4 + 0.6 * h} />
+      {flames.map((fl, i) => {
+        const wob = Math.sin((f + fl.delay) * Math.PI * 2);
+        const fh = fl.h * (0.25 + 0.75 * h) * (1 + 0.14 * wob);
+        const lean = 3 * wob;
+        const baseY = 52;
+        return (
+          <g key={i}>
+            <path
+              d={`M${fl.cx - fl.w / 2} ${baseY} C${fl.cx - fl.w * 0.32} ${baseY - fh * 0.45} ${fl.cx + lean} ${baseY - fh * 0.72} ${fl.cx + lean} ${baseY - fh} C${fl.cx + lean + fl.w * 0.3} ${baseY - fh * 0.72} ${fl.cx + fl.w * 0.34} ${baseY - fh * 0.45} ${fl.cx + fl.w / 2} ${baseY} Z`}
+              fill={RED2}
+              opacity={0.45 + 0.55 * h}
+            />
+            <path
+              d={`M${fl.cx - fl.w * 0.24} ${baseY} C${fl.cx - fl.w * 0.14} ${baseY - fh * 0.34} ${fl.cx + lean * 0.6} ${baseY - fh * 0.55} ${fl.cx + lean * 0.6} ${baseY - fh * 0.68} C${fl.cx + lean * 0.6 + fl.w * 0.14} ${baseY - fh * 0.48} ${fl.cx + fl.w * 0.16} ${baseY - fh * 0.3} ${fl.cx + fl.w * 0.24} ${baseY} Z`}
+              fill={AMBER2}
+              opacity={0.5 + 0.5 * h}
+            />
+          </g>
+        );
+      })}
+    </svg>
+  );
+};

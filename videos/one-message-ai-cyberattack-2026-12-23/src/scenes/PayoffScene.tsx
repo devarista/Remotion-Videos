@@ -3,7 +3,6 @@ import {ArrowRight, Warning} from '@phosphor-icons/react';
 import {interpolateColors, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {SceneCard} from '../../../../src/shared/components/SceneKit';
-import {DoodleCircle} from '../../../../src/shared/components/Doodle';
 import {COLORS} from '../constants';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {
@@ -16,7 +15,7 @@ import {
   wiggle,
 } from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {FlameMatchGlyph, HearthGlyph} from '../illustrations';
+import {FlameCluster, HearthGlyph} from '../illustrations';
 
 /**
  * PAYOFF — "Fire took centuries of hearths and fire codes. AI gives no such
@@ -63,6 +62,7 @@ export const PayoffScene: FC = () => {
   const codesIn = enterAt(frame, cAnd, 10);
   const codesPop = springPop(frame, fps, cCodes, 11, 235, 0.65);
   const heat = tween(frame, cCodes, 30, 0, 1);
+  const flick = 0.5 + 0.5 * Math.sin(frame * 0.55);
   const noTimeIn = enterAt(frame, cAi, 10);
   const noTimeTone = tween(frame, cNo, 8, 0, 1);
   const noTimePulse = hit(frame, cTime, 8, 0.55);
@@ -75,7 +75,7 @@ export const PayoffScene: FC = () => {
   const warningIn = enterAt(frame, cAttackers, 10);
   const warningPop = springPop(frame, fps, cEdge, 11, 240, 0.65);
   const warningPulse = hit(frame, cEdge, 8, 0.55);
-  const ringP = easeProgress(frame, cHearths2, 22);
+  const ringP = easeProgress(frame, cHearths2, 22); // kept: pill entrance timing reference
 
   const noTimeColor = interpolateColors(noTimeTone, [0, 1], [
     COLORS.secondary,
@@ -131,7 +131,7 @@ export const PayoffScene: FC = () => {
               transformOrigin: 'center center',
             }}
           >
-            <HearthGlyph width={210} heat={heat} />
+            <HearthGlyph width={210} heat={heat} flick={flick} />
             <span
               style={{
                 fontFamily: monoFontFamily,
@@ -297,15 +297,17 @@ export const PayoffScene: FC = () => {
               alignSelf: 'stretch',
             }}
           >
-            {/* circled "hearths" token reuses the build word */}
+            {/* highlighted "hearths" pill reuses the build word */}
             <span
               style={{
-                position: 'relative',
                 display: 'inline-flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                height: 96,
-                padding: '0 34px',
+                height: 68,
+                padding: '0 30px',
+                borderRadius: 999,
+                backgroundColor: '#1e293b',
+                border: '2px solid #3b82f6',
                 opacity: hearths2In,
                 transform: `scale(${0.94 + 0.06 * hearths2In})`,
                 transformOrigin: 'left center',
@@ -323,27 +325,19 @@ export const PayoffScene: FC = () => {
               >
                 hearths
               </span>
-              <DoodleCircle
-                progress={ringP > 0 ? 1 : 0}
-                width={220}
-                height={128}
-                color={COLORS.accentBright}
-                rotate={-2}
-                style={{position: 'absolute', left: '50%', top: '50%', transform: 'translate(-50%, -54%)'}}
-              />
             </span>
 
-            {/* burning match */}
+            {/* animated 3-flame cluster on the burning bar */}
             <span
               style={{
                 display: 'inline-flex',
                 alignItems: 'flex-end',
                 opacity: matchIn,
-                transform: `translateY(${(1 - matchIn) * 10}px) rotate(${wiggle(frame, cBurning, 4, 8, 0.9)}deg) scale(${0.94 + 0.06 * matchPop})`,
+                transform: `translateY(${(1 - matchIn) * 10}px) scale(${0.94 + 0.06 * matchPop})`,
                 transformOrigin: 'bottom center',
               }}
             >
-              <FlameMatchGlyph width={92} />
+              <FlameCluster width={150} heat={matchIn} flick={flick} />
             </span>
             <span
               style={{

@@ -1,5 +1,5 @@
 import type {FC} from 'react';
-import {Warning} from '@phosphor-icons/react';
+import {Warning, Shield} from '@phosphor-icons/react';
 import {interpolateColors, useCurrentFrame, useVideoConfig} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {SceneCard} from '../../../../src/shared/components/SceneKit';
@@ -70,17 +70,22 @@ export const Delay1Scene: FC = () => {
     -5 * hit(frame, cWay + 1, 8, 0.55) - 5 * hit(frame, cIn + 1, 8, 0.55);
   const buddyTilt = wiggle(frame, cIn, 6, 8, 0.85);
 
-  // dot grid positions (precomputed radii from center) — 4 rings, 62px apart
-  // (5 rings read as noise at phone size; only the outermost ring overflows).
-  const DOTS: Array<{x: number; y: number; d: number}> = [];
-  for (let r = 0; r < 4; r++) {
-    const ring = 1 + r * 2;
-    for (let i = 0; i < ring * 6; i++) {
-      const ang = (i / (ring * 6)) * Math.PI * 2 + r * 0.35;
-      const rad = r * 62;
-      DOTS.push({x: 391 + rad * Math.cos(ang), y: 300 + rad * Math.sin(ang) * 0.72, d: r});
+  // Radial node-expansion field: 1 centre spawns breach nodes along 8 rays.
+  // Field box is 782×470 at top 122, so local centre is (391, 235).
+  const CENTER = {x: 391, y: 235};
+  const RAYS = Array.from({length: 8}, (_, i) => (i * Math.PI) / 4 + 0.2);
+  const NODES: Array<{x: number; y: number; dist: number; ray: number; idx: number}> = [];
+  RAYS.forEach((ang, ray) => {
+    for (let k = 1; k <= 4; k++) {
+      const dist = k * 52;
+      const x = CENTER.x + Math.cos(ang) * dist;
+      const y = CENTER.y + Math.sin(ang) * dist * 0.78;
+      if (x > 40 && x < 742 && y > 36 && y < 434) {
+        NODES.push({x, y, dist, ray, idx: k});
+      }
     }
-  }
+  });
+  const RING_R = 210;
 
   return (
     <Layout beatIndex={1}>
@@ -116,7 +121,7 @@ export const Delay1Scene: FC = () => {
               opacity: unitIn,
             }}
           >
-            1 MESSAGE ×{fmtInt(ticker)}
+            EXPLOIT PATHS ×{fmtInt(ticker)}
           </span>
           <span
             style={{
@@ -136,7 +141,7 @@ export const Delay1Scene: FC = () => {
           </span>
         </div>
 
-        {/* dot field: one orange unit -> waves -> grid */}
+        {/* radial field: vectors + breach nodes -> dashed LIMIT ring */}
         <div
           style={{
             position: 'absolute',
@@ -150,47 +155,86 @@ export const Delay1Scene: FC = () => {
             overflow: 'hidden',
           }}
         >
-          {DOTS.map((dot, i) => {
-            const born = cBy + Math.round(dot.d * 4 + (i % 5));
+          <svg
+            width={782}
+            height={470}
+            viewBox="0 0 782 470"
+            fill="none"
+            style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}
+          >
+            {/* dashed outer LIMIT ring */}
+            <ellipse
+              cx={CENTER.x}
+              cy={CENTER.y}
+              rx={RING_R}
+              ry={RING_R * 0.78}
+              stroke={limitColor}
+              strokeWidth={4}
+              strokeDasharray="12 10"
+              opacity={0.25 + 0.75 * limitP}
+            />
+            {/* dashed vectors spawning outward */}
+            {RAYS.map((ang, ray) => {
+              const p = easeProgress(frame, cBy + ray * 2, 18);
+              const tipX = CENTER.x + Math.cos(ang) * RING_R;
+              const tipY = CENTER.y + Math.sin(ang) * RING_R * 0.78;
+              return (
+                <line
+                  key={ray}
+                  x1={CENTER.x}
+                  y1={CENTER.y}
+                  x2={CENTER.x + (tipX - CENTER.x) * p}
+                  y2={CENTER.y + (tipY - CENTER.y) * p}
+                  stroke="#ef4444"
+                  strokeWidth={3}
+                  strokeDasharray="8 7"
+                  strokeLinecap="round"
+                  opacity={0.35 + 0.65 * p}
+                />
+              );
+            })}
+          </svg>
+          {/* breach nodes */}
+          {NODES.map((n, i) => {
+            const born = cBy + Math.round(n.dist / 13) + (n.ray % 4);
             const on = enterAt(frame, born, 8);
-            const overLimit =
-              dot.d >= 3 && frame >= cNew ? limitTone : 0;
+            const breach = n.dist >= 156 && frame >= cNew ? limitTone : 0;
             return (
               <div
                 key={i}
                 style={{
                   position: 'absolute',
-                  left: dot.x - 22,
-                  top: dot.y - 122,
-                  width: 44,
-                  height: 44,
-                  borderRadius: 22,
-                  backgroundColor:
-                    dot.d === 0
-                      ? COLORS.rust
-                      : interpolateColors(overLimit, [0, 1], [
-                          `rgba(232,69,28,${0.35 + 0.1 * unitIn})`,
-                          COLORS.error,
-                        ]),
-                  opacity: dot.d === 0 ? unitIn : on * waveP,
-                  transform: `scale(${dot.d === 0 ? 0.9 + 0.1 * unitPop : 0.5 + 0.5 * on})`,
+                  left: n.x - 18,
+                  top: n.y - 18,
+                  width: 36,
+                  height: 36,
+                  borderRadius: 18,
+                  backgroundColor: interpolateColors(breach, [0, 1], [
+                    '#f59e0b',
+                    '#ef4444',
+                  ]),
+                  border: `2px solid ${breach > 0.5 ? '#ef4444' : '#b45309'}`,
+                  opacity: on * (0.25 + 0.75 * waveP),
+                  transform: `scale(${0.55 + 0.45 * on})`,
                   transformOrigin: 'center center',
                 }}
               />
             );
           })}
-          {/* red limit line across the field */}
+          {/* centre unit */}
           <div
             style={{
               position: 'absolute',
-              left: 0,
-              right: 0,
-              top: 180,
-              height: 4,
-              backgroundColor: limitColor,
-              transformOrigin: 'left center',
-              transform: `scaleX(${limitP})`,
-              opacity: 0.25 + 0.75 * limitP,
+              left: CENTER.x - 26,
+              top: CENTER.y - 26,
+              width: 52,
+              height: 52,
+              borderRadius: 26,
+              backgroundColor: '#ef4444',
+              border: '3px solid #b91c1c',
+              opacity: unitIn,
+              transform: `scale(${0.9 + 0.1 * unitPop})`,
+              transformOrigin: 'center center',
             }}
           />
           <div
@@ -212,13 +256,15 @@ export const Delay1Scene: FC = () => {
                 fontFamily: monoFontFamily,
                 fontSize: 24,
                 fontWeight: 700,
+                letterSpacing: 1.4,
                 color: '#D92D2D',
                 lineHeight: 1,
                 whiteSpace: 'nowrap',
               }}
             >
-              limit
+              LIMIT
             </span>
+            <Shield size={20} weight="fill" color={COLORS.accent} />
           </div>
         </div>
 
