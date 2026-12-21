@@ -107,6 +107,8 @@ Search the web immediately before writing a single line of script.
 
 ### Step 2: Script (Strict 7-Beat Retention Arc)
 Target **40-50s** (hard cap **50.0 s** — never exceed) at **+15% narration pace** (~100-150 words total). Explain with ONE everyday analogy + a short repeatable formula; cut context that does not serve the loop:
+
+**Story structure selection (mandatory — choose per topic before drafting any beat).** Every video runs on exactly one of the five structures in the `tech-shorts-remotion` skill's House Style v3.12 library (`myth-reality` — Myth → Reality; `versus-showdown` — A vs. B + Tiebreaker; `mini-post-mortem` — Symptom → Culprit → Fix; `zoom-out-domino` — Zoom-Out / Domino Effect; `before-after-metric` — Before → After Metric Drop); it governs the narrative movement of the whole 7-beat arc (Delay 1 still uses its rolled v3.8 archetype). If two fit, pick the one whose payoff is most concrete. Record `Story structure: <id> — <name>` + a one-line topic mapping in the Review Gate and under the `Delay 1 archetype:` header in `script.md`.
 1. **Hook (0-5s):** Bold, contrarian, or high-stakes claim tied directly to the title. Zero intros, zero "Hey guys," zero channel name.
 2. **Delay 1 (5-10s):** Deepen the tension, challenge the default assumption or raise the stakes without giving away the answer — written in the archetype rolled per the `tech-shorts-remotion` skill's House Style v3.8 (deterministic sha256 roll seeded by the project slug, skipping the last two recorded videos' archetypes; legacy runs compute the same roll). Never default to "You picture X. Wrong." or the expectation-panel + `WrongStamp` layout unless the roll lands on `myth-bust-wrong-stamp`.
 3. **Delay 2 (10-18s):** Concrete stake, number, or twist that escalates the problem.
@@ -123,6 +125,7 @@ Before finalizing the Hook beat, search the web for current high-retention Short
 ### Step 3: Mandatory Review Gate (STOP Before Coding)
 Do **not** generate Remotion code, audio, or render anything yet. Output only:
 - **Default Hook** (the researched best, labelled RECOMMENDED and already used in the script below) **+ 2 Alternatives** (ranked by viral/controversy score).
+- **Story structure (v3.12, mandatory):** `Story structure: <id> — <name>` + a one-line topic mapping; the full script and storyboard follow that structure's flow and visual fit.
 - **Full 7-Beat Script** (already humanized with the `humanizer` skill — facts, numbers, names and beat lengths unchanged) with word count and estimated duration at `+15%` narration pace (`40-50s`, hard cap 50.0s).
 - **Beat-by-Beat Storyboard Table** (`Beat | Time / Frames | Green Box (live caption chunks) | Main Stage (Expanded) | Illustrations / Icons | Accent Focus`).
 - **Verified Facts & Sources** (brief bullet list of key facts/dates checked).
