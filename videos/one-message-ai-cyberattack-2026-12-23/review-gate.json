@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "one-message-ai-cyberattack-2026-12-23",
+  "status": "approved",
+  "narration": {
+    "hook": "Jamie Dimon called AI defense buying a fire extinguisher from the arsonists.",
+    "delay1": "Now multiply that by every powerful model. Every stronger release hands attackers a new way in.",
+    "delay2": "Nadella backs him. Companies had a week to test a patch. Now they may have minutes. One flaw is all an attacker needs. Defenders must fix every one.",
+    "rehook": "Left unchecked, that turns into a permanent tax on every business.",
+    "answer": "So Nadella wants a structural advantage for defence. Powerful models reach defenders early. Defence mixes models from many labs, priced by compute, not token profit.",
+    "payoff": "Fire took centuries of hearths and fire codes. AI gives no such time. Build the hearths while the fire is burning, or attackers keep the edge.",
+    "closing": "What do you think? Who should get the powerful AI first?"
+  },
+  "narrationSha256": "67f4c3a23da2f7454dfed7d956f799876833a170ac7df861c51d7811d6b43d34",
+  "note": "Workspace gate bound to videos/one-message-ai-cyberattack-2026-12-23. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal one-message-ai-cyberattack-2026-12-23`, then approve with --quote.",
+  "sealedAt": "2026-12-21T14:32:47+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-21T14:33:41+00:00",
+    "quote": "proceed to production"
+  }
+}

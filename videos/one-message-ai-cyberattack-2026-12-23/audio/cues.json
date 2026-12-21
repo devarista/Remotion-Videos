@@ -1,0 +1,476 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for one-message-ai-cyberattack-2026-12-23 (43.87 s cut, 1316 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word boundary index inside the beat's timeline words (same indices as timeline.json / mix_audio.py); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Key-line protection (video.json mix.keyLines): arsonists 3.32-3.95 s (single impact_hit on 'arsonists'); minutes 13.82-14.35 s (single impact_hit on 'minutes', week strike lands during the word); permanent tax 20.43-21.10 s (single impact on 'tax'); structural advantage 23.45-24.25 s (single chime_draw on 'structural', no other cues inside the window).",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "extinguisher glyph enters on 'Jamie'"
+    },
+    {
+      "beat": "hook",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.05,
+      "note": "quote block enters on 'called'"
+    },
+    {
+      "beat": "hook",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "red strike draws on 'fire extinguisher'"
+    },
+    {
+      "beat": "hook",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "arsonist tag slams on 'arsonists' (protected line, single accent; lowered after QA)"
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "dot field enters on 'Now'"
+    },
+    {
+      "beat": "delay1",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "single orange unit dot pops on 'multiply'"
+    },
+    {
+      "beat": "delay1",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "concentric waves + xN ticker start on 'every'"
+    },
+    {
+      "beat": "delay1",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "releases strip enters on 'release'"
+    },
+    {
+      "beat": "delay1",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.0,
+      "note": "red limit line crosses on 'way' (new way in)"
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "timer card enters on 'Companies'"
+    },
+    {
+      "beat": "delay2",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "1 WEEK hero settles on 'week'"
+    },
+    {
+      "beat": "delay2",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "minutes slams, week strikes through (protected line, single accent; lowered after QA)"
+    },
+    {
+      "beat": "delay2",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "one-flaw vs fix-every-one cards enter on 'One'"
+    },
+    {
+      "beat": "delay2",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "red flaw dot lands on 'flaw'"
+    },
+    {
+      "beat": "delay2",
+      "word": 25,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "fix dots light on 'fix'"
+    },
+    {
+      "beat": "delay2",
+      "word": 26,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.5,
+      "pan": 0.15,
+      "note": "'every' pulse on fix grid"
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "dark ink card + lever enters on 'Left'"
+    },
+    {
+      "beat": "rehook",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.05,
+      "note": "unchecked lever flips on 'unchecked'"
+    },
+    {
+      "beat": "rehook",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "PERMANENT TAX hero enters on 'permanent'"
+    },
+    {
+      "beat": "rehook",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "impact_hit_03",
+      "stem": "signature",
+      "gainDb": -12.8,
+      "pan": 0.0,
+      "note": "tax slams (protected line, single accent; lowered after QA)"
+    },
+    {
+      "beat": "rehook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.05,
+      "note": "bill tape enters on 'on' (every business)"
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 1,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "shield advantage card enters on 'Nadella'"
+    },
+    {
+      "beat": "answer",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "structural advantage draws on (protected line, single chime)"
+    },
+    {
+      "beat": "answer",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "early-access strip enters on 'Powerful'"
+    },
+    {
+      "beat": "answer",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "EARLY ACCESS badge lands on 'early'"
+    },
+    {
+      "beat": "answer",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "mixed-model chips enter on 'Defence'"
+    },
+    {
+      "beat": "answer",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.05,
+      "note": "pricing row enters on 'priced'"
+    },
+    {
+      "beat": "answer",
+      "word": 21,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.0,
+      "note": "priced-by-compute chip pops on 'compute'"
+    },
+    {
+      "beat": "answer",
+      "word": 22,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.1,
+      "note": "token-profit chip struck on 'not'"
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "hearth card enters on 'Fire'"
+    },
+    {
+      "beat": "payoff",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "centuries label settles on 'centuries'"
+    },
+    {
+      "beat": "payoff",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.05,
+      "note": "hearths + fire codes card enters on 'and'"
+    },
+    {
+      "beat": "payoff",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.1,
+      "note": "'no such time' flips red on 'no'"
+    },
+    {
+      "beat": "payoff",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.05,
+      "note": "build strip enters on 'Build'"
+    },
+    {
+      "beat": "payoff",
+      "word": 20,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -12.5,
+      "pan": 0.1,
+      "note": "burning match lands on 'burning'"
+    },
+    {
+      "beat": "payoff",
+      "word": 25,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -11.0,
+      "pan": 0.0,
+      "note": "attackers-keep-the-edge warning slams on 'edge'"
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "question heading enters on 'What'"
+    },
+    {
+      "beat": "closing",
+      "word": 3,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.0,
+      "note": "debate doors enter on 'think?'"
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "ATTACKERS door pops on 'Who'"
+    },
+    {
+      "beat": "closing",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "DEFENDERS door enters on 'get'"
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": 2850,
+      "sound": "settle_chime_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "soft settle chime after narration tail"
+    }
+  ]
+}

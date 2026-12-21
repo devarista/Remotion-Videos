@@ -1,0 +1,841 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1316,
+  "totalDurationSec": 43.867,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Jamie Dimon called AI defense buying a fire extinguisher from the arsonists.",
+      "startFrame": 0,
+      "durationInFrames": 131,
+      "startSec": 0.0,
+      "narrationSec": 4.079
+    },
+    {
+      "id": "delay1",
+      "text": "Now multiply that by every powerful model. Every stronger release hands attackers a new way in.",
+      "startFrame": 131,
+      "durationInFrames": 163,
+      "startSec": 4.3667,
+      "narrationSec": 5.1577
+    },
+    {
+      "id": "delay2",
+      "text": "Nadella backs him. Companies had a week to test a patch. Now they may have minutes. One flaw is all an attacker needs. Defenders must fix every one.",
+      "startFrame": 294,
+      "durationInFrames": 269,
+      "startSec": 9.8,
+      "narrationSec": 8.6982
+    },
+    {
+      "id": "rehook",
+      "text": "Left unchecked, that turns into a permanent tax on every business.",
+      "startFrame": 563,
+      "durationInFrames": 115,
+      "startSec": 18.7667,
+      "narrationSec": 3.5463
+    },
+    {
+      "id": "answer",
+      "text": "So Nadella wants a structural advantage for defence. Powerful models reach defenders early. Defence mixes models from many labs, priced by compute, not token profit.",
+      "startFrame": 678,
+      "durationInFrames": 287,
+      "startSec": 22.6,
+      "narrationSec": 9.2146
+    },
+    {
+      "id": "payoff",
+      "text": "Fire took centuries of hearths and fire codes. AI gives no such time. Build the hearths while the fire is burning, or attackers keep the edge.",
+      "startFrame": 965,
+      "durationInFrames": 244,
+      "startSec": 32.1667,
+      "narrationSec": 7.7798
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Who should get the powerful AI first?",
+      "startFrame": 1209,
+      "durationInFrames": 107,
+      "startSec": 40.3,
+      "narrationSec": 2.8878
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Jamie",
+      "start": 0.06,
+      "end": 0.44
+    },
+    {
+      "segment": "hook",
+      "text": "Dimon",
+      "start": 0.451,
+      "end": 0.777
+    },
+    {
+      "segment": "hook",
+      "text": "called",
+      "start": 0.788,
+      "end": 1.082
+    },
+    {
+      "segment": "hook",
+      "text": "AI",
+      "start": 1.103,
+      "end": 1.375
+    },
+    {
+      "segment": "hook",
+      "text": "defense",
+      "start": 1.386,
+      "end": 1.875
+    },
+    {
+      "segment": "hook",
+      "text": "buying",
+      "start": 1.886,
+      "end": 2.093
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 2.103,
+      "end": 2.158
+    },
+    {
+      "segment": "hook",
+      "text": "fire",
+      "start": 2.169,
+      "end": 2.582
+    },
+    {
+      "segment": "hook",
+      "text": "extinguisher",
+      "start": 2.593,
+      "end": 3.103
+    },
+    {
+      "segment": "hook",
+      "text": "from",
+      "start": 3.114,
+      "end": 3.234
+    },
+    {
+      "segment": "hook",
+      "text": "the",
+      "start": 3.245,
+      "end": 3.31
+    },
+    {
+      "segment": "hook",
+      "text": "arsonists",
+      "start": 3.321,
+      "end": 3.897
+    },
+    {
+      "segment": "delay1",
+      "text": "Now",
+      "start": 4.427,
+      "end": 4.644
+    },
+    {
+      "segment": "delay1",
+      "text": "multiply",
+      "start": 4.655,
+      "end": 5.122
+    },
+    {
+      "segment": "delay1",
+      "text": "that",
+      "start": 5.133,
+      "end": 5.253
+    },
+    {
+      "segment": "delay1",
+      "text": "by",
+      "start": 5.264,
+      "end": 5.416
+    },
+    {
+      "segment": "delay1",
+      "text": "every",
+      "start": 5.47,
+      "end": 5.742
+    },
+    {
+      "segment": "delay1",
+      "text": "powerful",
+      "start": 5.753,
+      "end": 6.209
+    },
+    {
+      "segment": "delay1",
+      "text": "model",
+      "start": 6.22,
+      "end": 6.557
+    },
+    {
+      "segment": "delay1",
+      "text": "Every",
+      "start": 7.027,
+      "end": 7.288
+    },
+    {
+      "segment": "delay1",
+      "text": "stronger",
+      "start": 7.299,
+      "end": 7.658
+    },
+    {
+      "segment": "delay1",
+      "text": "release",
+      "start": 7.668,
+      "end": 7.984
+    },
+    {
+      "segment": "delay1",
+      "text": "hands",
+      "start": 7.994,
+      "end": 8.223
+    },
+    {
+      "segment": "delay1",
+      "text": "attackers",
+      "start": 8.234,
+      "end": 8.668
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 8.679,
+      "end": 8.701
+    },
+    {
+      "segment": "delay1",
+      "text": "new",
+      "start": 8.712,
+      "end": 8.951
+    },
+    {
+      "segment": "delay1",
+      "text": "way",
+      "start": 8.962,
+      "end": 9.147
+    },
+    {
+      "segment": "delay1",
+      "text": "in",
+      "start": 9.157,
+      "end": 9.342
+    },
+    {
+      "segment": "delay2",
+      "text": "Nadella",
+      "start": 9.86,
+      "end": 10.251
+    },
+    {
+      "segment": "delay2",
+      "text": "backs",
+      "start": 10.262,
+      "end": 10.523
+    },
+    {
+      "segment": "delay2",
+      "text": "him",
+      "start": 10.534,
+      "end": 10.675
+    },
+    {
+      "segment": "delay2",
+      "text": "Companies",
+      "start": 11.145,
+      "end": 11.558
+    },
+    {
+      "segment": "delay2",
+      "text": "had",
+      "start": 11.569,
+      "end": 11.678
+    },
+    {
+      "segment": "delay2",
+      "text": "a",
+      "start": 11.689,
+      "end": 11.743
+    },
+    {
+      "segment": "delay2",
+      "text": "week",
+      "start": 11.754,
+      "end": 11.939
+    },
+    {
+      "segment": "delay2",
+      "text": "to",
+      "start": 11.95,
+      "end": 12.004
+    },
+    {
+      "segment": "delay2",
+      "text": "test",
+      "start": 12.015,
+      "end": 12.265
+    },
+    {
+      "segment": "delay2",
+      "text": "a",
+      "start": 12.276,
+      "end": 12.308
+    },
+    {
+      "segment": "delay2",
+      "text": "patch",
+      "start": 12.319,
+      "end": 12.71
+    },
+    {
+      "segment": "delay2",
+      "text": "Now",
+      "start": 13.18,
+      "end": 13.387
+    },
+    {
+      "segment": "delay2",
+      "text": "they",
+      "start": 13.398,
+      "end": 13.485
+    },
+    {
+      "segment": "delay2",
+      "text": "may",
+      "start": 13.496,
+      "end": 13.67
+    },
+    {
+      "segment": "delay2",
+      "text": "have",
+      "start": 13.68,
+      "end": 13.811
+    },
+    {
+      "segment": "delay2",
+      "text": "minutes",
+      "start": 13.822,
+      "end": 14.224
+    },
+    {
+      "segment": "delay2",
+      "text": "One",
+      "start": 14.694,
+      "end": 14.922
+    },
+    {
+      "segment": "delay2",
+      "text": "flaw",
+      "start": 14.933,
+      "end": 15.292
+    },
+    {
+      "segment": "delay2",
+      "text": "is",
+      "start": 15.346,
+      "end": 15.466
+    },
+    {
+      "segment": "delay2",
+      "text": "all",
+      "start": 15.477,
+      "end": 15.64
+    },
+    {
+      "segment": "delay2",
+      "text": "an",
+      "start": 15.65,
+      "end": 15.716
+    },
+    {
+      "segment": "delay2",
+      "text": "attacker",
+      "start": 15.727,
+      "end": 16.129
+    },
+    {
+      "segment": "delay2",
+      "text": "needs",
+      "start": 16.14,
+      "end": 16.487
+    },
+    {
+      "segment": "delay2",
+      "text": "Defenders",
+      "start": 16.957,
+      "end": 17.425
+    },
+    {
+      "segment": "delay2",
+      "text": "must",
+      "start": 17.436,
+      "end": 17.653
+    },
+    {
+      "segment": "delay2",
+      "text": "fix",
+      "start": 17.664,
+      "end": 17.881
+    },
+    {
+      "segment": "delay2",
+      "text": "every",
+      "start": 17.903,
+      "end": 18.077
+    },
+    {
+      "segment": "delay2",
+      "text": "one",
+      "start": 18.088,
+      "end": 18.316
+    },
+    {
+      "segment": "rehook",
+      "text": "Left",
+      "start": 18.827,
+      "end": 19.153
+    },
+    {
+      "segment": "rehook",
+      "text": "unchecked",
+      "start": 19.164,
+      "end": 19.577
+    },
+    {
+      "segment": "rehook",
+      "text": "that",
+      "start": 19.707,
+      "end": 19.837
+    },
+    {
+      "segment": "rehook",
+      "text": "turns",
+      "start": 19.848,
+      "end": 20.131
+    },
+    {
+      "segment": "rehook",
+      "text": "into",
+      "start": 20.142,
+      "end": 20.338
+    },
+    {
+      "segment": "rehook",
+      "text": "a",
+      "start": 20.348,
+      "end": 20.424
+    },
+    {
+      "segment": "rehook",
+      "text": "permanent",
+      "start": 20.435,
+      "end": 20.838
+    },
+    {
+      "segment": "rehook",
+      "text": "tax",
+      "start": 20.848,
+      "end": 21.207
+    },
+    {
+      "segment": "rehook",
+      "text": "on",
+      "start": 21.218,
+      "end": 21.37
+    },
+    {
+      "segment": "rehook",
+      "text": "every",
+      "start": 21.424,
+      "end": 21.609
+    },
+    {
+      "segment": "rehook",
+      "text": "business",
+      "start": 21.62,
+      "end": 22.131
+    },
+    {
+      "segment": "answer",
+      "text": "So",
+      "start": 22.66,
+      "end": 22.866
+    },
+    {
+      "segment": "answer",
+      "text": "Nadella",
+      "start": 22.877,
+      "end": 23.193
+    },
+    {
+      "segment": "answer",
+      "text": "wants",
+      "start": 23.204,
+      "end": 23.388
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 23.399,
+      "end": 23.443
+    },
+    {
+      "segment": "answer",
+      "text": "structural",
+      "start": 23.454,
+      "end": 23.899
+    },
+    {
+      "segment": "answer",
+      "text": "advantage",
+      "start": 23.91,
+      "end": 24.269
+    },
+    {
+      "segment": "answer",
+      "text": "for",
+      "start": 24.28,
+      "end": 24.399
+    },
+    {
+      "segment": "answer",
+      "text": "defence",
+      "start": 24.41,
+      "end": 24.899
+    },
+    {
+      "segment": "answer",
+      "text": "Powerful",
+      "start": 25.369,
+      "end": 25.826
+    },
+    {
+      "segment": "answer",
+      "text": "models",
+      "start": 25.837,
+      "end": 26.206
+    },
+    {
+      "segment": "answer",
+      "text": "reach",
+      "start": 26.217,
+      "end": 26.456
+    },
+    {
+      "segment": "answer",
+      "text": "defenders",
+      "start": 26.467,
+      "end": 26.869
+    },
+    {
+      "segment": "answer",
+      "text": "early",
+      "start": 26.891,
+      "end": 27.206
+    },
+    {
+      "segment": "answer",
+      "text": "Defence",
+      "start": 27.676,
+      "end": 28.067
+    },
+    {
+      "segment": "answer",
+      "text": "mixes",
+      "start": 28.078,
+      "end": 28.361
+    },
+    {
+      "segment": "answer",
+      "text": "models",
+      "start": 28.372,
+      "end": 28.73
+    },
+    {
+      "segment": "answer",
+      "text": "from",
+      "start": 28.741,
+      "end": 28.883
+    },
+    {
+      "segment": "answer",
+      "text": "many",
+      "start": 28.894,
+      "end": 29.154
+    },
+    {
+      "segment": "answer",
+      "text": "labs",
+      "start": 29.165,
+      "end": 29.6
+    },
+    {
+      "segment": "answer",
+      "text": "priced",
+      "start": 29.72,
+      "end": 29.991
+    },
+    {
+      "segment": "answer",
+      "text": "by",
+      "start": 30.002,
+      "end": 30.122
+    },
+    {
+      "segment": "answer",
+      "text": "compute",
+      "start": 30.133,
+      "end": 30.491
+    },
+    {
+      "segment": "answer",
+      "text": "not",
+      "start": 30.73,
+      "end": 30.915
+    },
+    {
+      "segment": "answer",
+      "text": "token",
+      "start": 30.926,
+      "end": 31.23
+    },
+    {
+      "segment": "answer",
+      "text": "profit",
+      "start": 31.241,
+      "end": 31.633
+    },
+    {
+      "segment": "payoff",
+      "text": "Fire",
+      "start": 32.227,
+      "end": 32.585
+    },
+    {
+      "segment": "payoff",
+      "text": "took",
+      "start": 32.596,
+      "end": 32.694
+    },
+    {
+      "segment": "payoff",
+      "text": "centuries",
+      "start": 32.705,
+      "end": 33.151
+    },
+    {
+      "segment": "payoff",
+      "text": "of",
+      "start": 33.161,
+      "end": 33.227
+    },
+    {
+      "segment": "payoff",
+      "text": "hearths",
+      "start": 33.238,
+      "end": 33.661
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 33.672,
+      "end": 33.759
+    },
+    {
+      "segment": "payoff",
+      "text": "fire",
+      "start": 33.77,
+      "end": 34.096
+    },
+    {
+      "segment": "payoff",
+      "text": "codes",
+      "start": 34.107,
+      "end": 34.509
+    },
+    {
+      "segment": "payoff",
+      "text": "AI",
+      "start": 34.979,
+      "end": 35.327
+    },
+    {
+      "segment": "payoff",
+      "text": "gives",
+      "start": 35.338,
+      "end": 35.523
+    },
+    {
+      "segment": "payoff",
+      "text": "no",
+      "start": 35.534,
+      "end": 35.664
+    },
+    {
+      "segment": "payoff",
+      "text": "such",
+      "start": 35.675,
+      "end": 35.892
+    },
+    {
+      "segment": "payoff",
+      "text": "time",
+      "start": 35.903,
+      "end": 36.197
+    },
+    {
+      "segment": "payoff",
+      "text": "Build",
+      "start": 36.667,
+      "end": 36.938
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 36.949,
+      "end": 37.004
+    },
+    {
+      "segment": "payoff",
+      "text": "hearths",
+      "start": 37.014,
+      "end": 37.351
+    },
+    {
+      "segment": "payoff",
+      "text": "while",
+      "start": 37.362,
+      "end": 37.471
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 37.482,
+      "end": 37.547
+    },
+    {
+      "segment": "payoff",
+      "text": "fire",
+      "start": 37.558,
+      "end": 37.927
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 37.938,
+      "end": 38.047
+    },
+    {
+      "segment": "payoff",
+      "text": "burning",
+      "start": 38.058,
+      "end": 38.427
+    },
+    {
+      "segment": "payoff",
+      "text": "or",
+      "start": 38.569,
+      "end": 38.645
+    },
+    {
+      "segment": "payoff",
+      "text": "attackers",
+      "start": 38.656,
+      "end": 39.134
+    },
+    {
+      "segment": "payoff",
+      "text": "keep",
+      "start": 39.145,
+      "end": 39.341
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 39.351,
+      "end": 39.417
+    },
+    {
+      "segment": "payoff",
+      "text": "edge",
+      "start": 39.427,
+      "end": 39.764
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 40.36,
+      "end": 40.49
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 40.501,
+      "end": 40.534
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 40.545,
+      "end": 40.621
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 40.632,
+      "end": 41.001
+    },
+    {
+      "segment": "closing",
+      "text": "Who",
+      "start": 41.31,
+      "end": 41.462
+    },
+    {
+      "segment": "closing",
+      "text": "should",
+      "start": 41.473,
+      "end": 41.636
+    },
+    {
+      "segment": "closing",
+      "text": "get",
+      "start": 41.647,
+      "end": 41.767
+    },
+    {
+      "segment": "closing",
+      "text": "the",
+      "start": 41.777,
+      "end": 41.853
+    },
+    {
+      "segment": "closing",
+      "text": "powerful",
+      "start": 41.864,
+      "end": 42.31
+    },
+    {
+      "segment": "closing",
+      "text": "AI",
+      "start": 42.321,
+      "end": 42.56
+    },
+    {
+      "segment": "closing",
+      "text": "first",
+      "start": 42.571,
+      "end": 43.006
+    }
+  ]
+}
