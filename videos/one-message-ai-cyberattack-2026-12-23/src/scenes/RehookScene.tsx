@@ -161,16 +161,16 @@ export const RehookScene: FC = () => {
         >
           <div
             style={{
-              fontFamily: monoFontFamily,
-              fontSize: 24,
+              fontFamily: headingFontFamily,
+              fontSize: 40,
               fontWeight: 700,
-              letterSpacing: 3,
+              letterSpacing: '-0.02em',
               color: '#AEB6C4',
               lineHeight: 1,
               whiteSpace: 'nowrap',
             }}
           >
-            A
+            a permanent tax
           </div>
           <div
             style={{
@@ -262,7 +262,7 @@ export const RehookScene: FC = () => {
             <span
               style={{
                 fontFamily: monoFontFamily,
-                fontSize: 22,
+                fontSize: 26,
                 fontWeight: 700,
                 color: '#D92D2D',
                 lineHeight: 1,
@@ -296,14 +296,14 @@ export const RehookScene: FC = () => {
             <span
               style={{
                 fontFamily: monoFontFamily,
-                fontSize: 20,
+                fontSize: 26,
                 fontWeight: 700,
                 color: '#D92D2D',
                 lineHeight: 1,
                 whiteSpace: 'nowrap',
               }}
             >
-              {fmtInt(spend)} units
+              every release
             </span>
           </span>
         </div>

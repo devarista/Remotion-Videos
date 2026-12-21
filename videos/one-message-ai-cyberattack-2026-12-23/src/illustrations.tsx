@@ -13,8 +13,14 @@ import {COLORS} from './constants';
  */
 export const ExtinguisherGlyph: FC<{
   width?: number;
+  /** 0..1 stroke emphasis for tiny renders (thumbnail badge). */
+  bold?: number;
   style?: CSSProperties;
-}> = ({width = 200, style}) => (
+}> = ({width = 200, bold = 0, style}) => {
+  const b = Math.max(0, Math.min(1, bold));
+  const bodySw = 4 + 4 * b;
+  const hoseSw = 10 + 6 * b;
+  return (
   <svg
     width={width}
     height={(width * 260) / 200}
@@ -33,13 +39,13 @@ export const ExtinguisherGlyph: FC<{
       rx="26"
       fill="#151821"
       stroke="#2A2E3A"
-      strokeWidth="4"
+      strokeWidth={bodySw}
     />
     {/* hose on the left */}
     <path
       d="M62 92 C28 108 26 150 40 186 C46 202 58 212 66 214"
       stroke={COLORS.accent}
-      strokeWidth="10"
+      strokeWidth={hoseSw}
       strokeLinecap="round"
       fill="none"
     />
@@ -57,7 +63,8 @@ export const ExtinguisherGlyph: FC<{
     {/* contact shadow ticks */}
     <rect x="62" y="236" width="76" height="6" rx="3" fill={COLORS.accent} opacity="0.25" />
   </svg>
-);
+  );
+};
 
 /**
  * Hearth/fireplace glyph: ink brick surround, warm fire inside.

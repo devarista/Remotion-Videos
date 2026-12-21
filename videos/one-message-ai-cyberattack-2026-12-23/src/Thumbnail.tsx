@@ -117,7 +117,7 @@ export const Thumbnail: FC = () => {
               boxSizing: 'border-box',
             }}
           >
-            <ExtinguisherGlyph width={62} />
+            <ExtinguisherGlyph width={62} bold={1} />
           </div>
           <div
             style={{

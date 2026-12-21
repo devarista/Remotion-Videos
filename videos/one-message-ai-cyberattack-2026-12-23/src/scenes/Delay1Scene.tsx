@@ -70,9 +70,10 @@ export const Delay1Scene: FC = () => {
     -5 * hit(frame, cWay + 1, 8, 0.55) - 5 * hit(frame, cIn + 1, 8, 0.55);
   const buddyTilt = wiggle(frame, cIn, 6, 8, 0.85);
 
-  // dot grid positions (precomputed radii from center)
+  // dot grid positions (precomputed radii from center) — 4 rings, 62px apart
+  // (5 rings read as noise at phone size; only the outermost ring overflows).
   const DOTS: Array<{x: number; y: number; d: number}> = [];
-  for (let r = 0; r < 5; r++) {
+  for (let r = 0; r < 4; r++) {
     const ring = 1 + r * 2;
     for (let i = 0; i < ring * 6; i++) {
       const ang = (i / (ring * 6)) * Math.PI * 2 + r * 0.35;
@@ -112,9 +113,10 @@ export const Delay1Scene: FC = () => {
               color: COLORS.accent,
               lineHeight: 1,
               whiteSpace: 'nowrap',
+              opacity: unitIn,
             }}
           >
-            MULTIPLIER
+            1 MESSAGE ×{fmtInt(ticker)}
           </span>
           <span
             style={{
@@ -152,7 +154,7 @@ export const Delay1Scene: FC = () => {
             const born = cBy + Math.round(dot.d * 4 + (i % 5));
             const on = enterAt(frame, born, 8);
             const overLimit =
-              dot.d >= 4 && frame >= cNew ? limitTone : 0;
+              dot.d >= 3 && frame >= cNew ? limitTone : 0;
             return (
               <div
                 key={i}
@@ -217,23 +219,6 @@ export const Delay1Scene: FC = () => {
             >
               limit
             </span>
-          </div>
-          {/* center unit halo */}
-          <div
-            style={{
-              position: 'absolute',
-              left: 391 - 22,
-              top: 300 - 122 - 6,
-              fontFamily: monoFontFamily,
-              fontSize: 22,
-              fontWeight: 700,
-              color: COLORS.rust,
-              lineHeight: 1,
-              whiteSpace: 'nowrap',
-              opacity: unitIn,
-            }}
-          >
-            1 message
           </div>
         </div>
 

@@ -93,7 +93,8 @@ export const PayoffScene: FC = () => {
         reveal={[
           {at: cFire, bottom: 300},
           {at: cAi, bottom: 398},
-          {at: cBuild, bottom: 662},
+          {at: cBuild, bottom: 528},
+          {at: cAttackers, bottom: 628},
         ]}
         style={riseStyle(shellIn, 26)}
         buddyHop={buddyHop}
@@ -229,14 +230,14 @@ export const PayoffScene: FC = () => {
           </div>
         </div>
 
-        {/* build strip + match + warning */}
+        {/* build strip (compact) + warning strip below as its own block */}
         <div
           style={{
             position: 'absolute',
             left: 22,
             top: 298,
             width: 782,
-            height: 350,
+            height: 216,
             boxSizing: 'border-box',
             borderRadius: 26,
             backgroundColor: COLORS.ink,
@@ -290,9 +291,10 @@ export const PayoffScene: FC = () => {
           <div
             style={{
               display: 'flex',
-              alignItems: 'flex-end',
+              alignItems: 'center',
               gap: 18,
               flex: 1,
+              alignSelf: 'stretch',
             }}
           >
             {/* circled "hearths" token reuses the build word */}
@@ -360,39 +362,44 @@ export const PayoffScene: FC = () => {
             </span>
           </div>
 
-          {/* warning strip */}
-          <div
+        </div>
+
+        {/* warning strip — its own block growing with the card (no dead slab) */}
+        <div
+          style={{
+            position: 'absolute',
+            left: 22,
+            top: 530,
+            width: 782,
+            height: 84,
+            boxSizing: 'border-box',
+            borderRadius: 22,
+            backgroundColor: COLORS.error,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 12,
+            padding: '0 20px',
+            opacity: warningIn,
+            transform: `translateY(${(1 - warningIn) * 10}px) scale(${
+              (0.95 + 0.05 * warningPop) * (1 + 0.02 * warningPulse)
+            })`,
+            transformOrigin: 'left center',
+          }}
+        >
+          <Warning size={32} weight="fill" color="#FFFFFF" />
+          <span
             style={{
-              height: 74,
-              boxSizing: 'border-box',
-              borderRadius: 20,
-              backgroundColor: COLORS.error,
-              display: 'flex',
-              alignItems: 'center',
-              gap: 12,
-              padding: '0 18px',
-              opacity: warningIn,
-              transform: `translateY(${(1 - warningIn) * 10}px) scale(${
-                (0.95 + 0.05 * warningPop) * (1 + 0.02 * warningPulse)
-              })`,
-              transformOrigin: 'left center',
+              fontFamily: headingFontFamily,
+              fontSize: 36,
+              fontWeight: 700,
+              letterSpacing: '-0.02em',
+              color: '#FFFFFF',
+              lineHeight: 1,
+              whiteSpace: 'nowrap',
             }}
           >
-            <Warning size={32} weight="fill" color="#FFFFFF" />
-            <span
-              style={{
-                fontFamily: headingFontFamily,
-                fontSize: 36,
-                fontWeight: 700,
-                letterSpacing: '-0.02em',
-                color: '#FFFFFF',
-                lineHeight: 1,
-                whiteSpace: 'nowrap',
-              }}
-            >
-              or attackers keep the edge
-            </span>
-          </div>
+            or attackers keep the edge
+          </span>
         </div>
       </SceneCard>
     </Layout>
