@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "docker-works-on-my-machine-2026-12-22",
+  "status": "approved",
+  "narration": {
+    "hook": "Docker never fixed your code. It shipped your laptop instead.",
+    "delay1": "It's 3 a.m. Your laptop passes checkout. Staging returns a 500 error on every request.",
+    "delay2": "Different machine underneath. Your laptop has glibc 2.39 and local config. The server has glibc 2.31 and none of it.",
+    "rehook": "A Dockerfile freezes that whole stack. One piece stays behind: the kernel.",
+    "answer": "Picture a shipping box: packed once, sealed. Your image is that box: app, OS libraries, runtime, and config. The container runs it isolated: its own files and processes, capped CPU and memory, sharing the host kernel.",
+    "payoff": "Pin one image for CI and production. Docker fixes the box, not the kernel or CPU architecture.",
+    "closing": "What do you think? Docker fix, or clever workaround?"
+  },
+  "narrationSha256": "1c94944e5c6d0777f167648778e41f132fe0a61407f6d2a158cc59571ba739f7",
+  "note": "Workspace gate bound to videos/docker-works-on-my-machine-2026-12-22. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal docker-works-on-my-machine-2026-12-22`, then approve with --quote.",
+  "sealedAt": "2026-12-21T07:32:44+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-21T07:52:28+00:00",
+    "quote": "Approved, proceed with the build."
+  }
+}

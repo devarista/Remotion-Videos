@@ -1,0 +1,775 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1412,
+  "totalDurationSec": 47.067,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Docker never fixed your code. It shipped your laptop instead.",
+      "startFrame": 0,
+      "durationInFrames": 108,
+      "startSec": 0.0,
+      "narrationSec": 3.3207
+    },
+    {
+      "id": "delay1",
+      "text": "It's 3 a.m. Your laptop passes checkout. Staging returns a 500 error on every request.",
+      "startFrame": 108,
+      "durationInFrames": 185,
+      "startSec": 3.6,
+      "narrationSec": 5.8668
+    },
+    {
+      "id": "delay2",
+      "text": "Different machine underneath. Your laptop has glibc 2.39 and local config. The server has glibc 2.31 and none of it.",
+      "startFrame": 293,
+      "durationInFrames": 258,
+      "startSec": 9.7667,
+      "narrationSec": 8.3125
+    },
+    {
+      "id": "rehook",
+      "text": "A Dockerfile freezes that whole stack. One piece stays behind: the kernel.",
+      "startFrame": 551,
+      "durationInFrames": 140,
+      "startSec": 18.3667,
+      "narrationSec": 4.3968
+    },
+    {
+      "id": "answer",
+      "text": "Picture a shipping box: packed once, sealed. Your image is that box: app, OS libraries, runtime, and config. The container runs it isolated: its own files and processes, capped CPU and memory, sharing the host kernel.",
+      "startFrame": 691,
+      "durationInFrames": 432,
+      "startSec": 23.0333,
+      "narrationSec": 14.0625
+    },
+    {
+      "id": "payoff",
+      "text": "Pin one image for CI and production. Docker fixes the box, not the kernel or CPU architecture.",
+      "startFrame": 1123,
+      "durationInFrames": 181,
+      "startSec": 37.4333,
+      "narrationSec": 5.6795
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Docker fix, or clever workaround?",
+      "startFrame": 1304,
+      "durationInFrames": 108,
+      "startSec": 43.4667,
+      "narrationSec": 2.9311
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Docker",
+      "start": 0.06,
+      "end": 0.43
+    },
+    {
+      "segment": "hook",
+      "text": "never",
+      "start": 0.44,
+      "end": 0.636
+    },
+    {
+      "segment": "hook",
+      "text": "fixed",
+      "start": 0.647,
+      "end": 0.864
+    },
+    {
+      "segment": "hook",
+      "text": "your",
+      "start": 0.875,
+      "end": 0.962
+    },
+    {
+      "segment": "hook",
+      "text": "code",
+      "start": 0.973,
+      "end": 1.31
+    },
+    {
+      "segment": "hook",
+      "text": "It",
+      "start": 1.78,
+      "end": 1.932
+    },
+    {
+      "segment": "hook",
+      "text": "shipped",
+      "start": 1.943,
+      "end": 2.16
+    },
+    {
+      "segment": "hook",
+      "text": "your",
+      "start": 2.171,
+      "end": 2.247
+    },
+    {
+      "segment": "hook",
+      "text": "laptop",
+      "start": 2.258,
+      "end": 2.693
+    },
+    {
+      "segment": "hook",
+      "text": "instead",
+      "start": 2.704,
+      "end": 3.139
+    },
+    {
+      "segment": "delay1",
+      "text": "It's",
+      "start": 3.66,
+      "end": 3.867
+    },
+    {
+      "segment": "delay1",
+      "text": "3 a.m.",
+      "start": 3.877,
+      "end": 4.399
+    },
+    {
+      "segment": "delay1",
+      "text": "Your",
+      "start": 4.869,
+      "end": 5.054
+    },
+    {
+      "segment": "delay1",
+      "text": "laptop",
+      "start": 5.065,
+      "end": 5.456
+    },
+    {
+      "segment": "delay1",
+      "text": "passes",
+      "start": 5.467,
+      "end": 5.793
+    },
+    {
+      "segment": "delay1",
+      "text": "checkout",
+      "start": 5.804,
+      "end": 6.163
+    },
+    {
+      "segment": "delay1",
+      "text": "Staging",
+      "start": 6.633,
+      "end": 7.067
+    },
+    {
+      "segment": "delay1",
+      "text": "returns",
+      "start": 7.078,
+      "end": 7.437
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 7.459,
+      "end": 7.502
+    },
+    {
+      "segment": "delay1",
+      "text": "500",
+      "start": 7.513,
+      "end": 8.133
+    },
+    {
+      "segment": "delay1",
+      "text": "error",
+      "start": 8.143,
+      "end": 8.393
+    },
+    {
+      "segment": "delay1",
+      "text": "on",
+      "start": 8.404,
+      "end": 8.567
+    },
+    {
+      "segment": "delay1",
+      "text": "every",
+      "start": 8.578,
+      "end": 8.763
+    },
+    {
+      "segment": "delay1",
+      "text": "request",
+      "start": 8.774,
+      "end": 9.285
+    },
+    {
+      "segment": "delay2",
+      "text": "Different",
+      "start": 9.827,
+      "end": 10.142
+    },
+    {
+      "segment": "delay2",
+      "text": "machine",
+      "start": 10.153,
+      "end": 10.446
+    },
+    {
+      "segment": "delay2",
+      "text": "underneath",
+      "start": 10.457,
+      "end": 10.946
+    },
+    {
+      "segment": "delay2",
+      "text": "Your",
+      "start": 11.416,
+      "end": 11.612
+    },
+    {
+      "segment": "delay2",
+      "text": "laptop",
+      "start": 11.623,
+      "end": 12.068
+    },
+    {
+      "segment": "delay2",
+      "text": "has",
+      "start": 12.079,
+      "end": 12.242
+    },
+    {
+      "segment": "delay2",
+      "text": "glibc",
+      "start": 12.253,
+      "end": 12.786
+    },
+    {
+      "segment": "delay2",
+      "text": "2.39",
+      "start": 12.797,
+      "end": 13.851
+    },
+    {
+      "segment": "delay2",
+      "text": "and",
+      "start": 13.862,
+      "end": 13.971
+    },
+    {
+      "segment": "delay2",
+      "text": "local",
+      "start": 13.981,
+      "end": 14.242
+    },
+    {
+      "segment": "delay2",
+      "text": "config",
+      "start": 14.253,
+      "end": 14.634
+    },
+    {
+      "segment": "delay2",
+      "text": "The",
+      "start": 15.104,
+      "end": 15.267
+    },
+    {
+      "segment": "delay2",
+      "text": "server",
+      "start": 15.277,
+      "end": 15.614
+    },
+    {
+      "segment": "delay2",
+      "text": "has",
+      "start": 15.625,
+      "end": 15.799
+    },
+    {
+      "segment": "delay2",
+      "text": "glibc",
+      "start": 15.81,
+      "end": 16.354
+    },
+    {
+      "segment": "delay2",
+      "text": "2.31",
+      "start": 16.364,
+      "end": 17.386
+    },
+    {
+      "segment": "delay2",
+      "text": "and",
+      "start": 17.419,
+      "end": 17.527
+    },
+    {
+      "segment": "delay2",
+      "text": "none",
+      "start": 17.538,
+      "end": 17.691
+    },
+    {
+      "segment": "delay2",
+      "text": "of",
+      "start": 17.701,
+      "end": 17.777
+    },
+    {
+      "segment": "delay2",
+      "text": "it",
+      "start": 17.788,
+      "end": 17.897
+    },
+    {
+      "segment": "rehook",
+      "text": "A",
+      "start": 18.427,
+      "end": 18.579
+    },
+    {
+      "segment": "rehook",
+      "text": "Dockerfile",
+      "start": 18.59,
+      "end": 19.133
+    },
+    {
+      "segment": "rehook",
+      "text": "freezes",
+      "start": 19.144,
+      "end": 19.546
+    },
+    {
+      "segment": "rehook",
+      "text": "that",
+      "start": 19.557,
+      "end": 19.644
+    },
+    {
+      "segment": "rehook",
+      "text": "whole",
+      "start": 19.655,
+      "end": 19.851
+    },
+    {
+      "segment": "rehook",
+      "text": "stack",
+      "start": 19.861,
+      "end": 20.242
+    },
+    {
+      "segment": "rehook",
+      "text": "One",
+      "start": 20.712,
+      "end": 20.951
+    },
+    {
+      "segment": "rehook",
+      "text": "piece",
+      "start": 20.962,
+      "end": 21.179
+    },
+    {
+      "segment": "rehook",
+      "text": "stays",
+      "start": 21.19,
+      "end": 21.429
+    },
+    {
+      "segment": "rehook",
+      "text": "behind",
+      "start": 21.44,
+      "end": 21.929
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 22.147,
+      "end": 22.212
+    },
+    {
+      "segment": "rehook",
+      "text": "kernel",
+      "start": 22.223,
+      "end": 22.581
+    },
+    {
+      "segment": "answer",
+      "text": "Picture",
+      "start": 23.093,
+      "end": 23.441
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 23.452,
+      "end": 23.485
+    },
+    {
+      "segment": "answer",
+      "text": "shipping",
+      "start": 23.496,
+      "end": 23.811
+    },
+    {
+      "segment": "answer",
+      "text": "box",
+      "start": 23.822,
+      "end": 24.224
+    },
+    {
+      "segment": "answer",
+      "text": "packed",
+      "start": 24.354,
+      "end": 24.615
+    },
+    {
+      "segment": "answer",
+      "text": "once",
+      "start": 24.626,
+      "end": 24.887
+    },
+    {
+      "segment": "answer",
+      "text": "sealed",
+      "start": 25.072,
+      "end": 25.43
+    },
+    {
+      "segment": "answer",
+      "text": "Your",
+      "start": 25.9,
+      "end": 26.096
+    },
+    {
+      "segment": "answer",
+      "text": "image",
+      "start": 26.107,
+      "end": 26.324
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 26.389,
+      "end": 26.444
+    },
+    {
+      "segment": "answer",
+      "text": "that",
+      "start": 26.455,
+      "end": 26.574
+    },
+    {
+      "segment": "answer",
+      "text": "box",
+      "start": 26.585,
+      "end": 26.944
+    },
+    {
+      "segment": "answer",
+      "text": "app",
+      "start": 27.216,
+      "end": 27.389
+    },
+    {
+      "segment": "answer",
+      "text": "OS",
+      "start": 27.716,
+      "end": 27.966
+    },
+    {
+      "segment": "answer",
+      "text": "libraries",
+      "start": 27.976,
+      "end": 28.585
+    },
+    {
+      "segment": "answer",
+      "text": "runtime",
+      "start": 28.857,
+      "end": 29.281
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 29.574,
+      "end": 29.639
+    },
+    {
+      "segment": "answer",
+      "text": "config",
+      "start": 29.65,
+      "end": 30.107
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 30.577,
+      "end": 30.729
+    },
+    {
+      "segment": "answer",
+      "text": "container",
+      "start": 30.74,
+      "end": 31.164
+    },
+    {
+      "segment": "answer",
+      "text": "runs",
+      "start": 31.175,
+      "end": 31.338
+    },
+    {
+      "segment": "answer",
+      "text": "it",
+      "start": 31.349,
+      "end": 31.436
+    },
+    {
+      "segment": "answer",
+      "text": "isolated",
+      "start": 31.446,
+      "end": 31.957
+    },
+    {
+      "segment": "answer",
+      "text": "its",
+      "start": 32.305,
+      "end": 32.414
+    },
+    {
+      "segment": "answer",
+      "text": "own",
+      "start": 32.457,
+      "end": 32.631
+    },
+    {
+      "segment": "answer",
+      "text": "files",
+      "start": 32.642,
+      "end": 33.099
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 33.109,
+      "end": 33.196
+    },
+    {
+      "segment": "answer",
+      "text": "processes",
+      "start": 33.207,
+      "end": 33.935
+    },
+    {
+      "segment": "answer",
+      "text": "capped",
+      "start": 34.131,
+      "end": 34.381
+    },
+    {
+      "segment": "answer",
+      "text": "CPU",
+      "start": 34.392,
+      "end": 35.001
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 35.109,
+      "end": 35.196
+    },
+    {
+      "segment": "answer",
+      "text": "memory",
+      "start": 35.207,
+      "end": 35.653
+    },
+    {
+      "segment": "answer",
+      "text": "sharing",
+      "start": 35.946,
+      "end": 36.229
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 36.24,
+      "end": 36.294
+    },
+    {
+      "segment": "answer",
+      "text": "host",
+      "start": 36.305,
+      "end": 36.544
+    },
+    {
+      "segment": "answer",
+      "text": "kernel",
+      "start": 36.555,
+      "end": 36.914
+    },
+    {
+      "segment": "payoff",
+      "text": "Pin",
+      "start": 37.493,
+      "end": 37.711
+    },
+    {
+      "segment": "payoff",
+      "text": "one",
+      "start": 37.722,
+      "end": 37.863
+    },
+    {
+      "segment": "payoff",
+      "text": "image",
+      "start": 37.874,
+      "end": 38.091
+    },
+    {
+      "segment": "payoff",
+      "text": "for",
+      "start": 38.102,
+      "end": 38.232
+    },
+    {
+      "segment": "payoff",
+      "text": "CI",
+      "start": 38.243,
+      "end": 38.656
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 38.732,
+      "end": 38.83
+    },
+    {
+      "segment": "payoff",
+      "text": "production",
+      "start": 38.841,
+      "end": 39.298
+    },
+    {
+      "segment": "payoff",
+      "text": "Docker",
+      "start": 39.768,
+      "end": 40.126
+    },
+    {
+      "segment": "payoff",
+      "text": "fixes",
+      "start": 40.137,
+      "end": 40.442
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 40.453,
+      "end": 40.518
+    },
+    {
+      "segment": "payoff",
+      "text": "box",
+      "start": 40.529,
+      "end": 40.942
+    },
+    {
+      "segment": "payoff",
+      "text": "not",
+      "start": 41.007,
+      "end": 41.192
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 41.203,
+      "end": 41.279
+    },
+    {
+      "segment": "payoff",
+      "text": "kernel",
+      "start": 41.289,
+      "end": 41.681
+    },
+    {
+      "segment": "payoff",
+      "text": "or",
+      "start": 41.703,
+      "end": 41.79
+    },
+    {
+      "segment": "payoff",
+      "text": "CPU",
+      "start": 41.8,
+      "end": 42.311
+    },
+    {
+      "segment": "payoff",
+      "text": "architecture",
+      "start": 42.322,
+      "end": 42.931
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 43.527,
+      "end": 43.657
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 43.668,
+      "end": 43.701
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 43.711,
+      "end": 43.788
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 43.798,
+      "end": 44.168
+    },
+    {
+      "segment": "closing",
+      "text": "Docker",
+      "start": 44.477,
+      "end": 44.814
+    },
+    {
+      "segment": "closing",
+      "text": "fix",
+      "start": 44.824,
+      "end": 45.14
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 45.39,
+      "end": 45.477
+    },
+    {
+      "segment": "closing",
+      "text": "clever",
+      "start": 45.488,
+      "end": 45.738
+    },
+    {
+      "segment": "closing",
+      "text": "workaround",
+      "start": 45.748,
+      "end": 46.216
+    }
+  ]
+}
