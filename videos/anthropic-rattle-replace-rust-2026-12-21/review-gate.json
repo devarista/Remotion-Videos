@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "anthropic-rattle-replace-rust-2026-12-21",
+  "status": "approved",
+  "narration": {
+    "hook": "Everyone says Rattle killed Rust. Anthropic's own README says don't ship it.",
+    "delay1": "It's 3 a.m. Your API is burning CPU. Your feed says Rust is dead, so you start planning a rewrite.",
+    "delay2": "Rattle's repo has over 25,000 stars. The README opens: research preview, not maintained, not accepting contributions.",
+    "rehook": "Anthropic's production Messages API runs on Rust, not Rattle. That rewrite cut CPU per request by about 70%.",
+    "answer": "Rattle borrows Rust's syntax and standard library. It still needs Rust's toolchain to build. Picture a concept car on Rust's blueprint: one track, x86-64 Linux. Rust is the road car. Rattle is the concept car.",
+    "payoff": "So Rattle doesn't replace Rust. It's an unmaintained research preview, not security audited.",
+    "closing": "What do you think? Rust killer, or lab demo?"
+  },
+  "narrationSha256": "ea105c74f67e25d26d26e3b535550d7cfa2aceb20990e8a58d24fcf1ebb0f13f",
+  "note": "Workspace gate bound to videos/anthropic-rattle-replace-rust-2026-12-21. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal anthropic-rattle-replace-rust-2026-12-21`, then approve with --quote.",
+  "sealedAt": "2026-12-21T01:39:14+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-21T01:39:27+00:00",
+    "quote": "aprove and proceed"
+  }
+}

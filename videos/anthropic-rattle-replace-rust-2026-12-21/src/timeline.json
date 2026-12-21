@@ -1,0 +1,799 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1476,
+  "totalDurationSec": 49.2,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Everyone says Rattle killed Rust. Anthropic's own README says don't ship it.",
+      "startFrame": 0,
+      "durationInFrames": 130,
+      "startSec": 0.0,
+      "narrationSec": 4.0489
+    },
+    {
+      "id": "delay1",
+      "text": "It's 3 a.m. Your API is burning CPU. Your feed says Rust is dead, so you start planning a rewrite.",
+      "startFrame": 130,
+      "durationInFrames": 201,
+      "startSec": 4.3333,
+      "narrationSec": 6.4319
+    },
+    {
+      "id": "delay2",
+      "text": "Rattle's repo has over 25,000 stars. The README opens: research preview, not maintained, not accepting contributions.",
+      "startFrame": 331,
+      "durationInFrames": 236,
+      "startSec": 11.0333,
+      "narrationSec": 7.5708
+    },
+    {
+      "id": "rehook",
+      "text": "Anthropic's production Messages API runs on Rust, not Rattle. That rewrite cut CPU per request by about 70%.",
+      "startFrame": 567,
+      "durationInFrames": 220,
+      "startSec": 18.9,
+      "narrationSec": 7.049
+    },
+    {
+      "id": "answer",
+      "text": "Rattle borrows Rust's syntax and standard library. It still needs Rust's toolchain to build. Picture a concept car on Rust's blueprint: one track, x86-64 Linux. Rust is the road car. Rattle is the concept car.",
+      "startFrame": 787,
+      "durationInFrames": 426,
+      "startSec": 26.2333,
+      "narrationSec": 13.8612
+    },
+    {
+      "id": "payoff",
+      "text": "So Rattle doesn't replace Rust. It's an unmaintained research preview, not security audited.",
+      "startFrame": 1213,
+      "durationInFrames": 162,
+      "startSec": 40.4333,
+      "narrationSec": 5.0382
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Rust killer, or lab demo?",
+      "startFrame": 1375,
+      "durationInFrames": 101,
+      "startSec": 45.8333,
+      "narrationSec": 2.6811
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Everyone",
+      "start": 0.06,
+      "end": 0.43
+    },
+    {
+      "segment": "hook",
+      "text": "says",
+      "start": 0.44,
+      "end": 0.647
+    },
+    {
+      "segment": "hook",
+      "text": "Rattle",
+      "start": 0.658,
+      "end": 0.929
+    },
+    {
+      "segment": "hook",
+      "text": "killed",
+      "start": 0.94,
+      "end": 1.19
+    },
+    {
+      "segment": "hook",
+      "text": "Rust",
+      "start": 1.201,
+      "end": 1.549
+    },
+    {
+      "segment": "hook",
+      "text": "Anthropic's",
+      "start": 2.019,
+      "end": 2.563
+    },
+    {
+      "segment": "hook",
+      "text": "own",
+      "start": 2.574,
+      "end": 2.758
+    },
+    {
+      "segment": "hook",
+      "text": "README",
+      "start": 2.769,
+      "end": 3.041
+    },
+    {
+      "segment": "hook",
+      "text": "says",
+      "start": 3.052,
+      "end": 3.269
+    },
+    {
+      "segment": "hook",
+      "text": "don't",
+      "start": 3.28,
+      "end": 3.486
+    },
+    {
+      "segment": "hook",
+      "text": "ship",
+      "start": 3.497,
+      "end": 3.736
+    },
+    {
+      "segment": "hook",
+      "text": "it",
+      "start": 3.747,
+      "end": 3.867
+    },
+    {
+      "segment": "delay1",
+      "text": "It's",
+      "start": 4.393,
+      "end": 4.6
+    },
+    {
+      "segment": "delay1",
+      "text": "3 a.m.",
+      "start": 4.611,
+      "end": 5.132
+    },
+    {
+      "segment": "delay1",
+      "text": "Your",
+      "start": 5.602,
+      "end": 5.82
+    },
+    {
+      "segment": "delay1",
+      "text": "API",
+      "start": 5.831,
+      "end": 6.287
+    },
+    {
+      "segment": "delay1",
+      "text": "is",
+      "start": 6.298,
+      "end": 6.407
+    },
+    {
+      "segment": "delay1",
+      "text": "burning",
+      "start": 6.418,
+      "end": 6.679
+    },
+    {
+      "segment": "delay1",
+      "text": "CPU",
+      "start": 6.689,
+      "end": 7.266
+    },
+    {
+      "segment": "delay1",
+      "text": "Your",
+      "start": 7.736,
+      "end": 7.92
+    },
+    {
+      "segment": "delay1",
+      "text": "feed",
+      "start": 7.931,
+      "end": 8.159
+    },
+    {
+      "segment": "delay1",
+      "text": "says",
+      "start": 8.17,
+      "end": 8.377
+    },
+    {
+      "segment": "delay1",
+      "text": "Rust",
+      "start": 8.388,
+      "end": 8.605
+    },
+    {
+      "segment": "delay1",
+      "text": "is",
+      "start": 8.616,
+      "end": 8.714
+    },
+    {
+      "segment": "delay1",
+      "text": "dead",
+      "start": 8.725,
+      "end": 9.018
+    },
+    {
+      "segment": "delay1",
+      "text": "so",
+      "start": 9.333,
+      "end": 9.42
+    },
+    {
+      "segment": "delay1",
+      "text": "you",
+      "start": 9.431,
+      "end": 9.54
+    },
+    {
+      "segment": "delay1",
+      "text": "start",
+      "start": 9.551,
+      "end": 9.779
+    },
+    {
+      "segment": "delay1",
+      "text": "planning",
+      "start": 9.79,
+      "end": 10.105
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 10.116,
+      "end": 10.159
+    },
+    {
+      "segment": "delay1",
+      "text": "rewrite",
+      "start": 10.17,
+      "end": 10.583
+    },
+    {
+      "segment": "delay2",
+      "text": "Rattle's",
+      "start": 11.093,
+      "end": 11.485
+    },
+    {
+      "segment": "delay2",
+      "text": "repo",
+      "start": 11.496,
+      "end": 11.811
+    },
+    {
+      "segment": "delay2",
+      "text": "has",
+      "start": 11.822,
+      "end": 12.028
+    },
+    {
+      "segment": "delay2",
+      "text": "over",
+      "start": 12.039,
+      "end": 12.224
+    },
+    {
+      "segment": "delay2",
+      "text": "25,000",
+      "start": 12.235,
+      "end": 13.072
+    },
+    {
+      "segment": "delay2",
+      "text": "stars",
+      "start": 13.082,
+      "end": 13.506
+    },
+    {
+      "segment": "delay2",
+      "text": "The",
+      "start": 13.976,
+      "end": 14.129
+    },
+    {
+      "segment": "delay2",
+      "text": "README",
+      "start": 14.139,
+      "end": 14.422
+    },
+    {
+      "segment": "delay2",
+      "text": "opens",
+      "start": 14.433,
+      "end": 14.792
+    },
+    {
+      "segment": "delay2",
+      "text": "research",
+      "start": 15.085,
+      "end": 15.433
+    },
+    {
+      "segment": "delay2",
+      "text": "preview",
+      "start": 15.444,
+      "end": 15.835
+    },
+    {
+      "segment": "delay2",
+      "text": "not",
+      "start": 16.15,
+      "end": 16.281
+    },
+    {
+      "segment": "delay2",
+      "text": "maintained",
+      "start": 16.292,
+      "end": 16.846
+    },
+    {
+      "segment": "delay2",
+      "text": "not",
+      "start": 17.129,
+      "end": 17.259
+    },
+    {
+      "segment": "delay2",
+      "text": "accepting",
+      "start": 17.27,
+      "end": 17.661
+    },
+    {
+      "segment": "delay2",
+      "text": "contributions",
+      "start": 17.672,
+      "end": 18.422
+    },
+    {
+      "segment": "rehook",
+      "text": "Anthropic's",
+      "start": 18.96,
+      "end": 19.514
+    },
+    {
+      "segment": "rehook",
+      "text": "production",
+      "start": 19.525,
+      "end": 19.971
+    },
+    {
+      "segment": "rehook",
+      "text": "Messages",
+      "start": 19.982,
+      "end": 20.427
+    },
+    {
+      "segment": "rehook",
+      "text": "API",
+      "start": 20.438,
+      "end": 20.927
+    },
+    {
+      "segment": "rehook",
+      "text": "runs",
+      "start": 20.938,
+      "end": 21.167
+    },
+    {
+      "segment": "rehook",
+      "text": "on",
+      "start": 21.177,
+      "end": 21.319
+    },
+    {
+      "segment": "rehook",
+      "text": "Rust",
+      "start": 21.33,
+      "end": 21.656
+    },
+    {
+      "segment": "rehook",
+      "text": "not",
+      "start": 21.84,
+      "end": 22.014
+    },
+    {
+      "segment": "rehook",
+      "text": "Rattle",
+      "start": 22.025,
+      "end": 22.351
+    },
+    {
+      "segment": "rehook",
+      "text": "That",
+      "start": 22.821,
+      "end": 23.006
+    },
+    {
+      "segment": "rehook",
+      "text": "rewrite",
+      "start": 23.017,
+      "end": 23.321
+    },
+    {
+      "segment": "rehook",
+      "text": "cut",
+      "start": 23.332,
+      "end": 23.539
+    },
+    {
+      "segment": "rehook",
+      "text": "CPU",
+      "start": 23.549,
+      "end": 24.06
+    },
+    {
+      "segment": "rehook",
+      "text": "per",
+      "start": 24.071,
+      "end": 24.256
+    },
+    {
+      "segment": "rehook",
+      "text": "request",
+      "start": 24.267,
+      "end": 24.658
+    },
+    {
+      "segment": "rehook",
+      "text": "by",
+      "start": 24.669,
+      "end": 24.756
+    },
+    {
+      "segment": "rehook",
+      "text": "about",
+      "start": 24.767,
+      "end": 24.984
+    },
+    {
+      "segment": "rehook",
+      "text": "70%",
+      "start": 24.995,
+      "end": 25.767
+    },
+    {
+      "segment": "answer",
+      "text": "Rattle",
+      "start": 26.293,
+      "end": 26.641
+    },
+    {
+      "segment": "answer",
+      "text": "borrows",
+      "start": 26.652,
+      "end": 27.032
+    },
+    {
+      "segment": "answer",
+      "text": "Rust's",
+      "start": 27.043,
+      "end": 27.293
+    },
+    {
+      "segment": "answer",
+      "text": "syntax",
+      "start": 27.304,
+      "end": 27.826
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 27.837,
+      "end": 27.946
+    },
+    {
+      "segment": "answer",
+      "text": "standard",
+      "start": 27.956,
+      "end": 28.326
+    },
+    {
+      "segment": "answer",
+      "text": "library",
+      "start": 28.337,
+      "end": 28.793
+    },
+    {
+      "segment": "answer",
+      "text": "It",
+      "start": 29.263,
+      "end": 29.416
+    },
+    {
+      "segment": "answer",
+      "text": "still",
+      "start": 29.426,
+      "end": 29.633
+    },
+    {
+      "segment": "answer",
+      "text": "needs",
+      "start": 29.644,
+      "end": 29.861
+    },
+    {
+      "segment": "answer",
+      "text": "Rust's",
+      "start": 29.872,
+      "end": 30.1
+    },
+    {
+      "segment": "answer",
+      "text": "toolchain",
+      "start": 30.111,
+      "end": 30.513
+    },
+    {
+      "segment": "answer",
+      "text": "to",
+      "start": 30.524,
+      "end": 30.579
+    },
+    {
+      "segment": "answer",
+      "text": "build",
+      "start": 30.589,
+      "end": 30.861
+    },
+    {
+      "segment": "answer",
+      "text": "Picture",
+      "start": 31.331,
+      "end": 31.679
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 31.69,
+      "end": 31.744
+    },
+    {
+      "segment": "answer",
+      "text": "concept",
+      "start": 31.755,
+      "end": 32.244
+    },
+    {
+      "segment": "answer",
+      "text": "car",
+      "start": 32.255,
+      "end": 32.549
+    },
+    {
+      "segment": "answer",
+      "text": "on",
+      "start": 32.559,
+      "end": 32.69
+    },
+    {
+      "segment": "answer",
+      "text": "Rust's",
+      "start": 32.701,
+      "end": 32.94
+    },
+    {
+      "segment": "answer",
+      "text": "blueprint",
+      "start": 32.951,
+      "end": 33.375
+    },
+    {
+      "segment": "answer",
+      "text": "one",
+      "start": 33.69,
+      "end": 33.82
+    },
+    {
+      "segment": "answer",
+      "text": "track",
+      "start": 33.831,
+      "end": 34.212
+    },
+    {
+      "segment": "answer",
+      "text": "x86-64",
+      "start": 34.527,
+      "end": 36.049
+    },
+    {
+      "segment": "answer",
+      "text": "Linux",
+      "start": 36.059,
+      "end": 36.483
+    },
+    {
+      "segment": "answer",
+      "text": "Rust",
+      "start": 36.953,
+      "end": 37.247
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 37.258,
+      "end": 37.323
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 37.334,
+      "end": 37.41
+    },
+    {
+      "segment": "answer",
+      "text": "road",
+      "start": 37.421,
+      "end": 37.682
+    },
+    {
+      "segment": "answer",
+      "text": "car",
+      "start": 37.692,
+      "end": 38.019
+    },
+    {
+      "segment": "answer",
+      "text": "Rattle",
+      "start": 38.489,
+      "end": 38.891
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 38.902,
+      "end": 38.989
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 38.999,
+      "end": 39.076
+    },
+    {
+      "segment": "answer",
+      "text": "concept",
+      "start": 39.086,
+      "end": 39.575
+    },
+    {
+      "segment": "answer",
+      "text": "car",
+      "start": 39.586,
+      "end": 39.912
+    },
+    {
+      "segment": "payoff",
+      "text": "So",
+      "start": 40.493,
+      "end": 40.732
+    },
+    {
+      "segment": "payoff",
+      "text": "Rattle",
+      "start": 40.743,
+      "end": 40.993
+    },
+    {
+      "segment": "payoff",
+      "text": "doesn't",
+      "start": 41.004,
+      "end": 41.222
+    },
+    {
+      "segment": "payoff",
+      "text": "replace",
+      "start": 41.232,
+      "end": 41.591
+    },
+    {
+      "segment": "payoff",
+      "text": "Rust",
+      "start": 41.602,
+      "end": 41.961
+    },
+    {
+      "segment": "payoff",
+      "text": "It's",
+      "start": 42.431,
+      "end": 42.616
+    },
+    {
+      "segment": "payoff",
+      "text": "an",
+      "start": 42.626,
+      "end": 42.692
+    },
+    {
+      "segment": "payoff",
+      "text": "unmaintained",
+      "start": 42.703,
+      "end": 43.246
+    },
+    {
+      "segment": "payoff",
+      "text": "research",
+      "start": 43.257,
+      "end": 43.67
+    },
+    {
+      "segment": "payoff",
+      "text": "preview",
+      "start": 43.681,
+      "end": 44.05
+    },
+    {
+      "segment": "payoff",
+      "text": "not",
+      "start": 44.366,
+      "end": 44.474
+    },
+    {
+      "segment": "payoff",
+      "text": "security",
+      "start": 44.485,
+      "end": 44.942
+    },
+    {
+      "segment": "payoff",
+      "text": "audited",
+      "start": 44.953,
+      "end": 45.29
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 45.893,
+      "end": 46.024
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 46.035,
+      "end": 46.067
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 46.078,
+      "end": 46.154
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 46.165,
+      "end": 46.535
+    },
+    {
+      "segment": "closing",
+      "text": "Rust",
+      "start": 46.843,
+      "end": 47.104
+    },
+    {
+      "segment": "closing",
+      "text": "killer",
+      "start": 47.115,
+      "end": 47.441
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 47.702,
+      "end": 47.789
+    },
+    {
+      "segment": "closing",
+      "text": "lab",
+      "start": 47.8,
+      "end": 48.017
+    },
+    {
+      "segment": "closing",
+      "text": "demo",
+      "start": 48.028,
+      "end": 48.332
+    }
+  ]
+}

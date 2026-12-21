@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for anthropic-rattle-replace-rust-2026-12-21 (49.20 s cut, 1476 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word boundary index inside the beat's timeline words (same indices as timeline.json / mix_audio.py); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Delay 1 quirk: timeline merges '3 a.m.' into one boundary (19 words vs 20 caption tokens), so audio cues use raw timeline indices: word 1 = '3 a.m.', word 2 = 'Your', word 3 = 'API', word 5 = 'burning', word 7 = 'Your' (feed), word 12 = 'dead', word 13 = 'so', word 18 = 'rewrite'. Key-line protection: inside answer 31.33-39.91 s (concept-car analogy + formula) there are no SFX events; inside closing 45.89-48.33 s only four soft pop_card cues at -9.5/-10.0 dB while narration speaks.",
+  "cues": [
+    {"beat": "hook", "word": 0, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": -0.15, "note": "hype post card + slim window enter on \"Everyone\""},
+    {"beat": "hook", "word": 5, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.0, "pan": 0.1, "note": "README document card slides in on \"Anthropic's\""},
+    {"beat": "hook", "word": 9, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -5.5, "pan": 0.0, "note": "red DO NOT USE IN PRODUCTION strip slams in on \"don't\""},
+
+    {"beat": "delay1", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut hook -> delay1"},
+    {"beat": "delay1", "word": 0, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "phone mock + clock tile enter on \"It's\""},
+    {"beat": "delay1", "word": 1, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.5, "pan": -0.05, "note": "clock tile flips to 3:00 on \"3 a.m.\""},
+    {"beat": "delay1", "word": 3, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "requests counter rolls + chart bars grow on \"API\""},
+    {"beat": "delay1", "word": 5, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "red spike breaks chart top on \"burning\""},
+    {"beat": "delay1", "word": 7, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "feed banner slides in on \"Your\" (feed)"},
+    {"beat": "delay1", "word": 12, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -13.5, "pan": 0.05, "note": "feed banner pulse on \"dead\""},
+    {"beat": "delay1", "word": 13, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.0, "pan": 0.1, "note": "Open rewrite PR button enters on \"so\""},
+    {"beat": "delay1", "word": 18, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.0, "pan": 0.15, "note": "rewrite button pulse on \"rewrite\""},
+
+    {"beat": "delay2", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay1 -> delay2"},
+    {"beat": "delay2", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "repo header strip enters on \"Rattle's\""},
+    {"beat": "delay2", "word": 3, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "orange star stat strip enters on \"over\""},
+    {"beat": "delay2", "word": 4, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "star counter rolls on \"25,000\""},
+    {"beat": "delay2", "word": 5, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.0, "pan": 0.15, "note": "25,000+ pops on \"stars\""},
+    {"beat": "delay2", "word": 6, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.0, "pan": 0.1, "note": "README panel opens on \"The\""},
+    {"beat": "delay2", "word": 9, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -10.5, "pan": 0.1, "note": "Research preview quote reveals on \"research\""},
+    {"beat": "delay2", "word": 11, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "red Not maintained chip enters on \"not\""},
+    {"beat": "delay2", "word": 13, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": 0.15, "note": "red Not accepting contributions chip enters on \"not\""},
+
+    {"beat": "rehook", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay2 -> rehook"},
+    {"beat": "rehook", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "dark Messages API production card enters on \"Anthropic's\""},
+    {"beat": "rehook", "word": 6, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -10.0, "pan": 0.1, "note": "Ferris lock-in pops on \"Rust\""},
+    {"beat": "rehook", "word": 8, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "red not-in-production tag lands on \"Rattle\""},
+    {"beat": "rehook", "word": 9, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "CPU-per-request bar card enters on \"That\""},
+    {"beat": "rehook", "word": 11, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "CPU bar shrinks on \"cut\""},
+    {"beat": "rehook", "word": 17, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -5.5, "pan": 0.0, "note": "giant orange ~70% pops on \"70%\""},
+
+    {"beat": "answer", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut rehook -> answer"},
+    {"beat": "answer", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "borrows block + Ferris/Rattle badges enter on \"Rattle\""},
+    {"beat": "answer", "word": 1, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "borrows arrow draws on \"borrows\""},
+    {"beat": "answer", "word": 3, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "blue syntax chip pops on \"syntax\""},
+    {"beat": "answer", "word": 5, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "blue standard library chip enters on \"standard\""},
+    {"beat": "answer", "word": 7, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.0, "pan": -0.1, "note": "toolchain strip enters on \"It\""},
+    {"beat": "answer", "word": 10, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "orange Rust toolchain box appears on \"Rust's\""},
+    {"beat": "answer", "word": 12, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "to-build arrow draws on \"to\" (short tick ends before protected formula window)"},
+
+    {"beat": "payoff", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut answer -> payoff (after protected formula window)"},
+    {"beat": "payoff", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "verdict card enters on \"So\""},
+    {"beat": "payoff", "word": 2, "offsetMs": 0, "sound": "impact_hit_03", "stem": "signature", "gainDb": -5.8, "pan": 0.0, "note": "red NO. slams in on \"doesn't\""},
+    {"beat": "payoff", "word": 5, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "README warning card enters on \"It's\""},
+    {"beat": "payoff", "word": 8, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.0, "pan": 0.1, "note": "row 1 Unmaintained research preview pops on \"research\""},
+    {"beat": "payoff", "word": 10, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "row 2 Not security audited enters on \"not\""},
+    {"beat": "payoff", "word": 12, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "known-holes footer chip enters on \"audited\""},
+
+    {"beat": "closing", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut payoff -> closing"},
+    {"beat": "closing", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -9.5, "pan": 0.0, "note": "question heading enters on \"What\" (protected closing line, soft trim)"},
+    {"beat": "closing", "word": 3, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -10.0, "pan": 0.0, "note": "road/concept tiles enter on \"think?\" (protected, soft trim)"},
+    {"beat": "closing", "word": 4, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -9.5, "pan": -0.1, "note": "Ferris KILLER? option pops on \"Rust\" (protected, soft trim)"},
+    {"beat": "closing", "word": 6, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -9.5, "pan": 0.1, "note": "Rattle LAB DEMO? option enters on \"or\" (protected, soft trim)"}
+  ]
+}
