@@ -4,7 +4,8 @@ import video1 from '../videos/anthropic-rattle-replace-rust-2026-12-21/index';
 import video2 from '../videos/anthropic-rattle-unit-tests-2026-12-21/index';
 import video3 from '../videos/bun-1-5-js-toolchain-2026-12-20/index';
 import video4 from '../videos/rag-vs-fine-tuning-2026-12-20/index';
-import video5 from '../videos/redis-postgres-bodyguard-2026-12-20/index';
+import video5 from '../videos/rattle-x86-model-linux-doom-2026-12-21/index';
+import video6 from '../videos/redis-postgres-bodyguard-2026-12-20/index';
 import type {VideoDefinition} from './shared/video';
 
 export const VIDEOS: VideoDefinition[] = [
@@ -14,4 +15,5 @@ export const VIDEOS: VideoDefinition[] = [
   video3,
   video4,
   video5,
+  video6,
 ];

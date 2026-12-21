@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "rattle-x86-model-linux-doom-2026-12-21",
+  "status": "approved",
+  "narration": {
+    "hook": "Anthropic built a CPU out of pure math. It boots Linux and runs Doom.",
+    "delay1": "Everyone wants proven code. Proof doesn't remove trust. It moves it onto the chip.",
+    "delay2": "Anthropic built that x86 model in Lean and AnTT. It boots Linux 7.0 in 9 minutes. Doom draws 70 frames in 15 minutes.",
+    "rehook": "It runs real Linux and Doom. But the match to real chips is tested, not proved.",
+    "answer": "Linux and Doom fly a flight simulator. The proof checks every move against its rules. It can't prove the real plane matches. Proofs check moves; tests check the match.",
+    "payoff": "Linux and Doom ran on math. But it's a research preview, tested on server chips, not for production.",
+    "closing": "What do you think? Real breakthrough, or trust moved around?"
+  },
+  "narrationSha256": "cdbd1b4ae2cd7fe722fcc91c3fdeaa8299e59d0d47377f6d73bf03424186cc48",
+  "note": "Workspace gate bound to videos/rattle-x86-model-linux-doom-2026-12-21. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal rattle-x86-model-linux-doom-2026-12-21`, then approve with --quote.",
+  "sealedAt": "2026-12-21T03:37:15+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-21T03:40:51+00:00",
+    "quote": "proceed (user's explicit approval)"
+  }
+}

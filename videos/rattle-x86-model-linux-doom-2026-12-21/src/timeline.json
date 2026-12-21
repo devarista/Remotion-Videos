@@ -1,0 +1,811 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1276,
+  "totalDurationSec": 42.533,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Anthropic built a CPU out of pure math. It boots Linux and runs Doom.",
+      "startFrame": 0,
+      "durationInFrames": 137,
+      "startSec": 0.0,
+      "narrationSec": 4.2882
+    },
+    {
+      "id": "delay1",
+      "text": "Everyone wants proven code. Proof doesn't remove trust. It moves it onto the chip.",
+      "startFrame": 137,
+      "durationInFrames": 152,
+      "startSec": 4.5667,
+      "narrationSec": 4.7798
+    },
+    {
+      "id": "delay2",
+      "text": "Anthropic built that x86 model in Lean and AnTT. It boots Linux 7.0 in 9 minutes. Doom draws 70 frames in 15 minutes.",
+      "startFrame": 289,
+      "durationInFrames": 272,
+      "startSec": 9.6333,
+      "narrationSec": 8.7907
+    },
+    {
+      "id": "rehook",
+      "text": "It runs real Linux and Doom. But the match to real chips is tested, not proved.",
+      "startFrame": 561,
+      "durationInFrames": 140,
+      "startSec": 18.7,
+      "narrationSec": 4.3751
+    },
+    {
+      "id": "answer",
+      "text": "Linux and Doom fly a flight simulator. The proof checks every move against its rules. It can't prove the real plane matches. Proofs check moves; tests check the match.",
+      "startFrame": 701,
+      "durationInFrames": 292,
+      "startSec": 23.3667,
+      "narrationSec": 9.3803
+    },
+    {
+      "id": "payoff",
+      "text": "Linux and Doom ran on math. But it's a research preview, tested on server chips, not for production.",
+      "startFrame": 993,
+      "durationInFrames": 173,
+      "startSec": 33.1,
+      "narrationSec": 5.4185
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Real breakthrough, or trust moved around?",
+      "startFrame": 1166,
+      "durationInFrames": 110,
+      "startSec": 38.8667,
+      "narrationSec": 2.9855
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Anthropic",
+      "start": 0.06,
+      "end": 0.582
+    },
+    {
+      "segment": "hook",
+      "text": "built",
+      "start": 0.593,
+      "end": 0.777
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 0.788,
+      "end": 0.821
+    },
+    {
+      "segment": "hook",
+      "text": "CPU",
+      "start": 0.832,
+      "end": 1.429
+    },
+    {
+      "segment": "hook",
+      "text": "out",
+      "start": 1.44,
+      "end": 1.538
+    },
+    {
+      "segment": "hook",
+      "text": "of",
+      "start": 1.549,
+      "end": 1.625
+    },
+    {
+      "segment": "hook",
+      "text": "pure",
+      "start": 1.636,
+      "end": 1.864
+    },
+    {
+      "segment": "hook",
+      "text": "math",
+      "start": 1.875,
+      "end": 2.234
+    },
+    {
+      "segment": "hook",
+      "text": "It",
+      "start": 2.704,
+      "end": 2.889
+    },
+    {
+      "segment": "hook",
+      "text": "boots",
+      "start": 2.9,
+      "end": 3.117
+    },
+    {
+      "segment": "hook",
+      "text": "Linux",
+      "start": 3.128,
+      "end": 3.487
+    },
+    {
+      "segment": "hook",
+      "text": "and",
+      "start": 3.497,
+      "end": 3.595
+    },
+    {
+      "segment": "hook",
+      "text": "runs",
+      "start": 3.606,
+      "end": 3.824
+    },
+    {
+      "segment": "hook",
+      "text": "Doom",
+      "start": 3.834,
+      "end": 4.106
+    },
+    {
+      "segment": "delay1",
+      "text": "Everyone",
+      "start": 4.627,
+      "end": 5.051
+    },
+    {
+      "segment": "delay1",
+      "text": "wants",
+      "start": 5.061,
+      "end": 5.224
+    },
+    {
+      "segment": "delay1",
+      "text": "proven",
+      "start": 5.235,
+      "end": 5.518
+    },
+    {
+      "segment": "delay1",
+      "text": "code",
+      "start": 5.529,
+      "end": 5.877
+    },
+    {
+      "segment": "delay1",
+      "text": "Proof",
+      "start": 6.347,
+      "end": 6.662
+    },
+    {
+      "segment": "delay1",
+      "text": "doesn't",
+      "start": 6.673,
+      "end": 6.879
+    },
+    {
+      "segment": "delay1",
+      "text": "remove",
+      "start": 6.89,
+      "end": 7.194
+    },
+    {
+      "segment": "delay1",
+      "text": "trust",
+      "start": 7.205,
+      "end": 7.597
+    },
+    {
+      "segment": "delay1",
+      "text": "It",
+      "start": 8.067,
+      "end": 8.23
+    },
+    {
+      "segment": "delay1",
+      "text": "moves",
+      "start": 8.241,
+      "end": 8.469
+    },
+    {
+      "segment": "delay1",
+      "text": "it",
+      "start": 8.48,
+      "end": 8.556
+    },
+    {
+      "segment": "delay1",
+      "text": "onto",
+      "start": 8.567,
+      "end": 8.762
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 8.773,
+      "end": 8.838
+    },
+    {
+      "segment": "delay1",
+      "text": "chip",
+      "start": 8.849,
+      "end": 9.164
+    },
+    {
+      "segment": "delay2",
+      "text": "Anthropic",
+      "start": 9.693,
+      "end": 10.172
+    },
+    {
+      "segment": "delay2",
+      "text": "built",
+      "start": 10.182,
+      "end": 10.378
+    },
+    {
+      "segment": "delay2",
+      "text": "that",
+      "start": 10.389,
+      "end": 10.53
+    },
+    {
+      "segment": "delay2",
+      "text": "x86",
+      "start": 10.563,
+      "end": 11.356
+    },
+    {
+      "segment": "delay2",
+      "text": "model",
+      "start": 11.367,
+      "end": 11.704
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 11.715,
+      "end": 11.824
+    },
+    {
+      "segment": "delay2",
+      "text": "Lean",
+      "start": 11.835,
+      "end": 12.15
+    },
+    {
+      "segment": "delay2",
+      "text": "and",
+      "start": 12.172,
+      "end": 12.259
+    },
+    {
+      "segment": "delay2",
+      "text": "AnTT",
+      "start": 12.269,
+      "end": 12.813
+    },
+    {
+      "segment": "delay2",
+      "text": "It",
+      "start": 13.283,
+      "end": 13.468
+    },
+    {
+      "segment": "delay2",
+      "text": "boots",
+      "start": 13.479,
+      "end": 13.685
+    },
+    {
+      "segment": "delay2",
+      "text": "Linux",
+      "start": 13.696,
+      "end": 14.011
+    },
+    {
+      "segment": "delay2",
+      "text": "7.0",
+      "start": 14.022,
+      "end": 14.87
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 14.881,
+      "end": 14.968
+    },
+    {
+      "segment": "delay2",
+      "text": "9",
+      "start": 14.979,
+      "end": 15.218
+    },
+    {
+      "segment": "delay2",
+      "text": "minutes",
+      "start": 15.229,
+      "end": 15.587
+    },
+    {
+      "segment": "delay2",
+      "text": "Doom",
+      "start": 16.057,
+      "end": 16.307
+    },
+    {
+      "segment": "delay2",
+      "text": "draws",
+      "start": 16.318,
+      "end": 16.601
+    },
+    {
+      "segment": "delay2",
+      "text": "70",
+      "start": 16.612,
+      "end": 16.949
+    },
+    {
+      "segment": "delay2",
+      "text": "frames",
+      "start": 16.959,
+      "end": 17.34
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 17.351,
+      "end": 17.416
+    },
+    {
+      "segment": "delay2",
+      "text": "15",
+      "start": 17.427,
+      "end": 17.862
+    },
+    {
+      "segment": "delay2",
+      "text": "minutes",
+      "start": 17.872,
+      "end": 18.242
+    },
+    {
+      "segment": "rehook",
+      "text": "It",
+      "start": 18.76,
+      "end": 18.945
+    },
+    {
+      "segment": "rehook",
+      "text": "runs",
+      "start": 18.956,
+      "end": 19.173
+    },
+    {
+      "segment": "rehook",
+      "text": "real",
+      "start": 19.184,
+      "end": 19.38
+    },
+    {
+      "segment": "rehook",
+      "text": "Linux",
+      "start": 19.39,
+      "end": 19.706
+    },
+    {
+      "segment": "rehook",
+      "text": "and",
+      "start": 19.716,
+      "end": 19.803
+    },
+    {
+      "segment": "rehook",
+      "text": "Doom",
+      "start": 19.814,
+      "end": 20.097
+    },
+    {
+      "segment": "rehook",
+      "text": "But",
+      "start": 20.567,
+      "end": 20.719
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 20.73,
+      "end": 20.795
+    },
+    {
+      "segment": "rehook",
+      "text": "match",
+      "start": 20.806,
+      "end": 21.024
+    },
+    {
+      "segment": "rehook",
+      "text": "to",
+      "start": 21.034,
+      "end": 21.11
+    },
+    {
+      "segment": "rehook",
+      "text": "real",
+      "start": 21.121,
+      "end": 21.306
+    },
+    {
+      "segment": "rehook",
+      "text": "chips",
+      "start": 21.317,
+      "end": 21.567
+    },
+    {
+      "segment": "rehook",
+      "text": "is",
+      "start": 21.578,
+      "end": 21.697
+    },
+    {
+      "segment": "rehook",
+      "text": "tested",
+      "start": 21.708,
+      "end": 22.121
+    },
+    {
+      "segment": "rehook",
+      "text": "not",
+      "start": 22.382,
+      "end": 22.534
+    },
+    {
+      "segment": "rehook",
+      "text": "proved",
+      "start": 22.545,
+      "end": 22.893
+    },
+    {
+      "segment": "answer",
+      "text": "Linux",
+      "start": 23.427,
+      "end": 23.861
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 23.872,
+      "end": 23.992
+    },
+    {
+      "segment": "answer",
+      "text": "Doom",
+      "start": 24.003,
+      "end": 24.253
+    },
+    {
+      "segment": "answer",
+      "text": "fly",
+      "start": 24.264,
+      "end": 24.481
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 24.492,
+      "end": 24.546
+    },
+    {
+      "segment": "answer",
+      "text": "flight",
+      "start": 24.557,
+      "end": 24.807
+    },
+    {
+      "segment": "answer",
+      "text": "simulator",
+      "start": 24.818,
+      "end": 25.361
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 25.831,
+      "end": 25.994
+    },
+    {
+      "segment": "answer",
+      "text": "proof",
+      "start": 26.005,
+      "end": 26.266
+    },
+    {
+      "segment": "answer",
+      "text": "checks",
+      "start": 26.277,
+      "end": 26.571
+    },
+    {
+      "segment": "answer",
+      "text": "every",
+      "start": 26.657,
+      "end": 26.853
+    },
+    {
+      "segment": "answer",
+      "text": "move",
+      "start": 26.864,
+      "end": 27.114
+    },
+    {
+      "segment": "answer",
+      "text": "against",
+      "start": 27.125,
+      "end": 27.397
+    },
+    {
+      "segment": "answer",
+      "text": "its",
+      "start": 27.407,
+      "end": 27.516
+    },
+    {
+      "segment": "answer",
+      "text": "rules",
+      "start": 27.527,
+      "end": 27.918
+    },
+    {
+      "segment": "answer",
+      "text": "It",
+      "start": 28.388,
+      "end": 28.551
+    },
+    {
+      "segment": "answer",
+      "text": "can't",
+      "start": 28.562,
+      "end": 28.845
+    },
+    {
+      "segment": "answer",
+      "text": "prove",
+      "start": 28.856,
+      "end": 29.073
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 29.084,
+      "end": 29.149
+    },
+    {
+      "segment": "answer",
+      "text": "real",
+      "start": 29.16,
+      "end": 29.388
+    },
+    {
+      "segment": "answer",
+      "text": "plane",
+      "start": 29.399,
+      "end": 29.606
+    },
+    {
+      "segment": "answer",
+      "text": "matches",
+      "start": 29.617,
+      "end": 30.106
+    },
+    {
+      "segment": "answer",
+      "text": "Proofs",
+      "start": 30.576,
+      "end": 30.891
+    },
+    {
+      "segment": "answer",
+      "text": "check",
+      "start": 30.902,
+      "end": 31.108
+    },
+    {
+      "segment": "answer",
+      "text": "moves",
+      "start": 31.119,
+      "end": 31.434
+    },
+    {
+      "segment": "answer",
+      "text": "tests",
+      "start": 31.684,
+      "end": 31.924
+    },
+    {
+      "segment": "answer",
+      "text": "check",
+      "start": 31.934,
+      "end": 32.097
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 32.108,
+      "end": 32.174
+    },
+    {
+      "segment": "answer",
+      "text": "match",
+      "start": 32.184,
+      "end": 32.565
+    },
+    {
+      "segment": "payoff",
+      "text": "Linux",
+      "start": 33.16,
+      "end": 33.573
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 33.584,
+      "end": 33.671
+    },
+    {
+      "segment": "payoff",
+      "text": "Doom",
+      "start": 33.682,
+      "end": 33.888
+    },
+    {
+      "segment": "payoff",
+      "text": "ran",
+      "start": 33.899,
+      "end": 34.084
+    },
+    {
+      "segment": "payoff",
+      "text": "on",
+      "start": 34.095,
+      "end": 34.182
+    },
+    {
+      "segment": "payoff",
+      "text": "math",
+      "start": 34.193,
+      "end": 34.573
+    },
+    {
+      "segment": "payoff",
+      "text": "But",
+      "start": 35.043,
+      "end": 35.195
+    },
+    {
+      "segment": "payoff",
+      "text": "it's",
+      "start": 35.206,
+      "end": 35.315
+    },
+    {
+      "segment": "payoff",
+      "text": "a",
+      "start": 35.326,
+      "end": 35.358
+    },
+    {
+      "segment": "payoff",
+      "text": "research",
+      "start": 35.369,
+      "end": 35.771
+    },
+    {
+      "segment": "payoff",
+      "text": "preview",
+      "start": 35.782,
+      "end": 36.152
+    },
+    {
+      "segment": "payoff",
+      "text": "tested",
+      "start": 36.369,
+      "end": 36.673
+    },
+    {
+      "segment": "payoff",
+      "text": "on",
+      "start": 36.684,
+      "end": 36.782
+    },
+    {
+      "segment": "payoff",
+      "text": "server",
+      "start": 36.793,
+      "end": 37.076
+    },
+    {
+      "segment": "payoff",
+      "text": "chips",
+      "start": 37.087,
+      "end": 37.467
+    },
+    {
+      "segment": "payoff",
+      "text": "not",
+      "start": 37.576,
+      "end": 37.761
+    },
+    {
+      "segment": "payoff",
+      "text": "for",
+      "start": 37.771,
+      "end": 37.88
+    },
+    {
+      "segment": "payoff",
+      "text": "production",
+      "start": 37.891,
+      "end": 38.337
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 38.927,
+      "end": 39.057
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 39.068,
+      "end": 39.101
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 39.111,
+      "end": 39.188
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 39.198,
+      "end": 39.568
+    },
+    {
+      "segment": "closing",
+      "text": "Real",
+      "start": 39.877,
+      "end": 40.094
+    },
+    {
+      "segment": "closing",
+      "text": "breakthrough",
+      "start": 40.105,
+      "end": 40.572
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 40.811,
+      "end": 40.898
+    },
+    {
+      "segment": "closing",
+      "text": "trust",
+      "start": 40.909,
+      "end": 41.148
+    },
+    {
+      "segment": "closing",
+      "text": "moved",
+      "start": 41.159,
+      "end": 41.333
+    },
+    {
+      "segment": "closing",
+      "text": "around",
+      "start": 41.344,
+      "end": 41.67
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "rattle-x86-model-linux-doom-2026-12-21",
+  "title": "Anthropic Built a Math Proof That Boots Linux & Doom",
+  "publishDate": "2026-12-21",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Rehook: the match to real chips is tested, not proved",
+        "start": 20.55,
+        "end": 22.95
+      },
+      {
+        "name": "Answer formula: Proofs check moves; tests check the match",
+        "start": 30.55,
+        "end": 32.62
+      }
+    ]
+  },
+  "stills": {
+    "frames": [0, 10, 34, 62, 100, 124, 139, 160, 200, 240, 272, 291, 320, 370, 440, 470, 525, 552, 563, 584, 620, 655, 678, 692, 703, 718, 752, 810, 860, 895, 935, 970, 988, 995, 1035, 1075, 1100, 1136, 1158, 1170, 1180, 1205, 1240, 1262, 1275]
+  }
+}

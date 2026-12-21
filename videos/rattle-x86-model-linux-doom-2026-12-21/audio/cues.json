@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for rattle-x86-model-linux-doom-2026-12-21 (42.53 s cut, 1276 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word index inside the beat's timeline words (1:1 with whitespace tokens and cue() indices); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Protected key lines (video.json mix.keyLines): rehook 20.55-22.95 s (\"But the match to real chips is tested, not proved.\") carries only one impact_hit on \"proved\" at 22.55 s; answer 30.55-32.62 s (\"Proofs check moves; tests check the match.\") carries only one quiet impact_hit on \"match\" at 32.18 s.",
+  "cues": [
+    {"beat": "hook", "word": 0, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": -0.15, "note": "math CPU chip + slim window enter on \"Anthropic\""},
+    {"beat": "hook", "word": 7, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -5.8, "pan": 0.0, "note": "hero pure-math reveal lands on \"math\""},
+    {"beat": "hook", "word": 10, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.2, "pan": 0.1, "note": "Linux terminal strip pops from the chip on \"Linux\""},
+    {"beat": "hook", "word": 13, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.0, "pan": 0.15, "note": "pixel-art Doom frame slides in on \"Doom\""},
+
+    {"beat": "delay1", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut hook -> delay1"},
+    {"beat": "delay1", "word": 0, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "conveyor + lever window enters on \"Everyone\""},
+    {"beat": "delay1", "word": 2, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "your-code / proved trays enter on \"proven\""},
+    {"beat": "delay1", "word": 4, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.5, "pan": -0.1, "note": "first proof token hops across conveyor on \"Proof\""},
+    {"beat": "delay1", "word": 5, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "second proof token hops on \"doesn't\""},
+    {"beat": "delay1", "word": 6, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -13.5, "pan": 0.1, "note": "third proof token hops on \"remove\""},
+    {"beat": "delay1", "word": 7, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "stationary red real-chip pile enters on \"trust\""},
+    {"beat": "delay1", "word": 9, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.05, "note": "red assumed-not-proved meter starts climbing on \"moves\""},
+    {"beat": "delay1", "word": 13, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "blue moved-not-gone tag pops on \"chip\""},
+
+    {"beat": "delay2", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay1 -> delay2"},
+    {"beat": "delay2", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "x86 blueprint row opens on \"Anthropic\""},
+    {"beat": "delay2", "word": 6, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.05, "note": "Lean badge snaps on \"Lean\""},
+    {"beat": "delay2", "word": 8, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -13.0, "pan": 0.1, "note": "AnTT badge snaps on \"AnTT\""},
+    {"beat": "delay2", "word": 9, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "Linux boot row opens on \"It\""},
+    {"beat": "delay2", "word": 14, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -10.5, "pan": 0.1, "note": "9-minute counter rolls + settles on \"9\""},
+    {"beat": "delay2", "word": 16, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": 0.15, "note": "Doom mini frame + filmstrip row opens on \"Doom\""},
+    {"beat": "delay2", "word": 19, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "70-frame counter + 15-minute stat lands on \"frames\""},
+
+    {"beat": "rehook", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay2 -> rehook"},
+    {"beat": "rehook", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "model tile + Linux/Doom badges enter on \"It\""},
+    {"beat": "rehook", "word": 3, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "Linux badge pops on \"Linux\""},
+    {"beat": "rehook", "word": 5, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.05, "note": "Doom badge pops on \"Doom\""},
+    {"beat": "rehook", "word": 15, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "red dashed break + NOT PROVED slam on \"proved\" (single protected accent; no other SFX inside 20.55-22.95 s)"},
+
+    {"beat": "answer", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut rehook -> answer"},
+    {"beat": "answer", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "cockpit shell + Linux pilot chip enter on \"Linux\""},
+    {"beat": "answer", "word": 2, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "Doom pilot chip pops in on \"Doom\""},
+    {"beat": "answer", "word": 6, "offsetMs": 0, "sound": "chime_draw_02", "stem": "signature", "gainDb": -10.5, "pan": 0.1, "note": "flight-simulator screen pops on \"simulator\""},
+    {"beat": "answer", "word": 7, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "rule ledger enters on \"The\""},
+    {"beat": "answer", "word": 9, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.5, "pan": 0.0, "note": "blue rule scan starts on \"checks\""},
+    {"beat": "answer", "word": 11, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.5, "pan": 0.05, "note": "rule tick lands on \"move\""},
+    {"beat": "answer", "word": 14, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -13.5, "pan": 0.1, "note": "rule tick lands on \"rules\""},
+    {"beat": "answer", "word": 15, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "real-plane silhouette appears outside the window on \"It\""},
+    {"beat": "answer", "word": 21, "offsetMs": 0, "sound": "impact_hit_03", "stem": "signature", "gainDb": -6.0, "pan": 0.0, "note": "red dashed gap to the real plane lands on \"matches\""},
+    {"beat": "answer", "word": 28, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -9.5, "pan": 0.0, "note": "formula payoff on \"match\" (single protected accent; no other SFX inside 30.55-32.62 s)"},
+
+    {"beat": "payoff", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut answer -> payoff"},
+    {"beat": "payoff", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "recap strip enters on \"Linux\""},
+    {"beat": "payoff", "word": 5, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -5.8, "pan": 0.0, "note": "blue ran-on-math check lands on \"math\""},
+    {"beat": "payoff", "word": 6, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "repo warning label card opens on \"But\""},
+    {"beat": "payoff", "word": 10, "offsetMs": 0, "sound": "chime_draw_02", "stem": "signature", "gainDb": -10.5, "pan": 0.1, "note": "RESEARCH PREVIEW label unfolds on \"preview\""},
+    {"beat": "payoff", "word": 14, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "tested-on-server-chips tag lands on \"chips\""},
+    {"beat": "payoff", "word": 17, "offsetMs": 0, "sound": "impact_hit_03", "stem": "signature", "gainDb": -5.6, "pan": 0.0, "note": "red NOT FOR PRODUCTION banner slams on \"production\""},
+
+    {"beat": "closing", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut payoff -> closing"},
+    {"beat": "closing", "word": 0, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "debate cards + ? medallion enter on \"What\""},
+    {"beat": "closing", "word": 3, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -6.5, "pan": 0.0, "note": "? medallion settles on \"think\""},
+    {"beat": "closing", "word": 5, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "blue REAL BREAKTHROUGH card pops on \"breakthrough\""},
+    {"beat": "closing", "word": 9, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -10.5, "pan": 0.1, "note": "blue doodle circle draws around ? on \"around\""}
+  ]
+}
