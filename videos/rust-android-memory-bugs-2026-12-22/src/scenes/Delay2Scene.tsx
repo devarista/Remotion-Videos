@@ -44,6 +44,7 @@ export const Delay2Scene: FC = () => {
   const cRowIn = enterAt(frame, cC, 12);
   const cBar = easeProgress(frame, cRan, 24);
   const cCount = countUp(frame, c1000, 20, 1000);
+  const cCountIn = enterAt(frame, c1000, 8);
   const rustRowIn = enterAt(frame, cIts, 12);
   const chipIn = enterAt(frame, cFive, 11);
   const sliverP = easeProgress(frame, cCome, 14);
@@ -142,9 +143,18 @@ export const Delay2Scene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              C / C++ code
+              existing code
             </div>
-            <div style={{marginLeft: 'auto', display: 'flex', alignItems: 'baseline', gap: 8}}>
+            <div
+              style={{
+                marginLeft: 'auto',
+                display: 'flex',
+                alignItems: 'baseline',
+                gap: 8,
+                opacity: cCountIn,
+                transform: `translateY(${(1 - cCountIn) * 10}px)`,
+              }}
+            >
               <span
                 style={{
                   fontFamily: headingFontFamily,
@@ -229,7 +239,7 @@ export const Delay2Scene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              Rust
+              new code
             </div>
             <div
               style={{
@@ -340,7 +350,7 @@ export const Delay2Scene: FC = () => {
               ...riseStyle(lensIn, 6),
             }}
           >
-            <span>TRUE SCALE · FIRST-PARTY RUST</span>
+            <span>TRUE SCALE · FIRST-PARTY CODE</span>
             <span style={{color: COLORS.rust}}>0.2 per million</span>
           </div>
         </div>
