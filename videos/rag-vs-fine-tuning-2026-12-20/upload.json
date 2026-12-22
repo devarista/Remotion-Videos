@@ -1,0 +1,57 @@
+{
+  "slug": "rag-vs-fine-tuning-2026-12-20",
+  "title": "RAG vs Fine-Tuning: Most Teams Pick the Wrong One",
+  "description": "OpenAI's own cookbook says fine-tuning is the wrong way to teach facts.\n\nWhat happens when those facts change next week? In a 2024 study, models learned new facts slowly through fine-tuning, and learning them made hallucinations climb. RAG beat fine-tuning. RAG is an open-book exam: the model reads the right page first. Fine-tuning is studying a week early, so it builds a habit, not a lookup. RAG is facts; fine-tuning is form. Changing docs and citations go to RAG, which lets you re-index in minutes. Formats, house tone, and tool calls go to fine-tuning; it needs hundreds to thousands of labeled examples and hours to days to retrain. Many teams need both.\n\n▶ Watch next: Why Your AI Coding Agent Gets Dumber the Longer You Chat\nhttps://www.youtube.com/shorts/0pO4xz-okFQ\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#RAG #FineTuning #AI #LLM",
+  "tags": [
+    "rag vs fine-tuning",
+    "rag vs fine tuning",
+    "retrieval augmented generation",
+    "fine-tuning llm",
+    "rag llm",
+    "fine tuning ai model",
+    "hallucinations ai",
+    "openai cookbook",
+    "rag",
+    "fine-tuning",
+    "llms",
+    "ai facts",
+    "ai hallucination",
+    "machine learning",
+    "the tech professor"
+  ],
+  "hashtags": ["#RAG", "#FineTuning", "#AI", "#LLM"],
+  "settings": {
+    "category_id": "28",
+    "privacy_status": "private",
+    "publish_at": "2026-12-23T07:00:00+07:00",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "notify_subscribers": true
+  },
+  "pinnedComment": "Fine-tuning teaches facts slowly and can raise hallucinations; RAG reads the right page first. Which would you use for your app, or do you need both? 👇",
+  "watchNext": {
+    "videoId": "0pO4xz-okFQ",
+    "title": "Why Your AI Coding Agent Gets Dumber the Longer You Chat",
+    "url": "https://www.youtube.com/shorts/0pO4xz-okFQ"
+  },
+  "playlist": {
+    "name": "AI Engineering: RAG, Fine-Tuning & LLMs",
+    "existingVideoIds": ["0pO4xz-okFQ", "pcrLf-pHwJY", "qLdnarUUcE8"],
+    "note": "Create in YouTube Studio if it does not exist, then add the existing videos plus this upload in order."
+  },
+  "communityPoll": {
+    "question": "For changing facts in an LLM app, which wins?",
+    "options": ["RAG", "Fine-tuning", "Both"]
+  },
+  "crossPost": {
+    "tiktokReels": "OpenAI's own cookbook says fine-tuning is the wrong way to teach facts. RAG is an open-book exam. #rag #ai #llm #finetuning",
+    "xLinkedIn": "OpenAI's cookbook says fine-tuning is the wrong way to teach facts. A 2024 study found new facts were learned slowly by fine-tuning, and hallucinations climbed. RAG is facts; fine-tuning is form. 46-second breakdown 👇"
+  },
+  "video": "videos/rag-vs-fine-tuning-2026-12-20/out/tech-short.mp4",
+  "thumbnail": "videos/rag-vs-fine-tuning-2026-12-20/out/thumbnail.png",
+  "humanizer": "Humanizer + ai-writing-signs pass applied to description prose; hook block, watch-next line/link, subscribe line, hashtags and facts preserved verbatim."
+}
