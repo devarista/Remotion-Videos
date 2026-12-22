@@ -1,0 +1,61 @@
+{
+  "clips": [
+    {
+      "id": "memory-bug-drop",
+      "kind": "line-drop",
+      "title": "memory bugs per million lines",
+      "y_range": [0, 1100, 250],
+      "x_labels": ["2019", "2021", "2025", "2026"],
+      "color": "accent",
+      "series": {
+        "values": [1000, 120, 1.0, 0.2],
+        "label": "Rust memory bugs"
+      },
+      "compare": {
+        "values": [1000, 980, 960, 950],
+        "color": "grey",
+        "label": "everything else"
+      },
+      "annotations": [
+        {"index": 3, "text": "0.2 — one CVE", "color": "rust"}
+      ],
+      "hold_seconds": 1.0
+    },
+    {
+      "id": "memory-bug-bars",
+      "kind": "bars",
+      "title": "bugs per million lines",
+      "y_range": [0, 1100, 250],
+      "unit": "",
+      "bars": [
+        {"value": 1000, "label": "2019", "color": "accent"},
+        {"value": 120, "label": "2021", "color": "accent"},
+        {"value": 1, "label": "2025", "color": "rust"},
+        {"value": 0.2, "label": "2026", "color": "rust"}
+      ],
+      "hold_seconds": 1.0
+    },
+    {
+      "id": "memory-share",
+      "kind": "share-arc",
+      "title": "share of Android bugs",
+      "value": 0.2,
+      "color": "rust",
+      "label": "memory-safety bugs · 2025",
+      "hold_seconds": 1.0
+    },
+    {
+      "id": "fold-count",
+      "kind": "counter",
+      "title": "the fall",
+      "from": 1000,
+      "to": 0.2,
+      "decimals": 1,
+      "suffix": "",
+      "prefix": "",
+      "color": "rust",
+      "label": "bugs per million lines",
+      "hold_seconds": 1.0
+    }
+  ]
+}

@@ -10,12 +10,17 @@
     "audio": "python scripts/mix_audio.py",
     "audio:check": "python scripts/audio_check.py",
     "sfx:fetch": "node scripts/fetch_remotion_sfx.mjs",
+    "manim": "python scripts/manim_render.py",
+    "beats": "python scripts/beat_sync.py",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
     "@phosphor-icons/react": "^2.1.10",
+    "@remotion/captions": "^4.0.551",
     "@remotion/google-fonts": "^4.0.550",
     "@remotion/sfx": "4.0.550",
+    "@remotion/transitions": "^4.0.551",
+    "culori": "^4.0.2",
     "lucide-react": "^1.94.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -23,6 +28,7 @@
   },
   "devDependencies": {
     "@remotion/cli": "^4.0.550",
+    "@types/culori": "^4.0.1",
     "@types/react": "^19.3.4",
     "typescript": "^7.1.2"
   }

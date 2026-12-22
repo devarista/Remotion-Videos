@@ -1,0 +1,33 @@
+{
+  "slug": "rust-android-memory-bugs-2026-12-22",
+  "clips": {
+    "memory-bug-drop": {
+      "src": "videos/rust-android-memory-bugs-2026-12-22/manim/memory-bug-drop.mov",
+      "durationSec": 5.667,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    },
+    "memory-bug-bars": {
+      "src": "videos/rust-android-memory-bugs-2026-12-22/manim/memory-bug-bars.mov",
+      "durationSec": 3.8,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    },
+    "memory-share": {
+      "src": "videos/rust-android-memory-bugs-2026-12-22/manim/memory-share.mov",
+      "durationSec": 3.5,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    },
+    "fold-count": {
+      "src": "videos/rust-android-memory-bugs-2026-12-22/manim/fold-count.mov",
+      "durationSec": 3.2,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    }
+  }
+}

@@ -8,3 +8,6 @@ __pycache__/
 videos/*/out/
 videos/*/voiceover/
 videos/*/audio/qa-report.json
+videos/*/audio/beat-map.json
+# Manim working media (rendered clips stay in public/videos/<slug>/manim/)
+media/
