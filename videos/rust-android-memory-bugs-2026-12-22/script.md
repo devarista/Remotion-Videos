@@ -2,6 +2,7 @@
 
 Delay 1 archetype: metaphor-seed
 Story structure: myth-reality
+Thumbnail archetype: split-diptych
 
 ## 1 · Hook
 Google didn't rewrite Android. Its memory-bug rate still fell over 1,000-fold.
