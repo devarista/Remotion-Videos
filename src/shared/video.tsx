@@ -42,6 +42,15 @@ export interface Timeline {
 
 export type CueFn = (beat: BeatId, wordIndex: number) => number;
 
+/** Manim clip manifest (public/videos/<slug>/manim/clips.json, written by scripts/manim_render.py). */
+export interface ManimClipsManifest {
+  slug: string;
+  clips: Record<
+    string,
+    {src: string; durationSec: number; fps: number; width: number; height: number}
+  >;
+}
+
 /**
  * Per-video runtime data consumed by shared components (Layout, CaptionTrack).
  * Each video builds one spec in its Video.tsx and wraps its tree in
@@ -55,6 +64,8 @@ export interface VideoSpec {
   negativeWords: Partial<Record<BeatId, readonly number[]>>;
   cue: CueFn;
   audioSrc: string;
+  /** Optional Manim chart clips for this video (scripts/manim_render.py). */
+  manimClips?: ManimClipsManifest;
 }
 
 /** Composition definition exported by every videos/<slug>/index.ts. */
