@@ -1,6 +1,7 @@
 import type {FC} from 'react';
 import {COLORS} from '../theme';
 import {headingFontFamily} from '../fonts';
+import {DevIcon} from './DevIcon';
 
 interface ComparisonBarsProps {
   /** 0..1 fill progress (1 = final state), animated with scaleX. */
@@ -68,11 +69,27 @@ export const ComparisonBars: FC<ComparisonBarsProps> = ({
           opacity: labelsOpacity,
         }}
       >
-        <span style={{color: COLORS.ink}}>
-          C <span style={{color: COLORS.secondary, fontWeight: 600}}>99.8%</span>
+        <span
+          style={{
+            color: COLORS.ink,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <DevIcon name="c" size={44} />
+          <span style={{color: COLORS.secondary, fontWeight: 600}}>99.8%</span>
         </span>
-        <span style={{color: COLORS.rust}}>
-          Rust <span style={{fontWeight: 600}}>0.2%</span>
+        <span
+          style={{
+            color: COLORS.rust,
+            display: 'inline-flex',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <DevIcon name="rust" size={44} />
+          <span style={{fontWeight: 600}}>0.2%</span>
         </span>
       </div>
     </div>
