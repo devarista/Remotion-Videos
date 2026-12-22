@@ -1,0 +1,56 @@
+{
+  "slug": "rust-android-memory-bugs-2026-12-22",
+  "title": "Android Cut Memory Bugs 1,000x Without a Rewrite",
+  "description": "Google didn't rewrite Android. Its memory-bug rate still fell over 1,000-fold.\n\nAndroid kept its existing C and C++ code and wrote new systems code in Rust. Memory-safety bugs fell below 20% of Android's total in 2025. Rust's estimated density is 0.2 per million lines, compared with roughly 1,000 for C and C++. Rust changes also need 20% fewer revisions, 25% less review time, and a 4x lower rollback rate. The catch: that 0.2 figure rests on one pre-release near-miss, CVE-2025-48530.\n\n▶ Watch next: systemd 263 Has 909,000 Lines of C. Rust Is Just 0.54%.\nhttps://www.youtube.com/shorts/HEn6M4FtH4A\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Android #Rust #Google #MemorySafety",
+  "tags": [
+    "android rust",
+    "rust android",
+    "google android rust",
+    "android memory safety",
+    "rust memory safety",
+    "memory safety vulnerabilities",
+    "rust vs c++",
+    "cve-2025-48530",
+    "crabbyavif",
+    "android security",
+    "0.2 per million lines",
+    "1000x reduction",
+    "rust programming",
+    "memory bugs"
+  ],
+  "hashtags": ["#Android", "#Rust", "#Google", "#MemorySafety"],
+  "settings": {
+    "category_id": "28",
+    "privacy_status": "private",
+    "publish_at": "2026-12-22T22:00:00+07:00",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "notify_subscribers": true
+  },
+  "pinnedComment": "Google cut Android's memory-bug rate 1,000-fold without a rewrite, but the 0.2 figure rests on one near-miss. Would you trust Rust for Android's next systems code, or is it too early to call? 👇",
+  "watchNext": {
+    "videoId": "HEn6M4FtH4A",
+    "title": "systemd 263 Has 909,000 Lines of C. Rust Is Just 0.54%.",
+    "url": "https://www.youtube.com/shorts/HEn6M4FtH4A"
+  },
+  "playlist": {
+    "name": "Rust vs C on The Tech Professor",
+    "existingVideoIds": ["5ZlG_Obc48s", "HEn6M4FtH4A", "pt-jrVjdgO0"],
+    "note": "Create in YouTube Studio if it does not exist, then add the existing videos plus this upload in order."
+  },
+  "communityPoll": {
+    "question": "Is Rust Android's future?",
+    "options": ["Rust's future", "Too early to call", "Keep C and C++"]
+  },
+  "crossPost": {
+    "tiktokReels": "Google didn't rewrite Android. Its memory-bug rate still fell over 1,000-fold. #android #rust #google #memorysafety",
+    "xLinkedIn": "Android's memory-bug rate fell over 1,000-fold without a rewrite: existing C/C++ stays, new systems code is written in Rust. The catch: the 0.2 per million estimate rests on one near-miss. 50-second breakdown 👇"
+  },
+  "video": "videos/rust-android-memory-bugs-2026-12-22/out/tech-short.mp4",
+  "thumbnail": "videos/rust-android-memory-bugs-2026-12-22/out/thumbnail.png",
+  "humanizer": "Humanizer + ai-writing-signs pass applied to description prose; hook block, watch-next line/link, subscribe line, hashtags and facts preserved verbatim."
+}
