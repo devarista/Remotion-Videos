@@ -1,0 +1,57 @@
+{
+  "slug": "rust-android-memory-bugs-2026-12-22",
+  "title": "Google Android Cut Memory Bugs From 1,000 to 0.2 per Million Lines",
+  "publishDate": "2026-12-22",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Hook: memory-bug rate still fell over 1,000-fold",
+        "start": 2.08,
+        "end": 4.5
+      },
+      {
+        "name": "Payoff: the 0.2 rests on one pre-release near-miss, CVE-2025-48530",
+        "start": 38.22,
+        "end": 45.45
+      }
+    ]
+  },
+  "stills": {
+    "frames": [
+      0,
+      15,
+      60,
+      135,
+      149,
+      175,
+      230,
+      285,
+      313,
+      345,
+      400,
+      450,
+      495,
+      561,
+      590,
+      630,
+      690,
+      734,
+      760,
+      800,
+      850,
+      900,
+      945,
+      985,
+      1040,
+      1110,
+      1155,
+      1210,
+      1270,
+      1320,
+      1379,
+      1400,
+      1440,
+      1488
+    ]
+  }
+}

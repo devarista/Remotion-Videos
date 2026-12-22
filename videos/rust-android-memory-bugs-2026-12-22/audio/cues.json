@@ -1,0 +1,346 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for rust-android-memory-bugs-2026-12-22 (49.63 s cut, 1489 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based timeline word-boundary index inside the beat (same indices as timeline.json words / mix_audio.py); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Payoff tokenization note: edge-tts merged 'in 2025' into one timeline boundary, so payoff has 25 timeline words vs 26 whitespace narration tokens — this file uses raw timeline indices (Rust 9, 4x 13, catch 16, CVE 24). Key-line protection: inside hook 2.08-4.50 s (\"memory-bug rate still fell over 1,000-fold\") the only event is the single impact_hit_01 on \"1,000-fold\" at 3.65 s; inside payoff 38.22-45.45 s (\"The catch: the 0.2 rests on one pre-release near-miss, CVE-2025-48530\") the only event is the single pop_card_03 on \"catch\" at 38.38 s (tail ends well before \"0.2\" at 39.13 s).",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "window `android memory safety` + hero tile enter on \"Google\""
+    },
+    {
+      "beat": "hook",
+      "word": 2,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "red `rewrite Android` myth tile + red x pops on \"rewrite\" (before protected line)"
+    },
+    {
+      "beat": "hook",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -11.5,
+      "pan": 0.05,
+      "note": "single accent inside protected line: orange 1,000-fold hero counter lands on \"1,000-fold\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `old rooms + new wing` + blue old-rooms tile enter on \"Every\""
+    },
+    {
+      "beat": "delay1",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "green new-wing tile enters on \"new\""
+    },
+    {
+      "beat": "delay1",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "blue `stays as is` chip settles on \"stays\""
+    },
+    {
+      "beat": "delay1",
+      "word": 18,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.05,
+      "note": "green `built to code` chip + shield draw on \"code\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `density per million lines` + C/C++ row enter on \"Android's\""
+    },
+    {
+      "beat": "delay2",
+      "word": 5,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": -0.05,
+      "note": "ink C/C++ bar fills toward ~1,000 on \"ran\""
+    },
+    {
+      "beat": "delay2",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "orange Rust row + `~5M lines of Rust` chip + crab wiggle on \"five\""
+    },
+    {
+      "beat": "delay2",
+      "word": 22,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "orange 0.2 sliver + magnified lens callout land on \"0.2\" (spectacle peak)"
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `rust change velocity` + revision row enter on \"Rust\""
+    },
+    {
+      "beat": "rehook",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "green -20% revisions counter settles on \"20%\""
+    },
+    {
+      "beat": "rehook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "review-time row enters on \"25%\""
+    },
+    {
+      "beat": "rehook",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "blue `vs C++` tag pops on \"C++\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `old rooms + new wing - mapped` + Delay 1 tiles return on \"The\""
+    },
+    {
+      "beat": "answer",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.05,
+      "note": "blue `kept + patched` chip on \"kept\""
+    },
+    {
+      "beat": "answer",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "right new-wing tile pops on \"The\""
+    },
+    {
+      "beat": "answer",
+      "word": 20,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.05,
+      "note": "green `new systems code` label + crab wiggle on \"Rust\""
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `android memory safety - 2025` + under-20% ring tile enter on \"Memory-safety\""
+    },
+    {
+      "beat": "payoff",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.0,
+      "note": "ring fills + `under 20%` counter settles on \"20%\""
+    },
+    {
+      "beat": "payoff",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "rollback metric tile enters on \"Rust\""
+    },
+    {
+      "beat": "payoff",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "orange 4x rollback counter lands on \"4x\""
+    },
+    {
+      "beat": "payoff",
+      "word": 16,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.05,
+      "note": "single accent inside protected line: red-bordered caveat card enters on \"catch\" (before 0.2 at 39.13 s)"
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "question heading enters on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "orange `Rust's future` chip enters on \"Rust's\""
+    },
+    {
+      "beat": "closing",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "blue `too early to call?` chip enters on \"or\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": 2850,
+      "sound": "settle_chime_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "soft settle chime after narration tail"
+    }
+  ]
+}

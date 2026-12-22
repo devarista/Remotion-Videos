@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "rust-android-memory-bugs-2026-12-22",
+  "status": "approved",
+  "narration": {
+    "hook": "Google didn't rewrite Android. Its memory-bug rate still fell over 1,000-fold.",
+    "delay1": "Every old house keeps its old rooms and adds a new wing. One stays. One is built to code.",
+    "delay2": "Android's C and C++ code ran near 1,000 memory-safety bugs per million lines. Its five million lines of Rust come in at 0.2.",
+    "rehook": "Rust ships faster, with 20% fewer revisions and 25% less review time than C++.",
+    "answer": "The old rooms are Android's C and C++ code, kept and patched. The new wing is new systems code in Rust.",
+    "payoff": "Memory-safety bugs fell below 20% of Android's total in 2025. Rust changes roll back 4x less. The catch: the 0.2 rests on one pre-release near-miss, CVE-2025-48530.",
+    "closing": "What do you think? Rust's future, or too early to call?"
+  },
+  "narrationSha256": "e3ee87bb05505d832032e428f8f8b63d65f98be4378e0a9878da29820211448e",
+  "note": "Workspace gate bound to videos/rust-android-memory-bugs-2026-12-22. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal rust-android-memory-bugs-2026-12-22`, then approve with --quote.",
+  "sealedAt": "2026-12-22T06:36:49+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-22T06:36:56+00:00",
+    "quote": "proceed it now"
+  }
+}

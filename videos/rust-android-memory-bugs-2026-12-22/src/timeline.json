@@ -1,0 +1,811 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1489,
+  "totalDurationSec": 49.633,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Google didn't rewrite Android. Its memory-bug rate still fell over 1,000-fold.",
+      "startFrame": 0,
+      "durationInFrames": 149,
+      "startSec": 0.0,
+      "narrationSec": 4.6795
+    },
+    {
+      "id": "delay1",
+      "text": "Every old house keeps its old rooms and adds a new wing. One stays. One is built to code.",
+      "startFrame": 149,
+      "durationInFrames": 164,
+      "startSec": 4.9667,
+      "narrationSec": 5.182
+    },
+    {
+      "id": "delay2",
+      "text": "Android's C and C++ code ran near 1,000 memory-safety bugs per million lines. Its five million lines of Rust come in at 0.2.",
+      "startFrame": 313,
+      "durationInFrames": 248,
+      "startSec": 10.4333,
+      "narrationSec": 7.9838
+    },
+    {
+      "id": "rehook",
+      "text": "Rust ships faster, with 20% fewer revisions and 25% less review time than C++.",
+      "startFrame": 561,
+      "durationInFrames": 173,
+      "startSec": 18.7,
+      "narrationSec": 5.4703
+    },
+    {
+      "id": "answer",
+      "text": "The old rooms are Android's C and C++ code, kept and patched. The new wing is new systems code in Rust.",
+      "startFrame": 734,
+      "durationInFrames": 211,
+      "startSec": 24.4667,
+      "narrationSec": 6.6794
+    },
+    {
+      "id": "payoff",
+      "text": "Memory-safety bugs fell below 20% of Android's total in 2025. Rust changes roll back 4x less. The catch: the 0.2 rests on one pre-release near-miss, CVE-2025-48530.",
+      "startFrame": 945,
+      "durationInFrames": 434,
+      "startSec": 31.5,
+      "narrationSec": 14.106
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Rust's future, or too early to call?",
+      "startFrame": 1379,
+      "durationInFrames": 110,
+      "startSec": 45.9667,
+      "narrationSec": 2.9963
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Google",
+      "start": 0.06,
+      "end": 0.408
+    },
+    {
+      "segment": "hook",
+      "text": "didn't",
+      "start": 0.419,
+      "end": 0.614
+    },
+    {
+      "segment": "hook",
+      "text": "rewrite",
+      "start": 0.625,
+      "end": 0.897
+    },
+    {
+      "segment": "hook",
+      "text": "Android",
+      "start": 0.908,
+      "end": 1.397
+    },
+    {
+      "segment": "hook",
+      "text": "Its",
+      "start": 1.867,
+      "end": 2.074
+    },
+    {
+      "segment": "hook",
+      "text": "memory-bug",
+      "start": 2.084,
+      "end": 2.649
+    },
+    {
+      "segment": "hook",
+      "text": "rate",
+      "start": 2.66,
+      "end": 2.856
+    },
+    {
+      "segment": "hook",
+      "text": "still",
+      "start": 2.867,
+      "end": 3.128
+    },
+    {
+      "segment": "hook",
+      "text": "fell",
+      "start": 3.139,
+      "end": 3.41
+    },
+    {
+      "segment": "hook",
+      "text": "over",
+      "start": 3.421,
+      "end": 3.639
+    },
+    {
+      "segment": "hook",
+      "text": "1,000-fold",
+      "start": 3.65,
+      "end": 4.497
+    },
+    {
+      "segment": "delay1",
+      "text": "Every",
+      "start": 5.027,
+      "end": 5.309
+    },
+    {
+      "segment": "delay1",
+      "text": "old",
+      "start": 5.32,
+      "end": 5.472
+    },
+    {
+      "segment": "delay1",
+      "text": "house",
+      "start": 5.483,
+      "end": 5.733
+    },
+    {
+      "segment": "delay1",
+      "text": "keeps",
+      "start": 5.744,
+      "end": 5.929
+    },
+    {
+      "segment": "delay1",
+      "text": "its",
+      "start": 5.94,
+      "end": 6.048
+    },
+    {
+      "segment": "delay1",
+      "text": "old",
+      "start": 6.059,
+      "end": 6.266
+    },
+    {
+      "segment": "delay1",
+      "text": "rooms",
+      "start": 6.277,
+      "end": 6.559
+    },
+    {
+      "segment": "delay1",
+      "text": "and",
+      "start": 6.57,
+      "end": 6.657
+    },
+    {
+      "segment": "delay1",
+      "text": "adds",
+      "start": 6.668,
+      "end": 6.831
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 6.842,
+      "end": 6.864
+    },
+    {
+      "segment": "delay1",
+      "text": "new",
+      "start": 6.874,
+      "end": 7.092
+    },
+    {
+      "segment": "delay1",
+      "text": "wing",
+      "start": 7.103,
+      "end": 7.353
+    },
+    {
+      "segment": "delay1",
+      "text": "One",
+      "start": 7.823,
+      "end": 8.051
+    },
+    {
+      "segment": "delay1",
+      "text": "stays",
+      "start": 8.062,
+      "end": 8.486
+    },
+    {
+      "segment": "delay1",
+      "text": "One",
+      "start": 8.956,
+      "end": 9.173
+    },
+    {
+      "segment": "delay1",
+      "text": "is",
+      "start": 9.184,
+      "end": 9.282
+    },
+    {
+      "segment": "delay1",
+      "text": "built",
+      "start": 9.293,
+      "end": 9.488
+    },
+    {
+      "segment": "delay1",
+      "text": "to",
+      "start": 9.499,
+      "end": 9.586
+    },
+    {
+      "segment": "delay1",
+      "text": "code",
+      "start": 9.597,
+      "end": 9.967
+    },
+    {
+      "segment": "delay2",
+      "text": "Android's",
+      "start": 10.493,
+      "end": 10.972
+    },
+    {
+      "segment": "delay2",
+      "text": "C",
+      "start": 10.982,
+      "end": 11.352
+    },
+    {
+      "segment": "delay2",
+      "text": "and",
+      "start": 11.428,
+      "end": 11.569
+    },
+    {
+      "segment": "delay2",
+      "text": "C++",
+      "start": 11.58,
+      "end": 12.254
+    },
+    {
+      "segment": "delay2",
+      "text": "code",
+      "start": 12.265,
+      "end": 12.58
+    },
+    {
+      "segment": "delay2",
+      "text": "ran",
+      "start": 12.591,
+      "end": 12.819
+    },
+    {
+      "segment": "delay2",
+      "text": "near",
+      "start": 12.83,
+      "end": 12.983
+    },
+    {
+      "segment": "delay2",
+      "text": "1,000",
+      "start": 12.993,
+      "end": 13.504
+    },
+    {
+      "segment": "delay2",
+      "text": "memory-safety",
+      "start": 13.515,
+      "end": 14.156
+    },
+    {
+      "segment": "delay2",
+      "text": "bugs",
+      "start": 14.167,
+      "end": 14.428
+    },
+    {
+      "segment": "delay2",
+      "text": "per",
+      "start": 14.439,
+      "end": 14.559
+    },
+    {
+      "segment": "delay2",
+      "text": "million",
+      "start": 14.569,
+      "end": 14.852
+    },
+    {
+      "segment": "delay2",
+      "text": "lines",
+      "start": 14.863,
+      "end": 15.233
+    },
+    {
+      "segment": "delay2",
+      "text": "Its",
+      "start": 15.703,
+      "end": 15.898
+    },
+    {
+      "segment": "delay2",
+      "text": "five",
+      "start": 15.909,
+      "end": 16.137
+    },
+    {
+      "segment": "delay2",
+      "text": "million",
+      "start": 16.148,
+      "end": 16.431
+    },
+    {
+      "segment": "delay2",
+      "text": "lines",
+      "start": 16.442,
+      "end": 16.692
+    },
+    {
+      "segment": "delay2",
+      "text": "of",
+      "start": 16.703,
+      "end": 16.779
+    },
+    {
+      "segment": "delay2",
+      "text": "Rust",
+      "start": 16.789,
+      "end": 17.018
+    },
+    {
+      "segment": "delay2",
+      "text": "come",
+      "start": 17.029,
+      "end": 17.181
+    },
+    {
+      "segment": "delay2",
+      "text": "in",
+      "start": 17.192,
+      "end": 17.289
+    },
+    {
+      "segment": "delay2",
+      "text": "at",
+      "start": 17.3,
+      "end": 17.376
+    },
+    {
+      "segment": "delay2",
+      "text": "0.2",
+      "start": 17.387,
+      "end": 18.235
+    },
+    {
+      "segment": "rehook",
+      "text": "Rust",
+      "start": 18.76,
+      "end": 19.032
+    },
+    {
+      "segment": "rehook",
+      "text": "ships",
+      "start": 19.043,
+      "end": 19.238
+    },
+    {
+      "segment": "rehook",
+      "text": "faster",
+      "start": 19.249,
+      "end": 19.684
+    },
+    {
+      "segment": "rehook",
+      "text": "with",
+      "start": 19.825,
+      "end": 19.945
+    },
+    {
+      "segment": "rehook",
+      "text": "20%",
+      "start": 19.956,
+      "end": 20.553
+    },
+    {
+      "segment": "rehook",
+      "text": "fewer",
+      "start": 20.564,
+      "end": 20.825
+    },
+    {
+      "segment": "rehook",
+      "text": "revisions",
+      "start": 20.836,
+      "end": 21.227
+    },
+    {
+      "segment": "rehook",
+      "text": "and",
+      "start": 21.238,
+      "end": 21.358
+    },
+    {
+      "segment": "rehook",
+      "text": "25%",
+      "start": 21.369,
+      "end": 22.282
+    },
+    {
+      "segment": "rehook",
+      "text": "less",
+      "start": 22.293,
+      "end": 22.477
+    },
+    {
+      "segment": "rehook",
+      "text": "review",
+      "start": 22.488,
+      "end": 22.749
+    },
+    {
+      "segment": "rehook",
+      "text": "time",
+      "start": 22.76,
+      "end": 23.043
+    },
+    {
+      "segment": "rehook",
+      "text": "than",
+      "start": 23.053,
+      "end": 23.162
+    },
+    {
+      "segment": "rehook",
+      "text": "C++",
+      "start": 23.173,
+      "end": 23.988
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 24.527,
+      "end": 24.722
+    },
+    {
+      "segment": "answer",
+      "text": "old",
+      "start": 24.733,
+      "end": 24.918
+    },
+    {
+      "segment": "answer",
+      "text": "rooms",
+      "start": 24.929,
+      "end": 25.157
+    },
+    {
+      "segment": "answer",
+      "text": "are",
+      "start": 25.168,
+      "end": 25.277
+    },
+    {
+      "segment": "answer",
+      "text": "Android's",
+      "start": 25.288,
+      "end": 25.711
+    },
+    {
+      "segment": "answer",
+      "text": "C",
+      "start": 25.722,
+      "end": 26.016
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 26.092,
+      "end": 26.179
+    },
+    {
+      "segment": "answer",
+      "text": "C++",
+      "start": 26.19,
+      "end": 26.853
+    },
+    {
+      "segment": "answer",
+      "text": "code",
+      "start": 26.864,
+      "end": 27.179
+    },
+    {
+      "segment": "answer",
+      "text": "kept",
+      "start": 27.494,
+      "end": 27.755
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 27.864,
+      "end": 27.961
+    },
+    {
+      "segment": "answer",
+      "text": "patched",
+      "start": 27.972,
+      "end": 28.418
+    },
+    {
+      "segment": "answer",
+      "text": "The",
+      "start": 28.888,
+      "end": 29.029
+    },
+    {
+      "segment": "answer",
+      "text": "new",
+      "start": 29.04,
+      "end": 29.203
+    },
+    {
+      "segment": "answer",
+      "text": "wing",
+      "start": 29.214,
+      "end": 29.453
+    },
+    {
+      "segment": "answer",
+      "text": "is",
+      "start": 29.464,
+      "end": 29.573
+    },
+    {
+      "segment": "answer",
+      "text": "new",
+      "start": 29.584,
+      "end": 29.812
+    },
+    {
+      "segment": "answer",
+      "text": "systems",
+      "start": 29.823,
+      "end": 30.236
+    },
+    {
+      "segment": "answer",
+      "text": "code",
+      "start": 30.247,
+      "end": 30.529
+    },
+    {
+      "segment": "answer",
+      "text": "in",
+      "start": 30.54,
+      "end": 30.627
+    },
+    {
+      "segment": "answer",
+      "text": "Rust",
+      "start": 30.638,
+      "end": 30.964
+    },
+    {
+      "segment": "payoff",
+      "text": "Memory-safety",
+      "start": 31.56,
+      "end": 32.267
+    },
+    {
+      "segment": "payoff",
+      "text": "bugs",
+      "start": 32.277,
+      "end": 32.56
+    },
+    {
+      "segment": "payoff",
+      "text": "fell",
+      "start": 32.571,
+      "end": 32.734
+    },
+    {
+      "segment": "payoff",
+      "text": "below",
+      "start": 32.745,
+      "end": 32.962
+    },
+    {
+      "segment": "payoff",
+      "text": "20%",
+      "start": 32.973,
+      "end": 33.582
+    },
+    {
+      "segment": "payoff",
+      "text": "of",
+      "start": 33.593,
+      "end": 33.68
+    },
+    {
+      "segment": "payoff",
+      "text": "Android's",
+      "start": 33.701,
+      "end": 34.147
+    },
+    {
+      "segment": "payoff",
+      "text": "total",
+      "start": 34.158,
+      "end": 34.451
+    },
+    {
+      "segment": "payoff",
+      "text": "in 2025",
+      "start": 34.462,
+      "end": 35.473
+    },
+    {
+      "segment": "payoff",
+      "text": "Rust",
+      "start": 35.943,
+      "end": 36.204
+    },
+    {
+      "segment": "payoff",
+      "text": "changes",
+      "start": 36.215,
+      "end": 36.552
+    },
+    {
+      "segment": "payoff",
+      "text": "roll",
+      "start": 36.563,
+      "end": 36.78
+    },
+    {
+      "segment": "payoff",
+      "text": "back",
+      "start": 36.791,
+      "end": 36.976
+    },
+    {
+      "segment": "payoff",
+      "text": "4x",
+      "start": 36.986,
+      "end": 37.389
+    },
+    {
+      "segment": "payoff",
+      "text": "less",
+      "start": 37.4,
+      "end": 37.747
+    },
+    {
+      "segment": "payoff",
+      "text": "The",
+      "start": 38.217,
+      "end": 38.37
+    },
+    {
+      "segment": "payoff",
+      "text": "catch",
+      "start": 38.38,
+      "end": 38.793
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 39.033,
+      "end": 39.12
+    },
+    {
+      "segment": "payoff",
+      "text": "0.2",
+      "start": 39.13,
+      "end": 39.924
+    },
+    {
+      "segment": "payoff",
+      "text": "rests",
+      "start": 39.935,
+      "end": 40.217
+    },
+    {
+      "segment": "payoff",
+      "text": "on",
+      "start": 40.228,
+      "end": 40.381
+    },
+    {
+      "segment": "payoff",
+      "text": "one",
+      "start": 40.391,
+      "end": 40.576
+    },
+    {
+      "segment": "payoff",
+      "text": "pre-release",
+      "start": 40.587,
+      "end": 41.065
+    },
+    {
+      "segment": "payoff",
+      "text": "near-miss",
+      "start": 41.076,
+      "end": 41.533
+    },
+    {
+      "segment": "payoff",
+      "text": "CVE-2025-48530",
+      "start": 41.783,
+      "end": 45.424
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 46.027,
+      "end": 46.157
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 46.168,
+      "end": 46.201
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 46.211,
+      "end": 46.288
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 46.298,
+      "end": 46.668
+    },
+    {
+      "segment": "closing",
+      "text": "Rust's",
+      "start": 46.977,
+      "end": 47.27
+    },
+    {
+      "segment": "closing",
+      "text": "future",
+      "start": 47.281,
+      "end": 47.651
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 47.901,
+      "end": 47.977
+    },
+    {
+      "segment": "closing",
+      "text": "too",
+      "start": 47.988,
+      "end": 48.161
+    },
+    {
+      "segment": "closing",
+      "text": "early",
+      "start": 48.172,
+      "end": 48.379
+    },
+    {
+      "segment": "closing",
+      "text": "to",
+      "start": 48.39,
+      "end": 48.455
+    },
+    {
+      "segment": "closing",
+      "text": "call",
+      "start": 48.466,
+      "end": 48.781
+    }
+  ]
+}
