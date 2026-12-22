@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "note": "Canonical ordered Thumbnail archetype ids (House Style v3.14). Keep this order in sync with the Thumbnail Variety library in .claude/skills/tech-shorts-remotion/SKILL.md. The legacy light-card poster is intentionally last (bootstrap recent set).",
+  "bootstrapRecent": ["light-card-legacy", "macro-number"],
+  "archetypes": [
+    {"id": "vs-arena", "name": "VS Arena"},
+    {"id": "macro-number", "name": "Macro Number"},
+    {"id": "object-hero", "name": "Object Hero"},
+    {"id": "split-diptych", "name": "Split Diptych"},
+    {"id": "terminal-frame", "name": "Terminal Frame"},
+    {"id": "portrait-pop", "name": "Portrait Pop"},
+    {"id": "stamp-verdict", "name": "Stamp Verdict"},
+    {"id": "device-stage", "name": "Device Stage"},
+    {"id": "light-card-legacy", "name": "Light Card (legacy)"}
+  ]
+}
