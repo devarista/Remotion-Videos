@@ -1,0 +1,12 @@
+{
+  "slug": "aws-lambda-rust-firecracker-2026-12-24",
+  "clips": {
+    "microvm-rate": {
+      "src": "videos/aws-lambda-rust-firecracker-2026-12-24/manim/microvm-rate.mp4",
+      "durationSec": 2.7,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    }
+  }
+}

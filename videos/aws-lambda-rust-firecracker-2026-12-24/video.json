@@ -1,0 +1,22 @@
+{
+  "slug": "aws-lambda-rust-firecracker-2026-12-24",
+  "title": "How AWS Runs Every Lambda Function on 100% Rust (Firecracker)",
+  "publishDate": "2026-12-24",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Hook: isolated computer boots in 125 ms under 5 MiB",
+        "start": 1.9,
+        "end": 4.4
+      },
+      {
+        "name": "Payoff caveat: 5 MiB figure uses a 1 CPU 128 MiB test VM",
+        "start": 37.57,
+        "end": 41.6
+      }
+    ]
+  },
+  "stills": {
+    "frames": [0, 1, 20, 60, 166, 230, 338, 400, 590, 691, 800, 983, 1050, 1150, 1266, 1378]
+  }
+}

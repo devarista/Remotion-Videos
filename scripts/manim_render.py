@@ -9,7 +9,7 @@ Requires an approved Review Gate for <slug>. Each clip declared in
 scripts/manim_scenes.py ChartClip scene at 1080x1920 / 30fps (transparent
 background) and published to:
 
-    public/videos/<slug>/manim/<clip-id>.mov
+    public/videos/<slug>/manim/<clip-id>.mp4
     public/videos/<slug>/manim/clips.json        (manifest: duration, fps, size)
 
 Remotion scenes embed a clip with <OffthreadVideo> from
@@ -62,9 +62,8 @@ def render_one(slug: str, clip_id: str) -> Path:
         sys.executable, "-m", "manim", "render",
         "--media_dir", str(media),
         "-o", clip_id,
-        "--format=mov",
+        "--format=mp4",
         "--renderer=cairo",
-        "-t",
         "-r", "1080,1920",
         "--fps", "30",
         "--verbosity=error",
@@ -72,13 +71,13 @@ def render_one(slug: str, clip_id: str) -> Path:
     ]
     print(f"[{slug}] manim {clip_id} ...", flush=True)
     subprocess.run(cmd, check=True, env=env, cwd=str(ROOT))
-    src = media / "videos" / "images" / f"{clip_id}.mov"
+    src = media / "videos" / "images" / f"{clip_id}.mp4"
     if not src.exists():
-        found = sorted(media.rglob("*.mov"), key=lambda p: p.stat().st_mtime, reverse=True)
+        found = sorted(media.rglob("*.mp4"), key=lambda p: p.stat().st_mtime, reverse=True)
         if not found:
-            raise RuntimeError(f"manim produced no mov for clip {clip_id} (media: {media})")
+            raise RuntimeError(f"manim produced no mp4 for clip {clip_id} (media: {media})")
         src = found[0]
-    dst = out_dir / f"{clip_id}.mov"
+    dst = out_dir / f"{clip_id}.mp4"
     shutil.copyfile(src, dst)
     shutil.rmtree(media, ignore_errors=True)
     return dst
@@ -115,7 +114,7 @@ def main(slug: str, only: str | None) -> int:
     for clip_id in todo:
         dst = render_one(slug, clip_id)
         manifest["clips"][clip_id] = {
-            "src": f"videos/{slug}/manim/{clip_id}.mov",
+            "src": f"videos/{slug}/manim/{clip_id}.mp4",
             "durationSec": round(probe_duration(dst), 3),
             "fps": 30,
             "width": 1080,
