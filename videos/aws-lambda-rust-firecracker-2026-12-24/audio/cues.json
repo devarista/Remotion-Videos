@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for aws-lambda-rust-firecracker-2026-12-24 (45.97 s cut, 1379 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based timeline word-boundary index inside the beat (same indices as timeline.json words / mix_audio.py, verified 1:1 with narration tokens); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Key-line protection: inside hook the single impact lands on the hero number pair and the caveat sentence in payoff stays clean except the single settle accent on 'host.'",
+  "cues": [
+    {"beat": "hook", "word": 6, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "hero tile `125 ms` lands on '125'"},
+    {"beat": "hook", "word": 9, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "memory tile `under 5 MiB` on '5'"},
+    {"beat": "delay1", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Delay 1"},
+    {"beat": "delay1", "word": 10, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "room-builder tile + `builds the room` chip on 'One'"},
+    {"beat": "delay1", "word": 14, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "desk-runner tile + `runs the desk` chip on second 'one'"},
+    {"beat": "delay2", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Delay 2"},
+    {"beat": "delay2", "word": 2, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": -0.2, "note": "chip strike `BIOS` on 'BIOS'"},
+    {"beat": "delay2", "word": 4, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": -0.1, "note": "chip strike `PCI` on 'PCI'"},
+    {"beat": "delay2", "word": 5, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -13.0, "pan": 0.0, "note": "chip strike `USB` on 'USB'"},
+    {"beat": "delay2", "word": 6, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -13.0, "pan": 0.1, "note": "chip strike `GPU` on 'graphics'"},
+    {"beat": "delay2", "word": 8, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -13.0, "pan": 0.2, "note": "chip strike `SOUND` on 'sound'"},
+    {"beat": "delay2", "word": 12, "offsetMs": 0, "sound": "impact_hit_02", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "`150 / host` stat lands on '150'"},
+    {"beat": "rehook", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Rehook"},
+    {"beat": "rehook", "word": 1, "offsetMs": 0, "sound": "impact_hit_03", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "macro `15T+` lands on '15'"},
+    {"beat": "answer", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Answer"},
+    {"beat": "answer", "word": 6, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "builder tile named `QEMU-style fake PC` on 'old'"},
+    {"beat": "answer", "word": 9, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "runner tile named `KVM guest` on 'Firecracker'"},
+    {"beat": "answer", "word": 15, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -10.0, "pan": 0.0, "note": "formula strip `KVM + VIRTIO ONLY = MICROVM` on 'directly'"},
+    {"beat": "payoff", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Payoff"},
+    {"beat": "payoff", "word": 7, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "host wall tiles start filling on 'thousands'"},
+    {"beat": "payoff", "word": 14, "offsetMs": 0, "sound": "settle_chime_01", "stem": "signature", "gainDb": -9.0, "pan": 0.0, "note": "host wall lands on 'host.'; caveat sentence stays clean after"},
+    {"beat": "closing", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut into Closing"},
+    {"beat": "closing", "word": 6, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.0, "note": "shrunken fake-PC tile on 'trade'"},
+    {"beat": "closing", "word": 10, "offsetMs": 0, "sound": "settle_chime_02", "stem": "signature", "gainDb": -9.0, "pan": 0.0, "note": "lightning boot tile lands on 'for'"}
+  ]
+}

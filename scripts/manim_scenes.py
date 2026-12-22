@@ -142,6 +142,11 @@ class ChartClip(Scene):
 
     def construct(self):
         config.frame_rate = 30
+        # Opaque cream background matching the House Style card (#FFFFFF):
+        # transparent MOV (qtrle/argb) has no decoder in Remotion's
+        # compositor, and VP9 alpha does not survive this ffmpeg build, so
+        # clips render opaque on the card color instead of alpha.
+        self.camera.background_color = "#FFFFFF"
         spec = _load_clip()
         kind = spec["kind"]
         hold = float(spec.get("hold_seconds", 1.0))
@@ -303,12 +308,12 @@ class ChartClip(Scene):
         tracker = ValueTracker(start)
 
         def make_number():
-            return _text(f"{prefix}{tracker.get_value():,.{decimals}f}{suffix}", size=110, color=color, bold=True, mono=True).move_to(
+            return _text(f"{prefix}{tracker.get_value():,.{decimals}f}{suffix}", size=220, color=color, bold=True, mono=True).move_to(
                 ORIGIN + UP * 0.4
             )
 
-        label = _text(str(spec.get("label", "")), size=30, color=INK, bold=True)
-        label.next_to(ORIGIN + UP * 0.4, DOWN, buff=1.15)
+        label = _text(str(spec.get("label", "")), size=52, color=INK, bold=True)
+        label.next_to(ORIGIN + UP * 0.4, DOWN, buff=1.9)
 
         dyn = always_redraw(make_number)
         if title:

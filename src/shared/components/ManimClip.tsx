@@ -19,6 +19,12 @@ interface ManimClipProps {
   height?: number;
   /** Manifest + duration lookup override (defaults to the video's spec clips). */
   manifest?: ManimClipsManifest;
+  /**
+   * When true, render the video bare (no nested SceneCard) so the clip can
+   * sit inside a scene's own card/block. Defaults key off `frameless` —
+   * pass `frameless` to embed without double chrome/clipping.
+   */
+  frameless?: boolean;
 }
 
 /**
@@ -38,6 +44,7 @@ export const ManimClip: FC<ManimClipProps> = ({
   title,
   height = 520,
   manifest,
+  frameless = false,
 }) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -52,6 +59,17 @@ export const ManimClip: FC<ManimClipProps> = ({
   const clipFrames = Math.round(entry.durationSec * fps);
   const local = Math.max(0, frame - startFrame);
   const videoFrame = Math.min(local, clipFrames - 1);
+  if (frameless) {
+    return (
+      <div style={{width: '100%', height, position: 'relative', opacity: play}}>
+        <OffthreadVideo
+          src={staticFile(entry.src)}
+          startFrom={videoFrame}
+          style={{width: '100%', height: '100%', objectFit: 'contain'}}
+        />
+      </div>
+    );
+  }
   return (
     <SceneCard
       title={title ?? clipId}

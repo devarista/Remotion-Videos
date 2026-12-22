@@ -1,0 +1,16 @@
+{
+  "clips": [
+    {
+      "id": "microvm-rate",
+      "kind": "counter",
+      "from": 0,
+      "to": 150,
+      "decimals": 0,
+      "suffix": "/s",
+      "prefix": "",
+      "color": "rust",
+      "label": "per host · Firecracker on KVM",
+      "hold_seconds": 1.0
+    }
+  ]
+}

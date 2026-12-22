@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "aws-lambda-rust-firecracker-2026-12-24",
+  "status": "approved",
+  "narration": {
+    "hook": "Lambda boots an isolated computer in 125 milliseconds, under 5 MiB overhead.",
+    "delay1": "Every cloud computer starts as a full fake office PC. One builds the room, one runs the desk.",
+    "delay2": "Firecracker skips BIOS boot, PCI, USB, graphics and sound emulation, yet starts 150 microVMs per second per host.",
+    "rehook": "Over 15 trillion Lambda invocations a month run this way.",
+    "answer": "That fake office PC is the old QEMU way. Firecracker keeps KVM speed, boots Linux directly, and emulates only network, disk, and simple sockets.",
+    "payoff": "Every tenant gets a VM barrier, so thousands of microVMs can pack onto one host. The 5 MiB figure uses a 1 CPU, 128 MiB test VM.",
+    "closing": "What do you think? Would you trade a fake PC for boots this fast?"
+  },
+  "narrationSha256": "af5acdf4a432f57e4cc53d09ea3f609f272535944e08f0126f7682483328169a",
+  "note": "Workspace gate bound to videos/aws-lambda-rust-firecracker-2026-12-24. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal aws-lambda-rust-firecracker-2026-12-24`, then approve with --quote.",
+  "sealedAt": "2026-12-22T09:53:11+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-22T09:54:57+00:00",
+    "quote": "ok use the 1 option"
+  }
+}
