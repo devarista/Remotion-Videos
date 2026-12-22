@@ -55,7 +55,7 @@ export const RehookScene: FC = () => {
   return (
     <Layout beatIndex={3}>
       <SceneCard
-        title="rust change velocity"
+        title="change velocity"
         reveal={[
           {at: cRust, bottom: 92},
           {at: cFaster, bottom: 258},
@@ -91,7 +91,7 @@ export const RehookScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              Rust change velocity
+              change velocity
             </div>
             <div
               style={{
@@ -109,12 +109,15 @@ export const RehookScene: FC = () => {
           </div>
           <div
             style={{
-              padding: '10px 18px',
+              display: 'flex',
+              alignItems: 'center',
+              gap: 8,
+              padding: '8px 14px 8px 10px',
               borderRadius: 999,
               backgroundColor: COLORS.accentSoft,
               border: '1.5px solid rgba(47,91,255,0.30)',
               fontFamily: headingFontFamily,
-              fontSize: 26,
+              fontSize: 25,
               fontWeight: 700,
               lineHeight: 1,
               color: COLORS.accent,
@@ -124,7 +127,8 @@ export const RehookScene: FC = () => {
               transformOrigin: 'right center',
             }}
           >
-            vs C++
+            <span>vs</span>
+            <DevIcon name="c" size={30} />
           </div>
         </div>
 
@@ -174,7 +178,7 @@ export const RehookScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              same-size Rust vs C++ changes
+              same-size, comparable changes
             </div>
           </div>
           <div

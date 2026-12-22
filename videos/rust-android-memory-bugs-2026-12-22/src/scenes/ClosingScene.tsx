@@ -195,7 +195,7 @@ export const ClosingScene: FC = () => {
                   whiteSpace: 'nowrap',
                 }}
               >
-                one near-miss so far
+                sample size: 1
               </div>
             </div>
           </div>

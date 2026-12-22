@@ -229,7 +229,7 @@ export const PayoffScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              medium and large Rust changes
+              medium and large changes
             </div>
           </div>
           <div
@@ -368,7 +368,7 @@ export const PayoffScene: FC = () => {
                   opacity: enterAt(frame, cCve + 3, 8),
                 }}
               >
-                CrabbyAVIF · caught pre-release
+                caught pre-release
               </span>
             </div>
           </div>
