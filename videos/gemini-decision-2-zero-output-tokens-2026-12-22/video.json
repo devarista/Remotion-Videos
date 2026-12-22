@@ -1,0 +1,76 @@
+{
+  "slug": "gemini-decision-2-zero-output-tokens-2026-12-22",
+  "title": "Google Built an AI Model With $0 Output Tokens",
+  "publishDate": "2026-12-22",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Hook: charges zero dollars for output tokens",
+        "start": 1.7,
+        "end": 3.85
+      },
+      {
+        "name": "Rehook: 1,000 questions in 120 to 170 milliseconds",
+        "start": 19.9,
+        "end": 23.4
+      }
+    ]
+  },
+  "stills": {
+    "frames": [
+      0,
+      4,
+      30,
+      70,
+      100,
+      140,
+      180,
+      197,
+      246,
+      268,
+      305,
+      336,
+      360,
+      384,
+      406,
+      439,
+      462,
+      501,
+      525,
+      549,
+      580,
+      598,
+      630,
+      656,
+      681,
+      684,
+      700,
+      716,
+      758,
+      765,
+      820,
+      861,
+      902,
+      938,
+      954,
+      981,
+      998,
+      1033,
+      1076,
+      1100,
+      1117,
+      1184,
+      1199,
+      1202,
+      1224,
+      1255,
+      1282,
+      1306,
+      1345,
+      1365,
+      1398,
+      1409,
+      1442
+    ]
+  }
+}

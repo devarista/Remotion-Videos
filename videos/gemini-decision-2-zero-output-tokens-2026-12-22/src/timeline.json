@@ -1,0 +1,835 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1443,
+  "totalDurationSec": 48.1,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Google just dropped an AI model that charges zero dollars for output tokens\u2014 and no, it's not a free-tier promo.",
+      "startFrame": 0,
+      "durationInFrames": 195,
+      "startSec": 0.0,
+      "narrationSec": 6.2228
+    },
+    {
+      "id": "delay1",
+      "text": "Everyone says cut AI costs with shorter prompts and cached inputs. Nobody mentions you still pay per generated word.",
+      "startFrame": 195,
+      "durationInFrames": 187,
+      "startSec": 6.5,
+      "narrationSec": 5.9621
+    },
+    {
+      "id": "delay2",
+      "text": "A normal model answers yes or no by writing a sentence. Reasoning models bill thinking tokens too.",
+      "startFrame": 382,
+      "durationInFrames": 165,
+      "startSec": 12.7333,
+      "narrationSec": 5.223
+    },
+    {
+      "id": "rehook",
+      "text": "Gemini Decision 2 scores up to 1,000 questions in 120 to 170 milliseconds.",
+      "startFrame": 547,
+      "durationInFrames": 167,
+      "startSec": 18.2333,
+      "narrationSec": 5.2963
+    },
+    {
+      "id": "answer",
+      "text": "Picture an answer sheet: feed it 256K tokens of text, images, audio, video, or PDFs. It writes no words, only calibrated yes/no, multiple-choice, or rubric probabilities.",
+      "startFrame": 714,
+      "durationInFrames": 401,
+      "startSec": 23.8,
+      "narrationSec": 13.0165
+    },
+    {
+      "id": "payoff",
+      "text": "Input is ten cents per million tokens, output is zero. Use Decision 2 as a gatekeeper before expensive reasoning models.",
+      "startFrame": 1115,
+      "durationInFrames": 220,
+      "startSec": 37.1667,
+      "narrationSec": 6.9837
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Smart cost cut, or a narrower tool?",
+      "startFrame": 1335,
+      "durationInFrames": 108,
+      "startSec": 44.5,
+      "narrationSec": 2.9095
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Google",
+      "start": 0.06,
+      "end": 0.408
+    },
+    {
+      "segment": "hook",
+      "text": "just",
+      "start": 0.419,
+      "end": 0.614
+    },
+    {
+      "segment": "hook",
+      "text": "dropped",
+      "start": 0.625,
+      "end": 0.875
+    },
+    {
+      "segment": "hook",
+      "text": "an",
+      "start": 0.886,
+      "end": 0.973
+    },
+    {
+      "segment": "hook",
+      "text": "AI",
+      "start": 0.984,
+      "end": 1.277
+    },
+    {
+      "segment": "hook",
+      "text": "model",
+      "start": 1.288,
+      "end": 1.636
+    },
+    {
+      "segment": "hook",
+      "text": "that",
+      "start": 1.647,
+      "end": 1.756
+    },
+    {
+      "segment": "hook",
+      "text": "charges",
+      "start": 1.766,
+      "end": 2.19
+    },
+    {
+      "segment": "hook",
+      "text": "zero",
+      "start": 2.201,
+      "end": 2.451
+    },
+    {
+      "segment": "hook",
+      "text": "dollars",
+      "start": 2.462,
+      "end": 2.81
+    },
+    {
+      "segment": "hook",
+      "text": "for",
+      "start": 2.821,
+      "end": 2.962
+    },
+    {
+      "segment": "hook",
+      "text": "output",
+      "start": 2.973,
+      "end": 3.288
+    },
+    {
+      "segment": "hook",
+      "text": "tokens",
+      "start": 3.299,
+      "end": 3.788
+    },
+    {
+      "segment": "hook",
+      "text": "and",
+      "start": 4.258,
+      "end": 4.432
+    },
+    {
+      "segment": "hook",
+      "text": "no",
+      "start": 4.443,
+      "end": 4.769
+    },
+    {
+      "segment": "hook",
+      "text": "it's",
+      "start": 4.91,
+      "end": 5.03
+    },
+    {
+      "segment": "hook",
+      "text": "not",
+      "start": 5.041,
+      "end": 5.237
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 5.247,
+      "end": 5.291
+    },
+    {
+      "segment": "hook",
+      "text": "free-tier",
+      "start": 5.302,
+      "end": 5.671
+    },
+    {
+      "segment": "hook",
+      "text": "promo",
+      "start": 5.682,
+      "end": 6.041
+    },
+    {
+      "segment": "delay1",
+      "text": "Everyone",
+      "start": 6.56,
+      "end": 6.93
+    },
+    {
+      "segment": "delay1",
+      "text": "says",
+      "start": 6.94,
+      "end": 7.158
+    },
+    {
+      "segment": "delay1",
+      "text": "cut",
+      "start": 7.169,
+      "end": 7.375
+    },
+    {
+      "segment": "delay1",
+      "text": "AI",
+      "start": 7.386,
+      "end": 7.68
+    },
+    {
+      "segment": "delay1",
+      "text": "costs",
+      "start": 7.69,
+      "end": 8.049
+    },
+    {
+      "segment": "delay1",
+      "text": "with",
+      "start": 8.06,
+      "end": 8.18
+    },
+    {
+      "segment": "delay1",
+      "text": "shorter",
+      "start": 8.19,
+      "end": 8.506
+    },
+    {
+      "segment": "delay1",
+      "text": "prompts",
+      "start": 8.517,
+      "end": 8.854
+    },
+    {
+      "segment": "delay1",
+      "text": "and",
+      "start": 8.864,
+      "end": 8.93
+    },
+    {
+      "segment": "delay1",
+      "text": "cached",
+      "start": 8.94,
+      "end": 9.245
+    },
+    {
+      "segment": "delay1",
+      "text": "inputs",
+      "start": 9.256,
+      "end": 9.691
+    },
+    {
+      "segment": "delay1",
+      "text": "Nobody",
+      "start": 10.16,
+      "end": 10.519
+    },
+    {
+      "segment": "delay1",
+      "text": "mentions",
+      "start": 10.53,
+      "end": 10.867
+    },
+    {
+      "segment": "delay1",
+      "text": "you",
+      "start": 10.878,
+      "end": 10.943
+    },
+    {
+      "segment": "delay1",
+      "text": "still",
+      "start": 10.954,
+      "end": 11.193
+    },
+    {
+      "segment": "delay1",
+      "text": "pay",
+      "start": 11.204,
+      "end": 11.421
+    },
+    {
+      "segment": "delay1",
+      "text": "per",
+      "start": 11.432,
+      "end": 11.584
+    },
+    {
+      "segment": "delay1",
+      "text": "generated",
+      "start": 11.595,
+      "end": 11.986
+    },
+    {
+      "segment": "delay1",
+      "text": "word",
+      "start": 11.997,
+      "end": 12.28
+    },
+    {
+      "segment": "delay2",
+      "text": "A",
+      "start": 12.793,
+      "end": 12.924
+    },
+    {
+      "segment": "delay2",
+      "text": "normal",
+      "start": 12.935,
+      "end": 13.217
+    },
+    {
+      "segment": "delay2",
+      "text": "model",
+      "start": 13.228,
+      "end": 13.511
+    },
+    {
+      "segment": "delay2",
+      "text": "answers",
+      "start": 13.522,
+      "end": 13.859
+    },
+    {
+      "segment": "delay2",
+      "text": "yes",
+      "start": 13.869,
+      "end": 14.141
+    },
+    {
+      "segment": "delay2",
+      "text": "or",
+      "start": 14.152,
+      "end": 14.272
+    },
+    {
+      "segment": "delay2",
+      "text": "no",
+      "start": 14.282,
+      "end": 14.478
+    },
+    {
+      "segment": "delay2",
+      "text": "by",
+      "start": 14.489,
+      "end": 14.63
+    },
+    {
+      "segment": "delay2",
+      "text": "writing",
+      "start": 14.641,
+      "end": 14.967
+    },
+    {
+      "segment": "delay2",
+      "text": "a",
+      "start": 14.978,
+      "end": 15.011
+    },
+    {
+      "segment": "delay2",
+      "text": "sentence",
+      "start": 15.022,
+      "end": 15.511
+    },
+    {
+      "segment": "delay2",
+      "text": "Reasoning",
+      "start": 15.981,
+      "end": 16.329
+    },
+    {
+      "segment": "delay2",
+      "text": "models",
+      "start": 16.339,
+      "end": 16.687
+    },
+    {
+      "segment": "delay2",
+      "text": "bill",
+      "start": 16.698,
+      "end": 16.861
+    },
+    {
+      "segment": "delay2",
+      "text": "thinking",
+      "start": 16.872,
+      "end": 17.144
+    },
+    {
+      "segment": "delay2",
+      "text": "tokens",
+      "start": 17.155,
+      "end": 17.502
+    },
+    {
+      "segment": "delay2",
+      "text": "too",
+      "start": 17.513,
+      "end": 17.774
+    },
+    {
+      "segment": "rehook",
+      "text": "Gemini",
+      "start": 18.293,
+      "end": 18.674
+    },
+    {
+      "segment": "rehook",
+      "text": "Decision",
+      "start": 18.685,
+      "end": 19.119
+    },
+    {
+      "segment": "rehook",
+      "text": "2",
+      "start": 19.141,
+      "end": 19.337
+    },
+    {
+      "segment": "rehook",
+      "text": "scores",
+      "start": 19.348,
+      "end": 19.717
+    },
+    {
+      "segment": "rehook",
+      "text": "up",
+      "start": 19.728,
+      "end": 19.826
+    },
+    {
+      "segment": "rehook",
+      "text": "to",
+      "start": 19.837,
+      "end": 19.913
+    },
+    {
+      "segment": "rehook",
+      "text": "1,000",
+      "start": 19.924,
+      "end": 20.435
+    },
+    {
+      "segment": "rehook",
+      "text": "questions",
+      "start": 20.446,
+      "end": 20.837
+    },
+    {
+      "segment": "rehook",
+      "text": "in",
+      "start": 20.848,
+      "end": 20.978
+    },
+    {
+      "segment": "rehook",
+      "text": "120",
+      "start": 20.989,
+      "end": 21.75
+    },
+    {
+      "segment": "rehook",
+      "text": "to",
+      "start": 21.772,
+      "end": 21.869
+    },
+    {
+      "segment": "rehook",
+      "text": "170",
+      "start": 21.88,
+      "end": 22.685
+    },
+    {
+      "segment": "rehook",
+      "text": "milliseconds",
+      "start": 22.696,
+      "end": 23.348
+    },
+    {
+      "segment": "answer",
+      "text": "Picture",
+      "start": 23.86,
+      "end": 24.197
+    },
+    {
+      "segment": "answer",
+      "text": "an",
+      "start": 24.208,
+      "end": 24.273
+    },
+    {
+      "segment": "answer",
+      "text": "answer",
+      "start": 24.284,
+      "end": 24.566
+    },
+    {
+      "segment": "answer",
+      "text": "sheet",
+      "start": 24.577,
+      "end": 24.86
+    },
+    {
+      "segment": "answer",
+      "text": "feed",
+      "start": 25.262,
+      "end": 25.382
+    },
+    {
+      "segment": "answer",
+      "text": "it",
+      "start": 25.393,
+      "end": 25.48
+    },
+    {
+      "segment": "answer",
+      "text": "256K",
+      "start": 25.49,
+      "end": 26.784
+    },
+    {
+      "segment": "answer",
+      "text": "tokens",
+      "start": 26.795,
+      "end": 27.197
+    },
+    {
+      "segment": "answer",
+      "text": "of",
+      "start": 27.208,
+      "end": 27.306
+    },
+    {
+      "segment": "answer",
+      "text": "text",
+      "start": 27.317,
+      "end": 27.73
+    },
+    {
+      "segment": "answer",
+      "text": "images",
+      "start": 28.034,
+      "end": 28.425
+    },
+    {
+      "segment": "answer",
+      "text": "audio",
+      "start": 28.708,
+      "end": 29.066
+    },
+    {
+      "segment": "answer",
+      "text": "video",
+      "start": 29.382,
+      "end": 29.73
+    },
+    {
+      "segment": "answer",
+      "text": "or",
+      "start": 29.936,
+      "end": 30.045
+    },
+    {
+      "segment": "answer",
+      "text": "PDFs",
+      "start": 30.056,
+      "end": 30.784
+    },
+    {
+      "segment": "answer",
+      "text": "It",
+      "start": 31.254,
+      "end": 31.428
+    },
+    {
+      "segment": "answer",
+      "text": "writes",
+      "start": 31.439,
+      "end": 31.645
+    },
+    {
+      "segment": "answer",
+      "text": "no",
+      "start": 31.656,
+      "end": 31.797
+    },
+    {
+      "segment": "answer",
+      "text": "words",
+      "start": 31.808,
+      "end": 32.232
+    },
+    {
+      "segment": "answer",
+      "text": "only",
+      "start": 32.493,
+      "end": 32.7
+    },
+    {
+      "segment": "answer",
+      "text": "calibrated",
+      "start": 32.711,
+      "end": 33.254
+    },
+    {
+      "segment": "answer",
+      "text": "yes",
+      "start": 33.265,
+      "end": 33.504
+    },
+    {
+      "segment": "answer",
+      "text": "/",
+      "start": 33.515,
+      "end": 33.819
+    },
+    {
+      "segment": "answer",
+      "text": "no",
+      "start": 33.83,
+      "end": 34.102
+    },
+    {
+      "segment": "answer",
+      "text": "multiple-choice",
+      "start": 34.428,
+      "end": 35.189
+    },
+    {
+      "segment": "answer",
+      "text": "or",
+      "start": 35.406,
+      "end": 35.537
+    },
+    {
+      "segment": "answer",
+      "text": "rubric",
+      "start": 35.547,
+      "end": 35.863
+    },
+    {
+      "segment": "answer",
+      "text": "probabilities",
+      "start": 35.873,
+      "end": 36.634
+    },
+    {
+      "segment": "payoff",
+      "text": "Input",
+      "start": 37.227,
+      "end": 37.629
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 37.64,
+      "end": 37.748
+    },
+    {
+      "segment": "payoff",
+      "text": "ten",
+      "start": 37.759,
+      "end": 37.988
+    },
+    {
+      "segment": "payoff",
+      "text": "cents",
+      "start": 37.998,
+      "end": 38.259
+    },
+    {
+      "segment": "payoff",
+      "text": "per",
+      "start": 38.27,
+      "end": 38.401
+    },
+    {
+      "segment": "payoff",
+      "text": "million",
+      "start": 38.411,
+      "end": 38.705
+    },
+    {
+      "segment": "payoff",
+      "text": "tokens",
+      "start": 38.716,
+      "end": 39.183
+    },
+    {
+      "segment": "payoff",
+      "text": "output",
+      "start": 39.455,
+      "end": 39.792
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 39.814,
+      "end": 39.944
+    },
+    {
+      "segment": "payoff",
+      "text": "zero",
+      "start": 39.955,
+      "end": 40.325
+    },
+    {
+      "segment": "payoff",
+      "text": "Use",
+      "start": 40.794,
+      "end": 41.055
+    },
+    {
+      "segment": "payoff",
+      "text": "Decision",
+      "start": 41.066,
+      "end": 41.447
+    },
+    {
+      "segment": "payoff",
+      "text": "2",
+      "start": 41.458,
+      "end": 41.653
+    },
+    {
+      "segment": "payoff",
+      "text": "as",
+      "start": 41.664,
+      "end": 41.762
+    },
+    {
+      "segment": "payoff",
+      "text": "a",
+      "start": 41.773,
+      "end": 41.827
+    },
+    {
+      "segment": "payoff",
+      "text": "gatekeeper",
+      "start": 41.838,
+      "end": 42.371
+    },
+    {
+      "segment": "payoff",
+      "text": "before",
+      "start": 42.392,
+      "end": 42.708
+    },
+    {
+      "segment": "payoff",
+      "text": "expensive",
+      "start": 42.718,
+      "end": 43.186
+    },
+    {
+      "segment": "payoff",
+      "text": "reasoning",
+      "start": 43.197,
+      "end": 43.523
+    },
+    {
+      "segment": "payoff",
+      "text": "models",
+      "start": 43.534,
+      "end": 43.968
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 44.56,
+      "end": 44.69
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 44.701,
+      "end": 44.734
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 44.745,
+      "end": 44.821
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 44.832,
+      "end": 45.201
+    },
+    {
+      "segment": "closing",
+      "text": "Smart",
+      "start": 45.51,
+      "end": 45.803
+    },
+    {
+      "segment": "closing",
+      "text": "cost",
+      "start": 45.814,
+      "end": 46.086
+    },
+    {
+      "segment": "closing",
+      "text": "cut",
+      "start": 46.097,
+      "end": 46.282
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 46.597,
+      "end": 46.651
+    },
+    {
+      "segment": "closing",
+      "text": "a",
+      "start": 46.662,
+      "end": 46.706
+    },
+    {
+      "segment": "closing",
+      "text": "narrower",
+      "start": 46.716,
+      "end": 46.966
+    },
+    {
+      "segment": "closing",
+      "text": "tool",
+      "start": 46.977,
+      "end": 47.227
+    }
+  ]
+}

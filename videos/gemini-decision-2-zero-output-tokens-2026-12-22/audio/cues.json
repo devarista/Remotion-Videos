@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX schedule for gemini-decision-2-zero-output-tokens-2026-12-22 (48.10 s cut, 1443 frames). Signature stems resolve from audio/sfx/pack/master; transitions from audio/sfx/remotion (whoosh on the six cuts, -75 ms lead-in). `word` is the 0-based word boundary index inside the beat's timeline words (same indices as timeline.json / mix_audio.py); `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to beat start. Answer quirk: edge-tts splits 'yes/no,' into three boundaries ('yes' 21, '/' 22, 'no' 23); raw timeline indices are used here: multiple-choice 24, or 25, rubric 26, probabilities 27. Key-line protection: inside hook 1.70-3.85 s (\"charges zero dollars for output tokens\") the only event is the single impact_hit on \"zero\" at 2.201 s; inside rehook 19.90-23.40 s (\"1,000 questions in 120 to 170 milliseconds\") the only event is the single impact_hit on \"milliseconds\" at 22.696 s.",
+  "cues": [
+    {
+      "beat": "hook",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "impact_hit_01",
+      "stem": "signature",
+      "gainDb": -11.5,
+      "pan": 0.0,
+      "note": "single accent inside protected line: OUTPUT $0.00 card pops on \"zero\""
+    },
+    {
+      "beat": "hook",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "red ✗ strikes the FREE-TIER PROMO tab on \"no\" (after protected line)"
+    },
+    {
+      "beat": "hook",
+      "word": 19,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.05,
+      "note": "blue paid-tier chip settles on \"promo\""
+    },
+    {
+      "beat": "delay1",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut hook -> delay1"
+    },
+    {
+      "beat": "delay1",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "window `everyone says` + first bubble enter on \"Everyone\""
+    },
+    {
+      "beat": "delay1",
+      "word": 6,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "second identical advice bubble stacks on \"shorter\""
+    },
+    {
+      "beat": "delay1",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "third identical advice bubble stacks on \"cached\""
+    },
+    {
+      "beat": "delay1",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "advice bubbles dim to grey on \"Nobody\""
+    },
+    {
+      "beat": "delay1",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.0,
+      "pan": 0.1,
+      "note": "red underline draws the missing clause on \"pay\""
+    },
+    {
+      "beat": "delay2",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay1 -> delay2"
+    },
+    {
+      "beat": "delay2",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `the old way` + prompt chip enter on \"A\""
+    },
+    {
+      "beat": "delay2",
+      "word": 8,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "typing sentence + red OUTPUT TOKENS meter start on \"writing\""
+    },
+    {
+      "beat": "delay2",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "reasoning-model row enters on \"Reasoning\""
+    },
+    {
+      "beat": "delay2",
+      "word": 13,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "red `thinking tokens billed` pill pops on \"bill\""
+    },
+    {
+      "beat": "rehook",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut delay2 -> rehook"
+    },
+    {
+      "beat": "rehook",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "model chip + shared-input card enter on \"Gemini\" (before protected line)"
+    },
+    {
+      "beat": "rehook",
+      "word": 12,
+      "offsetMs": 0,
+      "sound": "impact_hit_03",
+      "stem": "signature",
+      "gainDb": -15.5,
+      "pan": 0.0,
+      "note": "single accent inside protected line: orange 120-170 ms stopwatch snaps on \"milliseconds\""
+    },
+    {
+      "beat": "answer",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut rehook -> answer"
+    },
+    {
+      "beat": "answer",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "window `decisions api` + answer sheet enter on \"Picture\""
+    },
+    {
+      "beat": "answer",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "input funnel enters on \"feed\""
+    },
+    {
+      "beat": "answer",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": -0.1,
+      "note": "text icon lands on \"text\""
+    },
+    {
+      "beat": "answer",
+      "word": 11,
+      "offsetMs": 0,
+      "sound": "tick_mark_02",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.0,
+      "note": "audio icon lands on \"audio\""
+    },
+    {
+      "beat": "answer",
+      "word": 14,
+      "offsetMs": 0,
+      "sound": "tick_mark_03",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "PDF icon lands on \"PDFs\""
+    },
+    {
+      "beat": "answer",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "result rows + green 0 OUTPUT TOKENS chip enter on \"It\""
+    },
+    {
+      "beat": "answer",
+      "word": 20,
+      "offsetMs": 0,
+      "sound": "chime_draw_02",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.1,
+      "note": "calibrated probability bars settle on \"calibrated\""
+    },
+    {
+      "beat": "answer",
+      "word": 24,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "multiple-choice row pops on \"multiple-choice\""
+    },
+    {
+      "beat": "answer",
+      "word": 27,
+      "offsetMs": 0,
+      "sound": "chime_draw_01",
+      "stem": "signature",
+      "gainDb": -10.5,
+      "pan": 0.0,
+      "note": "rubric probability row + formula strip settle on \"probabilities\""
+    },
+    {
+      "beat": "payoff",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut answer -> payoff"
+    },
+    {
+      "beat": "payoff",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": -0.1,
+      "note": "price strip enters on \"Input\""
+    },
+    {
+      "beat": "payoff",
+      "word": 9,
+      "offsetMs": 0,
+      "sound": "impact_hit_02",
+      "stem": "signature",
+      "gainDb": -6.0,
+      "pan": 0.0,
+      "note": "green $0 OUTPUT hero pops on \"zero\""
+    },
+    {
+      "beat": "payoff",
+      "word": 10,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.0,
+      "note": "router lanes enter on \"Use\""
+    },
+    {
+      "beat": "payoff",
+      "word": 15,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -8.5,
+      "pan": 0.1,
+      "note": "green gatekeeper node highlights on \"gatekeeper\""
+    },
+    {
+      "beat": "payoff",
+      "word": 17,
+      "offsetMs": 0,
+      "sound": "tick_mark_01",
+      "stem": "signature",
+      "gainDb": -13.0,
+      "pan": 0.1,
+      "note": "red-billed reasoning model node lands on \"expensive\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": -75,
+      "sound": "whoosh",
+      "stem": "transitions",
+      "gainDb": -7.5,
+      "pan": 0.0,
+      "note": "scene cut payoff -> closing"
+    },
+    {
+      "beat": "closing",
+      "word": 0,
+      "offsetMs": 0,
+      "sound": "pop_card_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "question heading enters on \"What\""
+    },
+    {
+      "beat": "closing",
+      "word": 4,
+      "offsetMs": 0,
+      "sound": "pop_card_02",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": -0.1,
+      "note": "SMART COST CUT chip enters on \"Smart\""
+    },
+    {
+      "beat": "closing",
+      "word": 7,
+      "offsetMs": 0,
+      "sound": "pop_card_03",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.1,
+      "note": "NARROWER TOOL chip enters on \"or\""
+    },
+    {
+      "beat": "closing",
+      "word": null,
+      "offsetMs": 2850,
+      "sound": "settle_chime_01",
+      "stem": "signature",
+      "gainDb": -9.5,
+      "pan": 0.0,
+      "note": "soft settle chime after narration tail"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "gemini-decision-2-zero-output-tokens-2026-12-22",
+  "status": "approved",
+  "narration": {
+    "hook": "Google just dropped an AI model that charges zero dollars for output tokens— and no, it's not a free-tier promo.",
+    "delay1": "Everyone says cut AI costs with shorter prompts and cached inputs. Nobody mentions you still pay per generated word.",
+    "delay2": "A normal model answers yes or no by writing a sentence. Reasoning models bill thinking tokens too.",
+    "rehook": "Gemini Decision 2 scores up to 1,000 questions in 120 to 170 milliseconds.",
+    "answer": "Picture an answer sheet: feed it 256K tokens of text, images, audio, video, or PDFs. It writes no words, only calibrated yes/no, multiple-choice, or rubric probabilities.",
+    "payoff": "Input is ten cents per million tokens, output is zero. Use Decision 2 as a gatekeeper before expensive reasoning models.",
+    "closing": "What do you think? Smart cost cut, or a narrower tool?"
+  },
+  "narrationSha256": "779dfe10d3e7dea2a50758774fac886f8bd052cf9527612aedd9b62bffe3dd70",
+  "note": "Workspace gate bound to videos/gemini-decision-2-zero-output-tokens-2026-12-22. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal gemini-decision-2-zero-output-tokens-2026-12-22`, then approve with --quote.",
+  "sealedAt": "2026-12-22T02:12:44+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-22T02:13:27+00:00",
+    "quote": "I approve, but add cinetic skills you just added to the pipeline, use it and update the storyboard using this skill."
+  }
+}
