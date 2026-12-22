@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "scheduled",
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "title": "A Dev Broke Anthropic's \"Unbreakable\" Language in 2 Days",
+  "description": "Anthropic's Rattle language broke in 2 days. Before you trust math proofs, why?\n\nRattle is Anthropic's new language, and its math proofs show that the code reader, called the parser, follows its grammar. A developer found three bugs in that parser. A harmless hint before one letter, like 'a', caused an error, while the same hint before a number worked. Four more bugs appeared the next day. None of them let bad code pass.\n\nThe proof shows the parser follows the grammar. It doesn't show the grammar matches what coders meant. Anthropic's own documents say the proof doesn't cover everything, and one of Rattle's creators says capturing the developer's intent is still a big open design problem. Someone has to check the rulebook.\n\n▶ Watch next: Anthropic Just Built a Language to Kill Unit Tests\nhttps://www.youtube.com/shorts/8sxuSPNuc7c\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Anthropic #Rattle #FormalVerification #Programming",
+  "tags": [
+    "rattle language",
+    "anthropic rattle",
+    "anthropic",
+    "rattle parser",
+    "parser bugs",
+    "grammar",
+    "formal verification",
+    "math proofs",
+    "proofs",
+    "parser",
+    "front end",
+    "programming languages",
+    "software correctness",
+    "code reader",
+    "verified software"
+  ],
+  "hashtags": [
+    "#Anthropic",
+    "#Rattle",
+    "#FormalVerification",
+    "#Programming"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "requestedVisibility": "scheduled-public",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-21T00:00:00Z",
+    "publishAtLocal": "2026-12-21T07:00:00+07:00",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true
+  },
+  "watchNext": {
+    "videoId": "8sxuSPNuc7c",
+    "title": "Anthropic Just Built a Language to Kill Unit Tests",
+    "url": "https://www.youtube.com/shorts/8sxuSPNuc7c"
+  },
+  "pinnedComment": "Rattle's proofs show the parser follows its grammar, but the grammar can still be wrong. Who should check the rulebook: the compiler team, independent reviewers, or the developers using it? 👇",
+  "playlist": {
+    "name": "Proofs, Tests & Programming Languages",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "8sxuSPNuc7c",
+      "GUysgLtnT_o",
+      "5ZlG_Obc48s",
+      "Xy_AYtdamE4"
+    ]
+  },
+  "communityPoll": {
+    "question": "Rattle's proofs show the parser matches its grammar. If the grammar itself can be wrong, who should be responsible for checking it?",
+    "options": [
+      "The language team",
+      "Independent reviewers",
+      "The developers using it"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Anthropic's Rattle language broke in 2 days, and all 7 parser bugs rejected good code 👀 #anthropic #rattle #programming #formalverification",
+    "xLinkedIn": "Anthropic's Rattle uses math proofs to check that its parser follows its grammar.\n\nA developer found three bugs in the parser, then four more appeared the next day. None let bad code pass. The parser followed the grammar. The grammar was wrong.\n\n40-second breakdown 👇"
+  },
+  "script": "script.md"
+}

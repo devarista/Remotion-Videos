@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "scheduled",
+  "video": "out/tech-short.mp4",
+  "videoSourceUrl": "https://files.catbox.moe/moqs9x.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "thumbnailSourceUrl": "https://files.catbox.moe/ze9fhf.png",
+  "title": "Google Built an AI Model With $0 Output Tokens",
+  "description": "Google's Gemini Decision 2 charges $0 for output tokens. It never writes a word. It returns calibrated probabilities.\n\nA normal model answers yes or no by writing a sentence and billing output tokens; reasoning models add thinking-token charges. Gemini Decision 2 takes one shared input (text, images, audio, video, or PDFs, up to 256K tokens) and scores up to 1,000 yes/no, multiple-choice, or rubric questions in 120–170 ms at $0.10 per million input tokens with zero output tokens.\n\nUse it as a gatekeeper to filter and route traffic before you wake an expensive reasoning model.\n\n▶ Watch next: Why Your AI Coding Agent Gets Dumber the Longer You Chat\nhttps://www.youtube.com/shorts/0pO4xz-okFQ\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Gemini #GoogleAI #Developers #AI",
+  "tags": [
+    "gemini decision 2",
+    "gemini decisions api",
+    "google gemini",
+    "gemini api pricing",
+    "zero output tokens",
+    "decision model",
+    "calibrated probabilities",
+    "ai routing",
+    "llm classification",
+    "ai cost optimization",
+    "google deepmind",
+    "gemini api",
+    "ai developer tools",
+    "google ai"
+  ],
+  "hashtags": [
+    "#Gemini",
+    "#GoogleAI",
+    "#Developers",
+    "#AI"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "requestedVisibility": "scheduled-public",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-22T09:00:00Z",
+    "publishAtLocal": "2026-12-22T16:00:00+07:00",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true
+  },
+  "watchNext": {
+    "videoId": "0pO4xz-okFQ",
+    "title": "Why Your AI Coding Agent Gets Dumber the Longer You Chat",
+    "url": "https://www.youtube.com/shorts/0pO4xz-okFQ"
+  },
+  "pinnedComment": "Gemini Decision 2 never writes a word and charges $0 for output tokens. Would you put it in front of your expensive reasoning model? 👇",
+  "playlist": {
+    "name": "AI Models & Pricing in 60 Seconds",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "0pO4xz-okFQ",
+      "HEn6M4FtH4A",
+      "JZiE602TYEk"
+    ]
+  },
+  "communityPoll": {
+    "question": "Gemini Decision 2 returns probabilities, not text, at $0 output tokens. What is it?",
+    "options": [
+      "Smart cost cut",
+      "A narrower tool",
+      "Both"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Google's Gemini Decision 2 charges $0 for output tokens. It never writes text; it returns calibrated probabilities. Smart cost cut or a narrower tool? #gemini #google #ai #developer",
+    "xLinkedIn": "Gemini Decision 2 charges $0 for output tokens because it never writes text. It scores up to 1,000 questions over one shared input in 120–170 ms and returns calibrated probabilities.\n\nUse it as a gatekeeper before expensive reasoning models.\n\n48-second breakdown 👇"
+  },
+  "script": "script.md",
+  "uploadFailure": "{\"error\":\"429 Too Many Requests (cooldown 60s) on upload_video at first attempt\"}"
+}

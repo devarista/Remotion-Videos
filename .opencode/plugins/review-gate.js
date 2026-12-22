@@ -461,7 +461,7 @@ export function evaluateCommandForTest(command, {cwd = process.cwd()} = {}) {
 }
 
 export default {
-  id: "review-gate",
+  id: "review-gate-workspace",
   async setup(ctx) {
     const baseDir =
       typeof ctx.location?.directory === "string" && ctx.location.directory

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "pending-upload",
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "title": "Anthropic's Rattle Still Needs Rust to Build. Don't Ship It.",
+  "description": "Everyone says Rattle killed Rust. Anthropic's own README says don't ship it.\n\nAnthropic's Rattle repo has over 25,000 stars, but its README opens with \"research preview, not maintained, not accepting contributions.\" Rattle borrows Rust's syntax and standard library and still needs Rust's toolchain to build. It supports only x86-64 Linux today. At the same time, Anthropic's production Messages API runs on Rust, not Rattle, and that rewrite cut CPU per request by about 70%. Rattle is an unmaintained research preview, not security audited.\n\nFor now, Rattle is a concept car built on Rust's blueprint, while Rust remains the road car in production.\n\n▶ Watch next: A Dev Broke Anthropic's Unbreakable Language in 2 Days\nhttps://www.youtube.com/shorts/TmKOTjgcVZc\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Anthropic #Rattle #Rust #Programming",
+  "tags": [
+    "rattle language",
+    "anthropic rattle",
+    "rattle vs rust",
+    "anthropic",
+    "rust programming language",
+    "rustlang",
+    "messages api",
+    "rust toolchain",
+    "x86-64 linux",
+    "research preview",
+    "formal verification",
+    "programming languages",
+    "software engineering",
+    "ai coding"
+  ],
+  "hashtags": [
+    "#Anthropic",
+    "#Rattle",
+    "#Rust",
+    "#Programming"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "requestedVisibility": "scheduled-public",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-21T07:00:00Z",
+    "publishAtLocal": "2026-12-21T14:00:00+07:00",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true
+  },
+  "watchNext": {
+    "videoId": "TmKOTjgcVZc",
+    "title": "A Dev Broke Anthropic's Unbreakable Language in 2 Days",
+    "url": "https://www.youtube.com/shorts/TmKOTjgcVZc"
+  },
+  "pinnedComment": "Anthropic's production Messages API runs on Rust, and Rattle's README calls it a research preview that is not security audited. Would you trust Rattle for a real service in 2026, or stick with Rust? 👇",
+  "playlist": {
+    "name": "Anthropic, Rattle & Rust",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "TmKOTjgcVZc",
+      "8sxuSPNuc7c",
+      "5ZlG_Obc48s",
+      "GUysgLtnT_o"
+    ]
+  },
+  "communityPoll": {
+    "question": "Anthropic's README calls Rattle a research preview that still needs Rust's toolchain. What is Rattle in 2026?",
+    "options": [
+      "Rust killer",
+      "Lab demo",
+      "Too early to call"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Everyone says Rattle killed Rust, but Anthropic's own README says don't ship it yet. #rust #anthropic #rattle #programming",
+    "xLinkedIn": "Anthropic's Rattle repo has over 25,000 stars. Its own README says it is not maintained and not security audited.\n\nAnthropic's production Messages API runs on Rust, not Rattle, and Rattle still needs Rust's toolchain to build.\n\n49-second breakdown 👇"
+  },
+  "script": "script.md"
+}

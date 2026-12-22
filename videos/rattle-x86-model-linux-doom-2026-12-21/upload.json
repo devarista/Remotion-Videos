@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "pending-upload",
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "title": "Anthropic's Math CPU Boots Linux & Doom. Tested, Not Proved.",
+  "description": "Anthropic built a CPU out of pure math. It boots Linux and runs Doom. But the match to real chips is tested, not proved.\n\nAnthropic built its x86 model in Lean and AnTT. It boots Linux 7.0 in 9 minutes, and Doom draws 70 frames in 15 minutes. Picture a flight simulator. Linux and Doom fly it, and the proof checks every move against its rules. It still can't prove the real plane matches. Proofs check moves; tests check the match.\n\nLinux and Doom ran on math, but it's a research preview, tested on server chips, not for production.\n\n▶ Watch next: A Dev Broke Anthropic's Unbreakable Language in 2 Days\nhttps://www.youtube.com/shorts/TmKOTjgcVZc\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Anthropic #Linux #Doom #FormalVerification",
+  "tags": [
+    "anthropic",
+    "rattle",
+    "anthropic rattle",
+    "x86 model",
+    "x86 emulator",
+    "lean proof assistant",
+    "antt",
+    "formal verification",
+    "formal methods",
+    "math proof",
+    "linux kernel",
+    "linux 7.0",
+    "doom",
+    "chocolate doom",
+    "verified software"
+  ],
+  "hashtags": [
+    "#Anthropic",
+    "#Linux",
+    "#Doom",
+    "#FormalVerification"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "requestedVisibility": "scheduled-public",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-21T10:00:00Z",
+    "publishAtLocal": "2026-12-21T17:00:00+07:00",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true
+  },
+  "watchNext": {
+    "videoId": "TmKOTjgcVZc",
+    "title": "A Dev Broke Anthropic's Unbreakable Language in 2 Days",
+    "url": "https://www.youtube.com/shorts/TmKOTjgcVZc"
+  },
+  "pinnedComment": "Anthropic's x86 model boots Linux and runs Doom, but its own docs say the match to real chips is tested, not proved. Would you trust a proof that stops at the chip model? 👇",
+  "playlist": {
+    "name": "Anthropic, Rattle & Formal Proofs",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "TmKOTjgcVZc",
+      "8sxuSPNuc7c",
+      "5ZlG_Obc48s",
+      "GUysgLtnT_o"
+    ]
+  },
+  "communityPoll": {
+    "question": "Anthropic's x86 model boots Linux and runs Doom, but the match to real chips is tested, not proved. What do you trust more?",
+    "options": [
+      "Machine-checked proofs",
+      "Real hardware tests",
+      "Depends on the stakes"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Anthropic built a CPU out of pure math. It boots Linux and runs Doom, but the match to real chips is tested, not proved. #anthropic #linux #doom #programming",
+    "xLinkedIn": "Anthropic's x86 model is written in Lean and AnTT. It boots Linux 7.0 in 9 minutes and draws 70 Doom frames in 15 minutes.\n\nIts own docs say the match to real chips is tested, not proved.\n\n43-second breakdown 👇"
+  },
+  "script": "script.md"
+}

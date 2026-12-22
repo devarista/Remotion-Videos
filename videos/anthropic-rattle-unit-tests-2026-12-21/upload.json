@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "published",
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "title": "Anthropic Just Built a Language to Kill Unit Tests",
+  "description": "Anthropic just built a language to kill unit tests. So what happens when the contract itself is wrong?\n\nRattle adds requires and ensures contracts to functions, then proves the compiled x86-64 code meets them. In preliminary benchmarks, its verified zlib decompresses whole files about 1.5 times faster than libdeflate. The next day, a researcher reported three bugs in Rattle's verified parser. The parser matched its grammar, but the grammar was wrong.\n\nTests only spot-check rooms, while Rattle proves every input meets the contract. Rattle itself is an unmaintained research preview and not security audited. It checks that code matches the blueprint, and the blueprint can still be wrong.\n\n▶ Watch next: Rust Didn't Just Get Faster. It Changed the Rules.\nhttps://www.youtube.com/shorts/GUysgLtnT_o\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Anthropic #Rattle #FormalVerification #Programming",
+  "tags": [
+    "rattle language",
+    "anthropic rattle",
+    "anthropic",
+    "formal verification",
+    "formal methods",
+    "requires ensures contracts",
+    "unit tests",
+    "software testing",
+    "verified software",
+    "x86-64",
+    "zlib",
+    "libdeflate",
+    "programming languages",
+    "software correctness"
+  ],
+  "hashtags": [
+    "#Anthropic",
+    "#Rattle",
+    "#FormalVerification",
+    "#Programming"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "privacyStatus": "public",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true,
+    "publishAt": null
+  },
+  "watchNext": {
+    "videoId": "GUysgLtnT_o",
+    "title": "Rust Didn't Just Get Faster. It Changed the Rules.",
+    "url": "https://www.youtube.com/shorts/GUysgLtnT_o"
+  },
+  "pinnedComment": "Rattle proves code matches the blueprint, and the blueprint can still be wrong. Would you trade unit tests for proofs, or keep writing tests? 👇",
+  "playlist": {
+    "name": "Proofs, Tests & Programming Languages",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "GUysgLtnT_o",
+      "Xy_AYtdamE4",
+      "5ZlG_Obc48s",
+      "bnngd3ICuWw"
+    ]
+  },
+  "communityPoll": {
+    "question": "Anthropic's Rattle proves code meets its contracts. For your next critical function, what would you reach for?",
+    "options": [
+      "Machine-checked proofs",
+      "Unit tests",
+      "Both"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Anthropic's Rattle proves code meets its contract, but it can't tell you if the contract is right 👀 #anthropic #rattle #programming #formalverification",
+    "xLinkedIn": "Anthropic's Rattle adds requires and ensures contracts and proves the compiled x86-64 code meets them.\n\nThe next day, a researcher reported three bugs in Rattle's verified parser. The parser matched its grammar; the grammar was wrong.\n\n49-second breakdown 👇"
+  },
+  "script": "script.md",
+  "upload": {
+    "platform": "youtube",
+    "videoId": "8sxuSPNuc7c",
+    "url": "https://www.youtube.com/shorts/8sxuSPNuc7c",
+    "watchUrl": "https://www.youtube.com/watch?v=8sxuSPNuc7c",
+    "channelId": "UCp4PSOiA5EmsoMBW719ebvQ",
+    "channelTitle": "The Tech Professor",
+    "uploadedAt": "2026-12-20T09:45:07Z",
+    "publishedAt": "2026-12-20T09:46:14Z",
+    "privacyStatus": "public",
+    "uploadStatus": "processed",
+    "hasCustomThumbnail": true,
+    "durationSec": 48.768,
+    "videoSourceUrl": "https://files.catbox.moe/pp9hjv.mp4",
+    "thumbnailSourceUrl": "https://files.catbox.moe/257eoz.png"
+  }
+}

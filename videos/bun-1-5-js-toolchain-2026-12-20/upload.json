@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "platform": "youtube-shorts",
+  "status": "scheduled",
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "title": "Bun 1.5 Just Replaced Your Entire JS Toolchain",
+  "description": "Bun 1.5 just replaced tsc, ESLint, Prettier, and Vitest with one binary. Can one binary really run your whole JS toolchain?\n\nBun 1.5 puts type checking, linting, formatting, and tests in one binary. In Claude Code's compiled build it uses 40% less memory and CPU. bun check beats tsc by up to 3.7 times, bun lint beats ESLint by over 30 times, and bun fmt checks Prettier's repo in 50 milliseconds. bun run erases your types; bun compile reads them first. Compiled Express answers in 22 milliseconds instead of 78, because the JIT compiles cold while AOT preps ahead.\n\nCompiled builds make sense for CLIs and serverless. On a warmed-up server the JIT still wins: compiled Express runs 11% slower and Fastify 20%, and you can only build for your own platform.\n\n▶ Watch next: How Hackers Steal Developer Logins (Vite Supply Chain Attack Explained)\nhttps://www.youtube.com/shorts/ZAA1HK-DlXA\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Bun #JavaScript #TypeScript #WebDev",
+  "tags": [
+    "bun",
+    "bun 1.5",
+    "bun javascript runtime",
+    "javascript toolchain",
+    "typescript",
+    "tsc",
+    "eslint",
+    "prettier",
+    "vitest",
+    "bun compile",
+    "bun check",
+    "bun lint",
+    "jit vs aot",
+    "javascript",
+    "web development"
+  ],
+  "hashtags": [
+    "#Bun",
+    "#JavaScript",
+    "#TypeScript",
+    "#WebDev"
+  ],
+  "descriptionHumanized": true,
+  "settings": {
+    "categoryId": "28",
+    "categoryName": "Science & Technology",
+    "requestedVisibility": "scheduled-public",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-20T07:00:00Z",
+    "publishAtLocal": "2026-12-20T14:00:00+07:00",
+    "madeForKids": false,
+    "defaultLanguage": "en",
+    "defaultAudioLanguage": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "notifySubscribers": true
+  },
+  "watchNext": {
+    "videoId": "ZAA1HK-DlXA",
+    "title": "How Hackers Steal Developer Logins (Vite Supply Chain Attack Explained)",
+    "url": "https://www.youtube.com/shorts/ZAA1HK-DlXA"
+  },
+  "pinnedComment": "Compiled Express answers in 22 ms instead of 78 with bun compile. Would you trade tsc, ESLint, Prettier, and Vitest for one Bun binary, or keep your toolchain? 👇",
+  "playlist": {
+    "name": "JavaScript & Developer Tooling in 60 Seconds",
+    "newVideoFirst": true,
+    "existingVideoIds": [
+      "ZAA1HK-DlXA",
+      "GUysgLtnT_o",
+      "5ZlG_Obc48s"
+    ]
+  },
+  "communityPoll": {
+    "question": "Bun 1.5 replaces tsc, ESLint, Prettier, and Vitest with one binary. What would you do with your JS toolchain?",
+    "options": [
+      "One binary",
+      "Keep my toolchain",
+      "Depends on the project"
+    ]
+  },
+  "crossPost": {
+    "tiktokCaption": "Bun 1.5 just replaced tsc, ESLint, Prettier, and Vitest with one binary 👀 #bun #javascript #typescript #webdev",
+    "xLinkedIn": "Bun 1.5 replaces tsc, ESLint, Prettier, and Vitest with one binary.\n\nbun check beats tsc by up to 3.7x and bun lint beats ESLint by over 30x. Compiled Express answers in 22 ms instead of 78.\n\n48-second breakdown 👇"
+  },
+  "script": "script.md",
+  "upload": {
+    "platform": "youtube",
+    "videoId": "JZiE602TYEk",
+    "url": "https://www.youtube.com/shorts/JZiE602TYEk",
+    "watchUrl": "https://www.youtube.com/watch?v=JZiE602TYEk",
+    "channelId": "UCp4PSOiA5EmsoMBW719ebvQ",
+    "channelTitle": "The Tech Professor",
+    "uploadedAt": "2026-12-20T04:45:37Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-20T07:00:00Z",
+    "publishAtLocal": "2026-12-20T14:00:00+07:00",
+    "hasCustomThumbnail": true,
+    "durationSec": 48.166
+  }
+}

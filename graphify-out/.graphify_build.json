@@ -1,0 +1,10 @@
+{
+  "excludes": [
+    "/*",
+    "!src/",
+    "!scripts/",
+    "!public/",
+    "public/videos/"
+  ],
+  "gitignore": true
+}
