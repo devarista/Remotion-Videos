@@ -1,7 +1,7 @@
 # RAG vs. Fine-Tuning: Most Teams Pick the Wrong One
 
 Delay 1 archetype: flip-the-risk
-Thumbnail archetype: portrait-pop
+Thumbnail archetype: stamp-verdict
 
 ## 1 · Hook
 OpenAI's own cookbook says fine-tuning is the wrong way to teach facts.
