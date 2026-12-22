@@ -2,222 +2,272 @@ import type {FC} from 'react';
 import {AbsoluteFill} from 'remotion';
 import {COLORS} from './constants';
 import {headingFontFamily, monoFontFamily} from '../../../src/shared/fonts';
-import {
-  ThumbBackdrop,
-  ThumbBuddy,
-  ThumbKicker,
-} from '../../../src/shared/components/ThumbnailKit';
 import {DevIcon} from '../../../src/shared/components/DevIcon';
-import {AndroidMark, OldRoomsArt, NewWingArt} from './illustrations';
+import {ThumbBuddy} from '../../../src/shared/components/ThumbnailKit';
 
 /**
- * v3.14 cover — split-diptych (rolled 4/9 from seed
- * `rust-android-memory-bugs-2026-12-22`, skipped none).
- * Two stacked worlds: top = old C/C++ rooms (red bug density ~1,000/MLOC),
- * bottom = new Rust wing (green, 0.2/MLOC) with Ferris. Headline bridges
- * the seam. Copy from approved hook/verdict only: "Google didn't rewrite
- * Android. Its memory-bug rate still fell over 1,000-fold." (Security Blog
- * Nov 13, 2025: ~1,000 vs 0.2 per MLOC, <20% of total in 2025.)
- * Frame: copy inside x 102..978, clear y 0..220 / y 1620..1920.
+ * v3.15 cover — terminal-frame macro-number split (research-backed rebuild;
+ * supersedes the rejected v3.14 pale split-diptych). Modelled on the
+ * Fireship/terminal + number-first teardowns from deep research
+ * (2026-12-22): near-black ground #0D1117 (never pure black), ONE dominant
+ * number hero per side, ≤5 hook words, white heavy type with hard shadows,
+ * red/green as REGION FILLS only (never color-on-color text), all critical
+ * copy inside y 288..1248 / x 120..960 (cross-platform safe zone).
+ *
+ * Roll: terminal-frame 5/9 (raw pick split-diptych skipped — last two
+ * recorded). Facts (script.md / Google Security Blog Nov 13, 2025):
+ * C/C++ ~1,000 memory-safety bugs per million lines vs Rust 0.2; hook
+ * "Google didn't rewrite Android. Its memory-bug rate still fell over
+ * 1,000-fold." Marks: C++ + Rust Ferris (v3.13).
  */
 export const Thumbnail: FC = () => {
   return (
-    <AbsoluteFill style={{backgroundColor: COLORS.canvas, overflow: 'hidden'}}>
-      <ThumbBackdrop background="#F6F3EC">
-        {/* graph paper, very light */}
-        <div
+    <AbsoluteFill style={{backgroundColor: '#0D1117', overflow: 'hidden'}}>
+      {/* left: deep crimson fill (C++ danger region) */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 0,
+          width: '50%',
+          height: '100%',
+          background: 'linear-gradient(180deg, #4A0E0E 0%, #2A0808 100%)',
+        }}
+      />
+      {/* right: deep teal fill (Rust safe region) */}
+      <div
+        style={{
+          position: 'absolute',
+          right: 0,
+          top: 0,
+          width: '50%',
+          height: '100%',
+          background: 'linear-gradient(180deg, #0B3D2E 0%, #07231B 100%)',
+        }}
+      />
+      <div
+        style={{
+          position: 'absolute',
+          left: '50%',
+          top: 0,
+          width: 4,
+          height: '100%',
+          marginLeft: -2,
+          background: '#FFFFFF',
+          opacity: 0.35,
+        }}
+      />
+
+      {/* kicker — inside cross-platform safe band (y≥288) */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 120,
+          top: 300,
+          display: 'flex',
+          alignItems: 'center',
+          gap: 16,
+          fontFamily: monoFontFamily,
+          fontWeight: 600,
+          fontSize: 27,
+          letterSpacing: 5,
+          color: '#FFFFFF',
+          whiteSpace: 'nowrap',
+        }}
+      >
+        <span
           style={{
-            position: 'absolute',
-            inset: 0,
-            backgroundImage: `linear-gradient(${COLORS.grid} 1px, transparent 1px), linear-gradient(90deg, ${COLORS.grid} 1px, transparent 1px)`,
-            backgroundSize: '44px 44px',
-            opacity: 0.7,
+            width: 20,
+            height: 20,
+            borderRadius: 5,
+            backgroundColor: COLORS.rustBright,
+            flexShrink: 0,
           }}
         />
+        THE TECH PROFESSOR
+      </div>
 
-        {/* TOP panel — old rooms / C++ bug density (red family = wrong/bad) */}
+      {/* LEFT — C++ side */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 60,
+          top: 410,
+          width: 420,
+          textAlign: 'center',
+        }}
+      >
+        <div style={{display: 'flex', justifyContent: 'center'}}>
+          <DevIcon name="cplusplus" size={140} />
+        </div>
         <div
           style={{
-            position: 'absolute',
-            left: 0,
-            right: 0,
-            top: 0,
-            height: 920,
-            background:
-              'linear-gradient(180deg, #FDECEC 0%, #F6F3EC 78%)',
-            borderBottom: '3px solid rgba(239,68,68,0.35)',
-          }}
-        />
-        {/* red bug dots burst, top panel */}
-        <div style={{position: 'absolute', left: 0, right: 0, top: 300, height: 260}}>
-          {[
-            [120, 30], [230, 90], [340, 20], [470, 80], [590, 30], [710, 100],
-            [820, 40], [170, 150], [300, 180], [440, 140], [580, 190], [700, 150],
-          ].map(([x, y], i) => (
-            <span
-              key={i}
-              style={{
-                position: 'absolute',
-                left: x,
-                top: y,
-                width: 22,
-                height: 22,
-                borderRadius: 11,
-                backgroundColor: COLORS.error,
-                opacity: 0.85,
-              }}
-            />
-          ))}
-        </div>
-
-        <div style={{position: 'absolute', left: 102, top: 252, width: 876}}>
-          <ThumbKicker color={COLORS.error} />
-          <div
-            style={{
-              marginTop: 26,
-              fontFamily: headingFontFamily,
-              fontWeight: 700,
-              fontSize: 148,
-              lineHeight: 0.92,
-              letterSpacing: '-0.045em',
-              color: COLORS.ink,
-              whiteSpace: 'nowrap',
-            }}
-          >
-            1,000 bugs
-          </div>
-          <div
-            style={{
-              marginTop: 14,
-              fontFamily: monoFontFamily,
-              fontWeight: 600,
-              fontSize: 30,
-              letterSpacing: 1.2,
-              color: COLORS.error,
-              whiteSpace: 'nowrap',
-            }}
-          >
-            PER MILLION LINES · C++
-          </div>
-        </div>
-
-        {/* house tile sits on the seam (old rooms art, large) */}
-        <div
-          style={{
-            position: 'absolute',
-            left: 560,
-            top: 640,
-            width: 420,
-            height: 250,
+            marginTop: 18,
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 128,
+            lineHeight: 0.9,
+            letterSpacing: '-0.05em',
+            color: '#FFFFFF',
+            textShadow: '6px 6px 0 rgba(0,0,0,0.65)',
+            whiteSpace: 'nowrap',
           }}
         >
-          <OldRoomsArt />
+          1,000
         </div>
-
-        {/* BOTTOM panel — new wing / Rust (green family = fix) */}
         <div
           style={{
-            position: 'absolute',
-            left: 0,
-            right: 0,
-            top: 920,
-            bottom: 0,
-            background:
-              'linear-gradient(180deg, #F6F3EC 0%, #E4F7EE 55%, #D2F0DF 100%)',
-          }}
-        />
-
-        <div style={{position: 'absolute', left: 102, top: 980, width: 520}}>
-          <div
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: 16,
-            }}
-          >
-            <DevIcon name="rust" size={92} />
-            <span
-              style={{
-                fontFamily: monoFontFamily,
-                fontWeight: 600,
-                fontSize: 28,
-                letterSpacing: 1.4,
-                color: '#0E8A54',
-              }}
-            >
-              NEW WING · RUST
-            </span>
-          </div>
-          <div
-            style={{
-              marginTop: 26,
-              fontFamily: headingFontFamily,
-              fontWeight: 700,
-              fontSize: 190,
-              lineHeight: 0.9,
-              letterSpacing: '-0.05em',
-              color: '#0E8A54',
-              whiteSpace: 'nowrap',
-            }}
-          >
-            0.2
-          </div>
-          <div
-            style={{
-              fontFamily: headingFontFamily,
-              fontWeight: 700,
-              fontSize: 44,
-              lineHeight: 1.05,
-              letterSpacing: '-0.02em',
-              color: COLORS.ink,
-            }}
-          >
-            per million lines
-          </div>
-        </div>
-
-        {/* new-wing art right of the number */}
-        <div
-          style={{
-            position: 'absolute',
-            right: 90,
-            top: 1020,
-            width: 360,
-            height: 214,
+            marginTop: 6,
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 64,
+            lineHeight: 1,
+            letterSpacing: '-0.02em',
+            color: '#FFFFFF',
+            textShadow: '4px 4px 0 rgba(0,0,0,0.65)',
           }}
         >
-          <NewWingArt />
+          BUGS
         </div>
-
-        {/* verdict line bridging the seam copy */}
         <div
           style={{
-            position: 'absolute',
-            left: 102,
-            right: 102,
-            top: 1410,
-            display: 'flex',
-            alignItems: 'center',
-            gap: 20,
+            marginTop: 12,
+            fontFamily: monoFontFamily,
+            fontWeight: 600,
+            fontSize: 27,
+            letterSpacing: 1.5,
+            color: '#FFB3B3',
+            whiteSpace: 'nowrap',
           }}
         >
-          <AndroidMark size={76} />
-          <div
-            style={{
-              fontFamily: headingFontFamily,
-              fontWeight: 700,
-              fontSize: 52,
-              lineHeight: 1.02,
-              letterSpacing: '-0.03em',
-              color: COLORS.ink,
-              whiteSpace: 'nowrap',
-            }}
-          >
-            No rewrite. <span style={{color: COLORS.rust}}>1,000× fewer bugs.</span>
-          </div>
+          PER 1M LINES · C++
         </div>
-      </ThumbBackdrop>
-      <ThumbBuddy size={110} tilt={-4} style={{right: 118, top: 838}} />
+      </div>
+
+      {/* RIGHT — Rust side */}
+      <div
+        style={{
+          position: 'absolute',
+          right: 60,
+          top: 410,
+          width: 420,
+          textAlign: 'center',
+        }}
+      >
+        <div style={{display: 'flex', justifyContent: 'center'}}>
+          <DevIcon name="rust" size={140} />
+        </div>
+        <div
+          style={{
+            marginTop: 18,
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 128,
+            lineHeight: 0.9,
+            letterSpacing: '-0.05em',
+            color: '#FFFFFF',
+            textShadow: '6px 6px 0 rgba(0,0,0,0.65)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          0.2
+        </div>
+        <div
+          style={{
+            marginTop: 6,
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 64,
+            lineHeight: 1,
+            letterSpacing: '-0.02em',
+            color: '#FFFFFF',
+            textShadow: '4px 4px 0 rgba(0,0,0,0.65)',
+          }}
+        >
+          BUGS
+        </div>
+        <div
+          style={{
+            marginTop: 12,
+            fontFamily: monoFontFamily,
+            fontWeight: 600,
+            fontSize: 27,
+            letterSpacing: 1.5,
+            color: '#A7F3D0',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          PER 1M LINES · RUST
+        </div>
+      </div>
+
+      {/* center VS badge — clear gap above the digits */}
+      <div
+        style={{
+          position: 'absolute',
+          left: '50%',
+          top: 430,
+          transform: 'translateX(-50%) rotate(-4deg)',
+          width: 118,
+          height: 118,
+          borderRadius: 59,
+          backgroundColor: COLORS.rust,
+          border: '6px solid #FFFFFF',
+          boxShadow: '0 16px 36px rgba(0,0,0,0.6)',
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center',
+          fontFamily: headingFontFamily,
+          fontWeight: 700,
+          fontSize: 50,
+          letterSpacing: '-0.02em',
+          color: '#FFFFFF',
+        }}
+      >
+        VS
+      </div>
+
+      {/* verdict hook — 4 words, inside y≤1248 safe band */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 120,
+          right: 120,
+          top: 1020,
+          textAlign: 'center',
+        }}
+      >
+        <div
+          style={{
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 84,
+            lineHeight: 0.98,
+            letterSpacing: '-0.04em',
+            color: '#FFFFFF',
+            textShadow: '5px 5px 0 rgba(0,0,0,0.65)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          BUG COUNT
+        </div>
+        <div
+          style={{
+            marginTop: 8,
+            fontFamily: headingFontFamily,
+            fontWeight: 700,
+            fontSize: 84,
+            lineHeight: 0.98,
+            letterSpacing: '-0.04em',
+            color: COLORS.rustBright,
+            textShadow: '5px 5px 0 rgba(0,0,0,0.65)',
+            whiteSpace: 'nowrap',
+          }}
+        >
+          JUST CRASHED.
+        </div>
+      </div>
+      <ThumbBuddy size={96} tilt={-4} style={{right: 120, top: 288}} />
     </AbsoluteFill>
   );
 };
