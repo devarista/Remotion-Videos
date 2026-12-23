@@ -1,0 +1,877 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1355,
+  "totalDurationSec": 45.167,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Stop paying double for Opus. Sonnet does the same work.",
+      "startFrame": 0,
+      "durationInFrames": 109,
+      "startSec": 0.0,
+      "narrationSec": 3.3533
+    },
+    {
+      "id": "delay1",
+      "text": "What happens when the model everyone treats as the smart option is the one that wastes your money?",
+      "startFrame": 109,
+      "durationInFrames": 125,
+      "startSec": 3.6333,
+      "narrationSec": 3.8833
+    },
+    {
+      "id": "delay2",
+      "text": "Opus 5.6 scores 65 on the Intelligence Index. Sonnet 5.6 scores 59. But Opus costs twice as much \u2014 four dollars versus two dollars per million input tokens.",
+      "startFrame": 234,
+      "durationInFrames": 336,
+      "startSec": 7.8,
+      "narrationSec": 10.9213
+    },
+    {
+      "id": "rehook",
+      "text": "And at low effort, Opus scores 59 \u2014 identical to Sonnet at max.",
+      "startFrame": 570,
+      "durationInFrames": 130,
+      "startSec": 19.0,
+      "narrationSec": 4.0465
+    },
+    {
+      "id": "answer",
+      "text": "Six points of intelligence. Double the price. Like paying first class for a seat that lands at the same time.",
+      "startFrame": 700,
+      "durationInFrames": 192,
+      "startSec": 23.3333,
+      "narrationSec": 6.0406
+    },
+    {
+      "id": "payoff",
+      "text": "Use Sonnet 5.6 for most work. Save Opus for the hard stuff \u2014 the long agentic tasks where that six-point gap actually matters. And drop effort to low whenever quality holds.",
+      "startFrame": 892,
+      "durationInFrames": 307,
+      "startSec": 29.7333,
+      "narrationSec": 9.8667
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Are you overpaying for Opus, or is that six-point gap worth it to you?",
+      "startFrame": 1199,
+      "durationInFrames": 156,
+      "startSec": 39.9667,
+      "narrationSec": 4.5055
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Stop",
+      "start": 0.06,
+      "end": 0.397
+    },
+    {
+      "segment": "hook",
+      "text": "paying",
+      "start": 0.408,
+      "end": 0.647
+    },
+    {
+      "segment": "hook",
+      "text": "double",
+      "start": 0.658,
+      "end": 0.897
+    },
+    {
+      "segment": "hook",
+      "text": "for",
+      "start": 0.908,
+      "end": 1.06
+    },
+    {
+      "segment": "hook",
+      "text": "Opus",
+      "start": 1.071,
+      "end": 1.462
+    },
+    {
+      "segment": "hook",
+      "text": "Sonnet",
+      "start": 1.932,
+      "end": 2.356
+    },
+    {
+      "segment": "hook",
+      "text": "does",
+      "start": 2.367,
+      "end": 2.476
+    },
+    {
+      "segment": "hook",
+      "text": "the",
+      "start": 2.486,
+      "end": 2.574
+    },
+    {
+      "segment": "hook",
+      "text": "same",
+      "start": 2.584,
+      "end": 2.856
+    },
+    {
+      "segment": "hook",
+      "text": "work",
+      "start": 2.867,
+      "end": 3.171
+    },
+    {
+      "segment": "delay1",
+      "text": "What",
+      "start": 3.693,
+      "end": 3.878
+    },
+    {
+      "segment": "delay1",
+      "text": "happens",
+      "start": 3.889,
+      "end": 4.193
+    },
+    {
+      "segment": "delay1",
+      "text": "when",
+      "start": 4.204,
+      "end": 4.302
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 4.313,
+      "end": 4.367
+    },
+    {
+      "segment": "delay1",
+      "text": "model",
+      "start": 4.378,
+      "end": 4.704
+    },
+    {
+      "segment": "delay1",
+      "text": "everyone",
+      "start": 4.715,
+      "end": 4.987
+    },
+    {
+      "segment": "delay1",
+      "text": "treats",
+      "start": 4.998,
+      "end": 5.324
+    },
+    {
+      "segment": "delay1",
+      "text": "as",
+      "start": 5.335,
+      "end": 5.443
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 5.454,
+      "end": 5.53
+    },
+    {
+      "segment": "delay1",
+      "text": "smart",
+      "start": 5.541,
+      "end": 5.867
+    },
+    {
+      "segment": "delay1",
+      "text": "option",
+      "start": 5.878,
+      "end": 6.204
+    },
+    {
+      "segment": "delay1",
+      "text": "is",
+      "start": 6.215,
+      "end": 6.302
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 6.313,
+      "end": 6.4
+    },
+    {
+      "segment": "delay1",
+      "text": "one",
+      "start": 6.411,
+      "end": 6.585
+    },
+    {
+      "segment": "delay1",
+      "text": "that",
+      "start": 6.596,
+      "end": 6.704
+    },
+    {
+      "segment": "delay1",
+      "text": "wastes",
+      "start": 6.715,
+      "end": 6.954
+    },
+    {
+      "segment": "delay1",
+      "text": "your",
+      "start": 6.965,
+      "end": 7.041
+    },
+    {
+      "segment": "delay1",
+      "text": "money",
+      "start": 7.052,
+      "end": 7.335
+    },
+    {
+      "segment": "delay2",
+      "text": "Opus",
+      "start": 7.86,
+      "end": 8.208
+    },
+    {
+      "segment": "delay2",
+      "text": "5.6",
+      "start": 8.219,
+      "end": 9.066
+    },
+    {
+      "segment": "delay2",
+      "text": "scores",
+      "start": 9.077,
+      "end": 9.382
+    },
+    {
+      "segment": "delay2",
+      "text": "65",
+      "start": 9.393,
+      "end": 10.11
+    },
+    {
+      "segment": "delay2",
+      "text": "on",
+      "start": 10.132,
+      "end": 10.197
+    },
+    {
+      "segment": "delay2",
+      "text": "the",
+      "start": 10.208,
+      "end": 10.273
+    },
+    {
+      "segment": "delay2",
+      "text": "Intelligence",
+      "start": 10.284,
+      "end": 10.838
+    },
+    {
+      "segment": "delay2",
+      "text": "Index",
+      "start": 10.849,
+      "end": 11.338
+    },
+    {
+      "segment": "delay2",
+      "text": "Sonnet",
+      "start": 11.808,
+      "end": 12.167
+    },
+    {
+      "segment": "delay2",
+      "text": "5.6",
+      "start": 12.178,
+      "end": 12.993
+    },
+    {
+      "segment": "delay2",
+      "text": "scores",
+      "start": 13.004,
+      "end": 13.287
+    },
+    {
+      "segment": "delay2",
+      "text": "59",
+      "start": 13.297,
+      "end": 13.852
+    },
+    {
+      "segment": "delay2",
+      "text": "But",
+      "start": 14.322,
+      "end": 14.496
+    },
+    {
+      "segment": "delay2",
+      "text": "Opus",
+      "start": 14.506,
+      "end": 14.746
+    },
+    {
+      "segment": "delay2",
+      "text": "costs",
+      "start": 14.756,
+      "end": 15.072
+    },
+    {
+      "segment": "delay2",
+      "text": "twice",
+      "start": 15.083,
+      "end": 15.376
+    },
+    {
+      "segment": "delay2",
+      "text": "as",
+      "start": 15.387,
+      "end": 15.496
+    },
+    {
+      "segment": "delay2",
+      "text": "much",
+      "start": 15.506,
+      "end": 15.865
+    },
+    {
+      "segment": "delay2",
+      "text": "four",
+      "start": 15.909,
+      "end": 16.017
+    },
+    {
+      "segment": "delay2",
+      "text": "dollars",
+      "start": 16.028,
+      "end": 16.354
+    },
+    {
+      "segment": "delay2",
+      "text": "versus",
+      "start": 16.365,
+      "end": 16.735
+    },
+    {
+      "segment": "delay2",
+      "text": "two",
+      "start": 16.746,
+      "end": 16.93
+    },
+    {
+      "segment": "delay2",
+      "text": "dollars",
+      "start": 16.941,
+      "end": 17.278
+    },
+    {
+      "segment": "delay2",
+      "text": "per",
+      "start": 17.289,
+      "end": 17.43
+    },
+    {
+      "segment": "delay2",
+      "text": "million",
+      "start": 17.441,
+      "end": 17.767
+    },
+    {
+      "segment": "delay2",
+      "text": "input",
+      "start": 17.778,
+      "end": 18.05
+    },
+    {
+      "segment": "delay2",
+      "text": "tokens",
+      "start": 18.061,
+      "end": 18.539
+    },
+    {
+      "segment": "rehook",
+      "text": "And",
+      "start": 19.06,
+      "end": 19.234
+    },
+    {
+      "segment": "rehook",
+      "text": "at",
+      "start": 19.245,
+      "end": 19.332
+    },
+    {
+      "segment": "rehook",
+      "text": "low",
+      "start": 19.343,
+      "end": 19.549
+    },
+    {
+      "segment": "rehook",
+      "text": "effort",
+      "start": 19.56,
+      "end": 19.886
+    },
+    {
+      "segment": "rehook",
+      "text": "Opus",
+      "start": 20.169,
+      "end": 20.386
+    },
+    {
+      "segment": "rehook",
+      "text": "scores",
+      "start": 20.397,
+      "end": 20.68
+    },
+    {
+      "segment": "rehook",
+      "text": "59",
+      "start": 20.69,
+      "end": 21.288
+    },
+    {
+      "segment": "rehook",
+      "text": "identical",
+      "start": 21.495,
+      "end": 21.919
+    },
+    {
+      "segment": "rehook",
+      "text": "to",
+      "start": 21.93,
+      "end": 21.984
+    },
+    {
+      "segment": "rehook",
+      "text": "Sonnet",
+      "start": 21.995,
+      "end": 22.332
+    },
+    {
+      "segment": "rehook",
+      "text": "at",
+      "start": 22.343,
+      "end": 22.397
+    },
+    {
+      "segment": "rehook",
+      "text": "max",
+      "start": 22.408,
+      "end": 22.864
+    },
+    {
+      "segment": "answer",
+      "text": "Six",
+      "start": 23.393,
+      "end": 23.709
+    },
+    {
+      "segment": "answer",
+      "text": "points",
+      "start": 23.719,
+      "end": 24.002
+    },
+    {
+      "segment": "answer",
+      "text": "of",
+      "start": 24.013,
+      "end": 24.078
+    },
+    {
+      "segment": "answer",
+      "text": "intelligence",
+      "start": 24.089,
+      "end": 24.741
+    },
+    {
+      "segment": "answer",
+      "text": "Double",
+      "start": 25.211,
+      "end": 25.461
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 25.472,
+      "end": 25.537
+    },
+    {
+      "segment": "answer",
+      "text": "price",
+      "start": 25.548,
+      "end": 26.016
+    },
+    {
+      "segment": "answer",
+      "text": "Like",
+      "start": 26.486,
+      "end": 26.681
+    },
+    {
+      "segment": "answer",
+      "text": "paying",
+      "start": 26.692,
+      "end": 26.953
+    },
+    {
+      "segment": "answer",
+      "text": "first",
+      "start": 26.964,
+      "end": 27.279
+    },
+    {
+      "segment": "answer",
+      "text": "class",
+      "start": 27.29,
+      "end": 27.54
+    },
+    {
+      "segment": "answer",
+      "text": "for",
+      "start": 27.551,
+      "end": 27.692
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 27.703,
+      "end": 27.757
+    },
+    {
+      "segment": "answer",
+      "text": "seat",
+      "start": 27.768,
+      "end": 28.051
+    },
+    {
+      "segment": "answer",
+      "text": "that",
+      "start": 28.062,
+      "end": 28.192
+    },
+    {
+      "segment": "answer",
+      "text": "lands",
+      "start": 28.203,
+      "end": 28.453
+    },
+    {
+      "segment": "answer",
+      "text": "at",
+      "start": 28.464,
+      "end": 28.518
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 28.529,
+      "end": 28.594
+    },
+    {
+      "segment": "answer",
+      "text": "same",
+      "start": 28.605,
+      "end": 28.866
+    },
+    {
+      "segment": "answer",
+      "text": "time",
+      "start": 28.877,
+      "end": 29.192
+    },
+    {
+      "segment": "payoff",
+      "text": "Use",
+      "start": 29.793,
+      "end": 30.022
+    },
+    {
+      "segment": "payoff",
+      "text": "Sonnet",
+      "start": 30.032,
+      "end": 30.315
+    },
+    {
+      "segment": "payoff",
+      "text": "5.6",
+      "start": 30.326,
+      "end": 31.152
+    },
+    {
+      "segment": "payoff",
+      "text": "for",
+      "start": 31.163,
+      "end": 31.261
+    },
+    {
+      "segment": "payoff",
+      "text": "most",
+      "start": 31.272,
+      "end": 31.543
+    },
+    {
+      "segment": "payoff",
+      "text": "work",
+      "start": 31.554,
+      "end": 31.848
+    },
+    {
+      "segment": "payoff",
+      "text": "Save",
+      "start": 32.318,
+      "end": 32.633
+    },
+    {
+      "segment": "payoff",
+      "text": "Opus",
+      "start": 32.644,
+      "end": 32.872
+    },
+    {
+      "segment": "payoff",
+      "text": "for",
+      "start": 32.883,
+      "end": 32.981
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 32.992,
+      "end": 33.046
+    },
+    {
+      "segment": "payoff",
+      "text": "hard",
+      "start": 33.057,
+      "end": 33.35
+    },
+    {
+      "segment": "payoff",
+      "text": "stuff",
+      "start": 33.361,
+      "end": 33.698
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 33.883,
+      "end": 33.959
+    },
+    {
+      "segment": "payoff",
+      "text": "long",
+      "start": 33.97,
+      "end": 34.252
+    },
+    {
+      "segment": "payoff",
+      "text": "agentic",
+      "start": 34.263,
+      "end": 34.6
+    },
+    {
+      "segment": "payoff",
+      "text": "tasks",
+      "start": 34.611,
+      "end": 35.002
+    },
+    {
+      "segment": "payoff",
+      "text": "where",
+      "start": 35.013,
+      "end": 35.1
+    },
+    {
+      "segment": "payoff",
+      "text": "that",
+      "start": 35.111,
+      "end": 35.242
+    },
+    {
+      "segment": "payoff",
+      "text": "six-point",
+      "start": 35.252,
+      "end": 35.796
+    },
+    {
+      "segment": "payoff",
+      "text": "gap",
+      "start": 35.807,
+      "end": 36.1
+    },
+    {
+      "segment": "payoff",
+      "text": "actually",
+      "start": 36.155,
+      "end": 36.535
+    },
+    {
+      "segment": "payoff",
+      "text": "matters",
+      "start": 36.546,
+      "end": 36.992
+    },
+    {
+      "segment": "payoff",
+      "text": "And",
+      "start": 37.462,
+      "end": 37.625
+    },
+    {
+      "segment": "payoff",
+      "text": "drop",
+      "start": 37.636,
+      "end": 37.907
+    },
+    {
+      "segment": "payoff",
+      "text": "effort",
+      "start": 37.918,
+      "end": 38.136
+    },
+    {
+      "segment": "payoff",
+      "text": "to",
+      "start": 38.146,
+      "end": 38.222
+    },
+    {
+      "segment": "payoff",
+      "text": "low",
+      "start": 38.233,
+      "end": 38.429
+    },
+    {
+      "segment": "payoff",
+      "text": "whenever",
+      "start": 38.44,
+      "end": 38.69
+    },
+    {
+      "segment": "payoff",
+      "text": "quality",
+      "start": 38.701,
+      "end": 39.038
+    },
+    {
+      "segment": "payoff",
+      "text": "holds",
+      "start": 39.049,
+      "end": 39.418
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 40.027,
+      "end": 40.157
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 40.168,
+      "end": 40.201
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 40.211,
+      "end": 40.288
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 40.298,
+      "end": 40.668
+    },
+    {
+      "segment": "closing",
+      "text": "Are",
+      "start": 41.138,
+      "end": 41.301
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 41.312,
+      "end": 41.41
+    },
+    {
+      "segment": "closing",
+      "text": "overpaying",
+      "start": 41.421,
+      "end": 41.834
+    },
+    {
+      "segment": "closing",
+      "text": "for",
+      "start": 41.845,
+      "end": 41.997
+    },
+    {
+      "segment": "closing",
+      "text": "Opus",
+      "start": 42.029,
+      "end": 42.388
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 42.692,
+      "end": 42.779
+    },
+    {
+      "segment": "closing",
+      "text": "is",
+      "start": 42.79,
+      "end": 42.866
+    },
+    {
+      "segment": "closing",
+      "text": "that",
+      "start": 42.877,
+      "end": 42.986
+    },
+    {
+      "segment": "closing",
+      "text": "six-point",
+      "start": 42.997,
+      "end": 43.529
+    },
+    {
+      "segment": "closing",
+      "text": "gap",
+      "start": 43.54,
+      "end": 43.768
+    },
+    {
+      "segment": "closing",
+      "text": "worth",
+      "start": 43.779,
+      "end": 43.986
+    },
+    {
+      "segment": "closing",
+      "text": "it",
+      "start": 43.997,
+      "end": 44.051
+    },
+    {
+      "segment": "closing",
+      "text": "to",
+      "start": 44.062,
+      "end": 44.127
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 44.138,
+      "end": 44.29
+    }
+  ]
+}

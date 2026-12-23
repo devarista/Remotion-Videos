@@ -1,0 +1,53 @@
+{
+  "title": "Opus 5.6 Scores 65. Sonnet 5.6 Scores 59. Opus Costs Double.",
+  "description": "Opus 5.6 scores 65 and Sonnet 5.6 scores 59. Opus costs twice as much. At low effort they tie at 59.\n\nAnthropic released Claude Opus 5.6 and Sonnet 5.6 on Dec 21, 2026. On the Artificial Analysis Intelligence Index, Opus 5.6 scores 65 at max effort and Sonnet 5.6 scores 59. Opus costs $4 per million input tokens and Sonnet costs $2. At low effort Opus also scores 59, the same as Sonnet at max. Use Sonnet 5.6 for most work. Save Opus for long agentic tasks where the six-point gap matters, and drop effort to low whenever quality holds.\n\nSix points for double the price. Most days, that trade does not pay.\n\n▶ Watch next: The Cheapest AI Isn't Actually the Cheapest\nhttps://www.youtube.com/shorts/pcrLf-pHwJY\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Claude #Anthropic #AI #LLM",
+  "tags": [
+    "claude opus 5.6",
+    "claude sonnet 5.6",
+    "opus vs sonnet",
+    "anthropic",
+    "artificial analysis",
+    "intelligence index",
+    "llm pricing",
+    "ai model comparison",
+    "claude api pricing",
+    "ai coding tools",
+    "large language models",
+    "effort levels"
+  ],
+  "hashtags": ["#Claude", "#Anthropic", "#AI", "#LLM"],
+  "settings": {
+    "category_id": "28",
+    "privacy_status": "private",
+    "publish_at": "2026-12-23T14:00:00Z",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "notify_subscribers": true
+  },
+  "pinnedComment": "Opus scores 65, Sonnet scores 59, but Opus costs double. Are you paying for Opus, or is that six-point gap actually worth it to you?",
+  "watchNext": {
+    "title": "The Cheapest AI Isn't Actually the Cheapest",
+    "url": "https://www.youtube.com/shorts/pcrLf-pHwJY",
+    "videoId": "pcrLf-pHwJY"
+  },
+  "playlist": {
+    "name": "AI Models Decoded",
+    "status": "suggested_new",
+    "note": "Create in Studio if missing, then add the related IDs in order plus the new video."
+  },
+  "communityPoll": {
+    "question": "Opus 5.6 or Sonnet 5.6 for your daily work?",
+    "options": ["Sonnet — same work, half price", "Opus — worth it for hard tasks", "Depends on the task"]
+  },
+  "crossPost": {
+    "tiktokReels": "Stop paying double for Opus. Sonnet 5.6 does the same work at half the price. #Claude #Anthropic #AI #LLM",
+    "xLinkedIn": "Opus 5.6 scores 65. Sonnet 5.6 scores 59. Opus costs double — and at low effort they tie.\n45-second breakdown 👇"
+  },
+  "video": "out/tech-short.mp4",
+  "thumbnail": "out/thumbnail.png",
+  "scheduledPublishWib": "2026-12-23 21:00 WIB"
+}

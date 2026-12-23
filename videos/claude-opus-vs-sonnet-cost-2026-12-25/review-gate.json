@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "claude-opus-vs-sonnet-cost-2026-12-25",
+  "status": "approved",
+  "narration": {
+    "hook": "Stop paying double for Opus. Sonnet does the same work.",
+    "delay1": "What happens when the model everyone treats as the smart option is the one that wastes your money?",
+    "delay2": "Opus 5.6 scores 65 on the Intelligence Index. Sonnet 5.6 scores 59. But Opus costs twice as much — four dollars versus two dollars per million input tokens.",
+    "rehook": "And at low effort, Opus scores 59 — identical to Sonnet at max.",
+    "answer": "Six points of intelligence. Double the price. Like paying first class for a seat that lands at the same time.",
+    "payoff": "Use Sonnet 5.6 for most work. Save Opus for the hard stuff — the long agentic tasks where that six-point gap actually matters. And drop effort to low whenever quality holds.",
+    "closing": "What do you think? Are you overpaying for Opus, or is that six-point gap worth it to you?"
+  },
+  "narrationSha256": "d41943b8bf29a3560fc04de97c4e62f246fc3eb79644a95670adfdfc9e2ea712",
+  "note": "Workspace gate bound to videos/claude-opus-vs-sonnet-cost-2026-12-25. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal claude-opus-vs-sonnet-cost-2026-12-25`, then approve with --quote.",
+  "sealedAt": "2026-12-22T15:04:02+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-22T15:04:07+00:00",
+    "quote": "Okay. Draft this."
+  }
+}

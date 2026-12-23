@@ -1,0 +1,51 @@
+{
+  "slug": "claude-opus-vs-sonnet-cost-2026-12-25",
+  "title": "Claude Opus 5.6 vs Sonnet 5.6: You're Probably Overpaying for Opus",
+  "publishDate": "2026-12-25",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Answer: six points, double the price, same arrival",
+        "start": 23.393,
+        "end": 29.192
+      },
+      {
+        "name": "Closing: are you overpaying for Opus",
+        "start": 40.027,
+        "end": 44.29
+      }
+    ]
+  },
+  "stills": {
+    "frames": [
+      2,
+      36,
+      72,
+      106,
+      111,
+      150,
+      192,
+      231,
+      236,
+      346,
+      458,
+      567,
+      572,
+      613,
+      656,
+      697,
+      702,
+      764,
+      828,
+      889,
+      894,
+      994,
+      1096,
+      1196,
+      1201,
+      1251,
+      1303,
+      1352
+    ]
+  }
+}
