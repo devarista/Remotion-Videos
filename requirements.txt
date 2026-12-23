@@ -3,7 +3,5 @@
 # Voice / gate / mix stack:
 edge-tts==7.4.2
 numpy==2.5.5
-# Manim chart clips (scripts/manim_render.py, scripts/manim_scenes.py):
-manim==0.22.1
 # Librosa beat/onset analysis (scripts/beat_sync.py):
 librosa==1.1.0

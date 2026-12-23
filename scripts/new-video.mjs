@@ -195,15 +195,9 @@ function main() {
     `${JSON.stringify(placeholderTimeline(args.fps), null, 2)}\n`,
   );
   // Per-video agent working dirs + empty cue schedule.
-  for (const dir of ['audio/sfx', 'voiceover', 'out', 'manim']) {
+  for (const dir of ['audio/sfx', 'voiceover', 'out']) {
     mkdirSync(path.join(videoDir, dir), {recursive: true});
   }
-  // Empty Manim manifest so src/manim.ts imports cleanly before the first
-  // scripts/manim_render.py run (rendering overwrites it with real clips).
-  writeFile(
-    path.join(root, 'public', 'videos', slug, 'manim', 'clips.json'),
-    `${JSON.stringify({slug, clips: {}}, null, 2)}\n`,
-  );
   writeFile(
     path.join(videoDir, 'audio', 'cues.json'),
     `${JSON.stringify({version: 1, notes: 'Cue schedule: beat + word + offsetMs.', cues: []}, null, 2)}\n`,
@@ -243,8 +237,7 @@ function main() {
   console.log(`  2. python scripts/gate.py seal ${slug}`);
   console.log(`  3. python scripts/gate.py approve ${slug} --quote "<explicit user approval>"`);
   console.log(`  4. python scripts/make_vo.py ${slug}`);
-  console.log(`  5. (charts/math) videos/${slug}/manim/spec.json -> python scripts/manim_render.py ${slug}`);
-  console.log(`  6. (beat sync) python scripts/beat_sync.py ${slug}`);
+  console.log(`  5. (beat sync) python scripts/beat_sync.py ${slug}`);
 }
 
 main();

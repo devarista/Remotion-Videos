@@ -10,7 +10,6 @@
     "audio": "python scripts/mix_audio.py",
     "audio:check": "python scripts/audio_check.py",
     "sfx:fetch": "node scripts/fetch_remotion_sfx.mjs",
-    "manim": "python scripts/manim_render.py",
     "beats": "python scripts/beat_sync.py",
     "log": "node scripts/video-log.mjs",
     "typecheck": "tsc --noEmit"
