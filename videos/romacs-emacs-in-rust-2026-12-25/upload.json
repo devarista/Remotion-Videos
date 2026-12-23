@@ -1,0 +1,26 @@
+{
+  "title": "Emacs Froze for 11 Seconds. Romacs Answered in 10 Milliseconds.",
+  "description": "Emacs froze for 11 seconds. The Rust rewrite answered in 10 milliseconds.\n\nThanos Apollo built Romacs, a Rust Emacs Lisp machine, because GNU Emacs runs redisplay, syntax scanning, and Lisp eval on one thread. One heavy pass freezes the whole editor. Romacs moves buffer state into Rust, runs search and parsing in worker VMs, and renders frames on a separate GPU thread. Elisp itself stays sequential on the main VM.\n\nThe headline numbers are the author's own benchmarks. Syntax parsing on a 40,000-line C file drops from 108 milliseconds to 594 microseconds (181x). Fuzzy search across 5,000 files drops from 88 milliseconds to 2.5. Opening a 15 MB header drops the freeze from 1.84 seconds to 12.8 milliseconds.\n\nThe catches are real too. Pure Lisp loops still lose to GNU native-comp by about 3 times. Romacs is Linux-only, drops TTY and macOS, and cut over 600,000 lines of old Lisp. The author is not chasing GNU parity.\n\nWatch the freeze collapse.\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#Emacs #Rust #Linux #Programming",
+  "tags": [
+    "romacs",
+    "emacs in rust",
+    "gnu emacs",
+    "emacs lisp",
+    "rust programming",
+    "text editor",
+    "multithreaded editor",
+    "wgpu",
+    "linux software",
+    "thanos apollo",
+    "editor performance",
+    "lisp machine"
+  ],
+  "hashtags": ["#Emacs", "#Rust", "#Linux", "#Programming"],
+  "settings": {
+    "category_id": "28",
+    "privacy_status": "private",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_lang": "en"
+  }
+}

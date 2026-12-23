@@ -1,0 +1,41 @@
+{
+  "clips": [
+    {
+      "id": "search-counter",
+      "kind": "counter",
+      "from": 88,
+      "to": 2.5,
+      "decimals": 1,
+      "suffix": " ms",
+      "prefix": "",
+      "color": "rust",
+      "label": "fuzzy search · 5,000 files",
+      "title": "fuzzy find",
+      "hold_seconds": 1.5
+    },
+    {
+      "id": "parse-bars",
+      "kind": "bars",
+      "title": "syntax parsing · 40K-line C file",
+      "y_range": [0, 130, 32.5],
+      "bars": [
+        {"label": "GNU Emacs", "value": 108, "color": "error"},
+        {"label": "Romacs", "value": 0.594, "color": "pass"}
+      ],
+      "unit": " ms",
+      "hold_seconds": 1.5
+    },
+    {
+      "id": "freeze-bars",
+      "kind": "bars",
+      "title": "open 15 MB header · UI freeze",
+      "y_range": [0, 2200, 550],
+      "bars": [
+        {"label": "GNU Emacs", "value": 1840, "color": "error"},
+        {"label": "Romacs", "value": 12.8, "color": "pass"}
+      ],
+      "unit": " ms",
+      "hold_seconds": 1.5
+    }
+  ]
+}

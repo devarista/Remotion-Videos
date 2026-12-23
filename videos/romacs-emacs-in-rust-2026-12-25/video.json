@@ -1,0 +1,23 @@
+{
+  "slug": "romacs-emacs-in-rust-2026-12-25",
+  "title": "Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded",
+  "fps": 60,
+  "publishDate": "2026-12-25",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Hook: 11 seconds freeze vs 10 milliseconds answer",
+        "start": 0.9,
+        "end": 4.3
+      },
+      {
+        "name": "Payoff catch: pure Lisp loops lose, GNU native-comp 3x faster, Linux-only",
+        "start": 41.0,
+        "end": 45.6
+      }
+    ]
+  },
+  "stills": {
+    "frames": [0, 60, 200, 282, 420, 700, 890, 1150, 1400, 1440, 1700, 1881, 2150, 2322, 2650, 3005, 3250, 3396]
+  }
+}

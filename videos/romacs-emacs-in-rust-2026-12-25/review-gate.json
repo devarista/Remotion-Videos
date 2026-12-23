@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "romacs-emacs-in-rust-2026-12-25",
+  "status": "approved",
+  "narration": {
+    "hook": "Emacs froze for 11 seconds. The Rust rewrite answered in 10 milliseconds.",
+    "delay1": "Picture 3:00 A.M. A sync starts and the editor stops answering your keyboard. In Romacs, fuzzy search across 5,000 files drops from 88 milliseconds to 2.5.",
+    "delay2": "So is that the whole trick? Parsing 40,000 lines of C drops from 108 milliseconds to 594 microseconds. That is the 181x number.",
+    "rehook": "Now the freeze. A 15-megabyte header: 1.84 seconds of freeze in GNU, 12.8 milliseconds in Romacs.",
+    "answer": "Emacs Lisp stays sequential on the main VM. Search and parsing run in worker VMs, and frames render on a separate GPU thread.",
+    "payoff": "Freezes nearly vanish. Pure Lisp loops lose: GNU native-comp is about 3 times faster there. Romacs is Linux-only. It dropped TTY, macOS, and 600,000 lines of old Lisp.",
+    "closing": "What do you think? Faster editor, or only faster where it froze? Send it to someone hitting C-g at 3 A.M."
+  },
+  "narrationSha256": "1ea984723dda9164027c218b66a03ac0311f4b4afe7040e6f3507cdd9526b089",
+  "note": "Workspace gate bound to videos/romacs-emacs-in-rust-2026-12-25. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal romacs-emacs-in-rust-2026-12-25`, then approve with --quote.",
+  "sealedAt": "2026-12-23T20:16:26+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-23T20:16:27+00:00",
+    "quote": "Okay, then proceed to production."
+  }
+}

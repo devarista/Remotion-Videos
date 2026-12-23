@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "note": "Format history & upgrade ledger (Pipeline v4). Read the last 3 entries before planning any video; append after every build. Rotation rules: narrative_archetype must differ from the last entry; visual_theme, layout_structure and motion_signature must not repeat within the last 2 entries; what_to_beat must name concrete weaknesses the next video addresses. Commands: node scripts/video-log.mjs tail 3 | show | append --file <entry.json> | validate",
+  "entries": [
+    {
+      "id": 1,
+      "topic": "baseline: legacy House Style default (pre-v4)",
+      "date": "2026-12-24",
+      "fps": 30,
+      "narrative_archetype": "7-beat delay arc",
+      "visual_archetype": "light-card editorial (cream graph-paper lecture)",
+      "layout_structure": "3-zone vertical: caption box y 264-448, main stage y 468-1620, empty top y 0-220 and bottom y 1620-1920; symmetric 102px gutters",
+      "visual_theme": "light; canvas #F6F3EC, grid #EBE7DD, ink #0D0F14, accent #2F5BFF, rust #E8451C, pass #18B46B, error #EF4444; Inter 700 headings/captions + JetBrains Mono labels",
+      "motion_signature": "uniform spring fade-up card stack (RETIRED - do not reuse)",
+      "transition_style": "hard cuts with whoosh, whip on layout swaps",
+      "assets_used": [
+        "Phosphor icons",
+        "DevIcon brand marks (self-hosted)",
+        "RustCrab",
+        "PixelBuddy",
+        "SceneCard kit",
+        "Manim chart clips"
+      ],
+      "what_to_beat": [
+        "Every element enters with the same default spring pop-in instead of beat-matched physics",
+        "Same 3-zone layout and cream dot-grid skin on every video; icons swapped inside an unchanged template"
+      ]
+    },
+    {
+      "topic": "Romacs: Emacs rewritten in Rust, 180x faster and finally multi-threaded",
+      "date": "2026-12-24",
+      "fps": 60,
+      "narrative_archetype": "dopamine addiction loop",
+      "visual_archetype": "dark benchmark-lab editor stage",
+      "layout_structure": "house chrome (masthead + Green Box captions) on cream canvas; main stage is a full-bleed dark editor panel (826x1040 inner px) with giant-number chart cards inset; bottom band empty",
+      "visual_theme": "dark stage panel #0B0E14, grid rgba(148,170,220,0.07), paper #E6EDF3, muted #9AA7BD, rust #F0512A, GNU violet #8B7CF6, red #EF4444, green #18B46B; Inter 700 + JetBrains Mono; house cream chrome retained outside the stage",
+      "motion_signature": "kinetic number count-ups/morphs on spoken word cues + Manim counter/bars clips cropped 2.4-2.8x into chart cards + SVG stroke-draw thread-split diagram; no spring UI cards (single 181x stamp impact accent)",
+      "transition_style": "whoosh cuts with number-morph bridges between beats; closing panel fades to frame-0 chrome over the final 0.5s for a seamless loop",
+      "assets_used": [
+        "Manim clips search-counter/parse-bars/freeze-bars",
+        "DevIcon emacs/rust/c/linux marks (emacs mark added to shared kit)",
+        "Phosphor Moon/Keyboard/ArrowRight",
+        "signature SFX pack + @remotion/sfx whoosh (31 cues)",
+        "Librosa beat-map (136 BPM)"
+      ],
+      "what_to_beat": [
+        "Manim bar-chart axis/category labels still small at phone size - title and value labels carry the chart, axis text needs zoom",
+        "Delay 2 stack is dense and the panel keeps visible empty grid space in mid-beat frames (Hook/Answer) before later cues land"
+      ],
+      "id": 2
+    }
+  ]
+}

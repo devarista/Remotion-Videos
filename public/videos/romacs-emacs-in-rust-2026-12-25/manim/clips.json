@@ -1,0 +1,26 @@
+{
+  "slug": "romacs-emacs-in-rust-2026-12-25",
+  "clips": {
+    "search-counter": {
+      "src": "videos/romacs-emacs-in-rust-2026-12-25/manim/search-counter.mp4",
+      "durationSec": 3.7,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    },
+    "parse-bars": {
+      "src": "videos/romacs-emacs-in-rust-2026-12-25/manim/parse-bars.mp4",
+      "durationSec": 4.3,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    },
+    "freeze-bars": {
+      "src": "videos/romacs-emacs-in-rust-2026-12-25/manim/freeze-bars.mp4",
+      "durationSec": 4.3,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    }
+  }
+}

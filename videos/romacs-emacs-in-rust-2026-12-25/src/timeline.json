@@ -1,0 +1,937 @@
+{
+  "fps": 60,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 3397,
+  "totalDurationSec": 56.617,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Emacs froze for 11 seconds. The Rust rewrite answered in 10 milliseconds.",
+      "startFrame": 0,
+      "durationInFrames": 282,
+      "startSec": 0.0,
+      "narrationSec": 4.4185
+    },
+    {
+      "id": "delay1",
+      "text": "Picture 3:00 A.M. A sync starts and the editor stops answering your keyboard. In Romacs, fuzzy search across 5,000 files drops from 88 milliseconds to 2.5.",
+      "startFrame": 282,
+      "durationInFrames": 608,
+      "startSec": 4.7,
+      "narrationSec": 9.8576
+    },
+    {
+      "id": "delay2",
+      "text": "So is that the whole trick? Parsing 40,000 lines of C drops from 108 milliseconds to 594 microseconds. That is the 181x number.",
+      "startFrame": 890,
+      "durationInFrames": 550,
+      "startSec": 14.8333,
+      "narrationSec": 8.8904
+    },
+    {
+      "id": "rehook",
+      "text": "Now the freeze. A 15-megabyte header: 1.84 seconds of freeze in GNU, 12.8 milliseconds in Romacs.",
+      "startFrame": 1440,
+      "durationInFrames": 441,
+      "startSec": 24.0,
+      "narrationSec": 7.0725
+    },
+    {
+      "id": "answer",
+      "text": "Emacs Lisp stays sequential on the main VM. Search and parsing run in worker VMs, and frames render on a separate GPU thread.",
+      "startFrame": 1881,
+      "durationInFrames": 441,
+      "startSec": 31.35,
+      "narrationSec": 7.0165
+    },
+    {
+      "id": "payoff",
+      "text": "Freezes nearly vanish. Pure Lisp loops lose: GNU native-comp is about 3 times faster there. Romacs is Linux-only. It dropped TTY, macOS, and 600,000 lines of old Lisp.",
+      "startFrame": 2322,
+      "durationInFrames": 683,
+      "startSec": 38.7,
+      "narrationSec": 11.0468
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Faster editor, or only faster where it froze? Send it to someone hitting C-g at 3 A.M.",
+      "startFrame": 3005,
+      "durationInFrames": 392,
+      "startSec": 50.0833,
+      "narrationSec": 5.855
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Emacs",
+      "start": 0.06,
+      "end": 0.495
+    },
+    {
+      "segment": "hook",
+      "text": "froze",
+      "start": 0.506,
+      "end": 0.767
+    },
+    {
+      "segment": "hook",
+      "text": "for",
+      "start": 0.777,
+      "end": 0.897
+    },
+    {
+      "segment": "hook",
+      "text": "11 seconds",
+      "start": 0.908,
+      "end": 1.712
+    },
+    {
+      "segment": "hook",
+      "text": "The",
+      "start": 2.182,
+      "end": 2.324
+    },
+    {
+      "segment": "hook",
+      "text": "Rust",
+      "start": 2.334,
+      "end": 2.563
+    },
+    {
+      "segment": "hook",
+      "text": "rewrite",
+      "start": 2.574,
+      "end": 2.889
+    },
+    {
+      "segment": "hook",
+      "text": "answered",
+      "start": 2.9,
+      "end": 3.215
+    },
+    {
+      "segment": "hook",
+      "text": "in",
+      "start": 3.226,
+      "end": 3.345
+    },
+    {
+      "segment": "hook",
+      "text": "10",
+      "start": 3.356,
+      "end": 3.563
+    },
+    {
+      "segment": "hook",
+      "text": "milliseconds",
+      "start": 3.574,
+      "end": 4.237
+    },
+    {
+      "segment": "delay1",
+      "text": "Picture",
+      "start": 4.76,
+      "end": 5.064
+    },
+    {
+      "segment": "delay1",
+      "text": "3:00 A.M.",
+      "start": 5.075,
+      "end": 5.695
+    },
+    {
+      "segment": "delay1",
+      "text": "A",
+      "start": 6.004,
+      "end": 6.145
+    },
+    {
+      "segment": "delay1",
+      "text": "sync",
+      "start": 6.156,
+      "end": 6.373
+    },
+    {
+      "segment": "delay1",
+      "text": "starts",
+      "start": 6.384,
+      "end": 6.754
+    },
+    {
+      "segment": "delay1",
+      "text": "and",
+      "start": 6.764,
+      "end": 6.917
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 6.927,
+      "end": 7.004
+    },
+    {
+      "segment": "delay1",
+      "text": "editor",
+      "start": 7.014,
+      "end": 7.297
+    },
+    {
+      "segment": "delay1",
+      "text": "stops",
+      "start": 7.308,
+      "end": 7.623
+    },
+    {
+      "segment": "delay1",
+      "text": "answering",
+      "start": 7.634,
+      "end": 7.982
+    },
+    {
+      "segment": "delay1",
+      "text": "your",
+      "start": 7.993,
+      "end": 8.09
+    },
+    {
+      "segment": "delay1",
+      "text": "keyboard",
+      "start": 8.101,
+      "end": 8.493
+    },
+    {
+      "segment": "delay1",
+      "text": "In",
+      "start": 8.963,
+      "end": 9.126
+    },
+    {
+      "segment": "delay1",
+      "text": "Romacs",
+      "start": 9.136,
+      "end": 9.713
+    },
+    {
+      "segment": "delay1",
+      "text": "fuzzy",
+      "start": 9.843,
+      "end": 10.082
+    },
+    {
+      "segment": "delay1",
+      "text": "search",
+      "start": 10.093,
+      "end": 10.343
+    },
+    {
+      "segment": "delay1",
+      "text": "across",
+      "start": 10.354,
+      "end": 10.702
+    },
+    {
+      "segment": "delay1",
+      "text": "5,000",
+      "start": 10.713,
+      "end": 11.365
+    },
+    {
+      "segment": "delay1",
+      "text": "files",
+      "start": 11.376,
+      "end": 11.778
+    },
+    {
+      "segment": "delay1",
+      "text": "drops",
+      "start": 11.789,
+      "end": 12.126
+    },
+    {
+      "segment": "delay1",
+      "text": "from",
+      "start": 12.136,
+      "end": 12.3
+    },
+    {
+      "segment": "delay1",
+      "text": "88",
+      "start": 12.354,
+      "end": 12.778
+    },
+    {
+      "segment": "delay1",
+      "text": "milliseconds",
+      "start": 12.789,
+      "end": 13.376
+    },
+    {
+      "segment": "delay1",
+      "text": "to",
+      "start": 13.387,
+      "end": 13.452
+    },
+    {
+      "segment": "delay1",
+      "text": "2.5",
+      "start": 13.463,
+      "end": 14.376
+    },
+    {
+      "segment": "delay2",
+      "text": "So",
+      "start": 14.893,
+      "end": 15.165
+    },
+    {
+      "segment": "delay2",
+      "text": "is",
+      "start": 15.176,
+      "end": 15.252
+    },
+    {
+      "segment": "delay2",
+      "text": "that",
+      "start": 15.263,
+      "end": 15.372
+    },
+    {
+      "segment": "delay2",
+      "text": "the",
+      "start": 15.382,
+      "end": 15.437
+    },
+    {
+      "segment": "delay2",
+      "text": "whole",
+      "start": 15.448,
+      "end": 15.643
+    },
+    {
+      "segment": "delay2",
+      "text": "trick",
+      "start": 15.654,
+      "end": 15.969
+    },
+    {
+      "segment": "delay2",
+      "text": "Parsing",
+      "start": 16.278,
+      "end": 16.68
+    },
+    {
+      "segment": "delay2",
+      "text": "40,000",
+      "start": 16.691,
+      "end": 17.354
+    },
+    {
+      "segment": "delay2",
+      "text": "lines",
+      "start": 17.365,
+      "end": 17.615
+    },
+    {
+      "segment": "delay2",
+      "text": "of",
+      "start": 17.626,
+      "end": 17.702
+    },
+    {
+      "segment": "delay2",
+      "text": "C",
+      "start": 17.713,
+      "end": 17.909
+    },
+    {
+      "segment": "delay2",
+      "text": "drops",
+      "start": 17.919,
+      "end": 18.256
+    },
+    {
+      "segment": "delay2",
+      "text": "from",
+      "start": 18.267,
+      "end": 18.409
+    },
+    {
+      "segment": "delay2",
+      "text": "108",
+      "start": 18.43,
+      "end": 19.072
+    },
+    {
+      "segment": "delay2",
+      "text": "milliseconds",
+      "start": 19.082,
+      "end": 19.669
+    },
+    {
+      "segment": "delay2",
+      "text": "to",
+      "start": 19.68,
+      "end": 19.767
+    },
+    {
+      "segment": "delay2",
+      "text": "594",
+      "start": 19.778,
+      "end": 20.854
+    },
+    {
+      "segment": "delay2",
+      "text": "microseconds",
+      "start": 20.865,
+      "end": 21.604
+    },
+    {
+      "segment": "delay2",
+      "text": "That",
+      "start": 22.074,
+      "end": 22.248
+    },
+    {
+      "segment": "delay2",
+      "text": "is",
+      "start": 22.259,
+      "end": 22.324
+    },
+    {
+      "segment": "delay2",
+      "text": "the",
+      "start": 22.335,
+      "end": 22.411
+    },
+    {
+      "segment": "delay2",
+      "text": "181x",
+      "start": 22.422,
+      "end": 23.205
+    },
+    {
+      "segment": "delay2",
+      "text": "number",
+      "start": 23.216,
+      "end": 23.542
+    },
+    {
+      "segment": "rehook",
+      "text": "Now",
+      "start": 24.06,
+      "end": 24.256
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 24.267,
+      "end": 24.343
+    },
+    {
+      "segment": "rehook",
+      "text": "freeze",
+      "start": 24.354,
+      "end": 24.81
+    },
+    {
+      "segment": "rehook",
+      "text": "A",
+      "start": 25.119,
+      "end": 25.26
+    },
+    {
+      "segment": "rehook",
+      "text": "15-megabyte",
+      "start": 25.271,
+      "end": 26.097
+    },
+    {
+      "segment": "rehook",
+      "text": "header",
+      "start": 26.108,
+      "end": 26.358
+    },
+    {
+      "segment": "rehook",
+      "text": "1.84 seconds",
+      "start": 26.662,
+      "end": 27.88
+    },
+    {
+      "segment": "rehook",
+      "text": "of",
+      "start": 27.89,
+      "end": 27.956
+    },
+    {
+      "segment": "rehook",
+      "text": "freeze",
+      "start": 27.966,
+      "end": 28.26
+    },
+    {
+      "segment": "rehook",
+      "text": "in",
+      "start": 28.271,
+      "end": 28.358
+    },
+    {
+      "segment": "rehook",
+      "text": "GNU",
+      "start": 28.369,
+      "end": 28.695
+    },
+    {
+      "segment": "rehook",
+      "text": "12.8",
+      "start": 28.934,
+      "end": 29.673
+    },
+    {
+      "segment": "rehook",
+      "text": "milliseconds",
+      "start": 29.684,
+      "end": 30.216
+    },
+    {
+      "segment": "rehook",
+      "text": "in",
+      "start": 30.227,
+      "end": 30.303
+    },
+    {
+      "segment": "rehook",
+      "text": "Romacs",
+      "start": 30.314,
+      "end": 30.89
+    },
+    {
+      "segment": "answer",
+      "text": "Emacs",
+      "start": 31.41,
+      "end": 31.856
+    },
+    {
+      "segment": "answer",
+      "text": "Lisp",
+      "start": 31.867,
+      "end": 32.062
+    },
+    {
+      "segment": "answer",
+      "text": "stays",
+      "start": 32.073,
+      "end": 32.356
+    },
+    {
+      "segment": "answer",
+      "text": "sequential",
+      "start": 32.367,
+      "end": 32.823
+    },
+    {
+      "segment": "answer",
+      "text": "on",
+      "start": 32.834,
+      "end": 32.899
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 32.91,
+      "end": 32.964
+    },
+    {
+      "segment": "answer",
+      "text": "main",
+      "start": 32.975,
+      "end": 33.203
+    },
+    {
+      "segment": "answer",
+      "text": "VM",
+      "start": 33.214,
+      "end": 33.562
+    },
+    {
+      "segment": "answer",
+      "text": "Search",
+      "start": 34.032,
+      "end": 34.38
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 34.391,
+      "end": 34.456
+    },
+    {
+      "segment": "answer",
+      "text": "parsing",
+      "start": 34.467,
+      "end": 34.88
+    },
+    {
+      "segment": "answer",
+      "text": "run",
+      "start": 34.891,
+      "end": 35.054
+    },
+    {
+      "segment": "answer",
+      "text": "in",
+      "start": 35.065,
+      "end": 35.152
+    },
+    {
+      "segment": "answer",
+      "text": "worker",
+      "start": 35.163,
+      "end": 35.434
+    },
+    {
+      "segment": "answer",
+      "text": "VMs",
+      "start": 35.445,
+      "end": 35.913
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 36.076,
+      "end": 36.163
+    },
+    {
+      "segment": "answer",
+      "text": "frames",
+      "start": 36.174,
+      "end": 36.543
+    },
+    {
+      "segment": "answer",
+      "text": "render",
+      "start": 36.554,
+      "end": 36.826
+    },
+    {
+      "segment": "answer",
+      "text": "on",
+      "start": 36.837,
+      "end": 36.924
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 36.934,
+      "end": 36.978
+    },
+    {
+      "segment": "answer",
+      "text": "separate",
+      "start": 36.989,
+      "end": 37.347
+    },
+    {
+      "segment": "answer",
+      "text": "GPU",
+      "start": 37.358,
+      "end": 37.869
+    },
+    {
+      "segment": "answer",
+      "text": "thread",
+      "start": 37.88,
+      "end": 38.184
+    },
+    {
+      "segment": "payoff",
+      "text": "Freezes",
+      "start": 38.76,
+      "end": 39.206
+    },
+    {
+      "segment": "payoff",
+      "text": "nearly",
+      "start": 39.217,
+      "end": 39.467
+    },
+    {
+      "segment": "payoff",
+      "text": "vanish",
+      "start": 39.477,
+      "end": 39.967
+    },
+    {
+      "segment": "payoff",
+      "text": "Pure",
+      "start": 40.275,
+      "end": 40.514
+    },
+    {
+      "segment": "payoff",
+      "text": "Lisp",
+      "start": 40.525,
+      "end": 40.721
+    },
+    {
+      "segment": "payoff",
+      "text": "loops",
+      "start": 40.732,
+      "end": 40.96
+    },
+    {
+      "segment": "payoff",
+      "text": "lose",
+      "start": 40.971,
+      "end": 41.34
+    },
+    {
+      "segment": "payoff",
+      "text": "GNU",
+      "start": 41.58,
+      "end": 41.764
+    },
+    {
+      "segment": "payoff",
+      "text": "native-comp",
+      "start": 41.775,
+      "end": 42.308
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 42.33,
+      "end": 42.427
+    },
+    {
+      "segment": "payoff",
+      "text": "about",
+      "start": 42.438,
+      "end": 42.656
+    },
+    {
+      "segment": "payoff",
+      "text": "3",
+      "start": 42.666,
+      "end": 42.916
+    },
+    {
+      "segment": "payoff",
+      "text": "times",
+      "start": 42.927,
+      "end": 43.221
+    },
+    {
+      "segment": "payoff",
+      "text": "faster",
+      "start": 43.232,
+      "end": 43.59
+    },
+    {
+      "segment": "payoff",
+      "text": "there",
+      "start": 43.601,
+      "end": 43.851
+    },
+    {
+      "segment": "payoff",
+      "text": "Romacs",
+      "start": 44.321,
+      "end": 44.876
+    },
+    {
+      "segment": "payoff",
+      "text": "is",
+      "start": 44.897,
+      "end": 45.006
+    },
+    {
+      "segment": "payoff",
+      "text": "Linux-only",
+      "start": 45.017,
+      "end": 45.582
+    },
+    {
+      "segment": "payoff",
+      "text": "It",
+      "start": 45.891,
+      "end": 46.032
+    },
+    {
+      "segment": "payoff",
+      "text": "dropped",
+      "start": 46.043,
+      "end": 46.315
+    },
+    {
+      "segment": "payoff",
+      "text": "TTY",
+      "start": 46.326,
+      "end": 46.891
+    },
+    {
+      "segment": "payoff",
+      "text": "macOS",
+      "start": 47.065,
+      "end": 47.663
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 47.847,
+      "end": 47.945
+    },
+    {
+      "segment": "payoff",
+      "text": "600,000",
+      "start": 47.956,
+      "end": 48.75
+    },
+    {
+      "segment": "payoff",
+      "text": "lines",
+      "start": 48.76,
+      "end": 48.978
+    },
+    {
+      "segment": "payoff",
+      "text": "of",
+      "start": 48.989,
+      "end": 49.065
+    },
+    {
+      "segment": "payoff",
+      "text": "old",
+      "start": 49.076,
+      "end": 49.239
+    },
+    {
+      "segment": "payoff",
+      "text": "Lisp",
+      "start": 49.25,
+      "end": 49.565
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 50.143,
+      "end": 50.274
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 50.285,
+      "end": 50.317
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 50.328,
+      "end": 50.404
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 50.415,
+      "end": 50.785
+    },
+    {
+      "segment": "closing",
+      "text": "Faster",
+      "start": 51.093,
+      "end": 51.506
+    },
+    {
+      "segment": "closing",
+      "text": "editor",
+      "start": 51.517,
+      "end": 51.756
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 52.05,
+      "end": 52.169
+    },
+    {
+      "segment": "closing",
+      "text": "only",
+      "start": 52.18,
+      "end": 52.333
+    },
+    {
+      "segment": "closing",
+      "text": "faster",
+      "start": 52.343,
+      "end": 52.756
+    },
+    {
+      "segment": "closing",
+      "text": "where",
+      "start": 52.767,
+      "end": 52.887
+    },
+    {
+      "segment": "closing",
+      "text": "it",
+      "start": 52.898,
+      "end": 52.952
+    },
+    {
+      "segment": "closing",
+      "text": "froze",
+      "start": 52.963,
+      "end": 53.452
+    },
+    {
+      "segment": "closing",
+      "text": "Send",
+      "start": 53.767,
+      "end": 54.028
+    },
+    {
+      "segment": "closing",
+      "text": "it",
+      "start": 54.039,
+      "end": 54.093
+    },
+    {
+      "segment": "closing",
+      "text": "to",
+      "start": 54.104,
+      "end": 54.159
+    },
+    {
+      "segment": "closing",
+      "text": "someone",
+      "start": 54.169,
+      "end": 54.452
+    },
+    {
+      "segment": "closing",
+      "text": "hitting",
+      "start": 54.463,
+      "end": 54.691
+    },
+    {
+      "segment": "closing",
+      "text": "C-g",
+      "start": 54.702,
+      "end": 55.126
+    },
+    {
+      "segment": "closing",
+      "text": "at",
+      "start": 55.137,
+      "end": 55.213
+    },
+    {
+      "segment": "closing",
+      "text": "3 A.M.",
+      "start": 55.224,
+      "end": 55.756
+    }
+  ]
+}
