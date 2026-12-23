@@ -4,13 +4,14 @@ import video1 from '../videos/anthropic-rattle-replace-rust-2026-12-21/index';
 import video2 from '../videos/anthropic-rattle-unit-tests-2026-12-21/index';
 import video3 from '../videos/aws-lambda-rust-firecracker-2026-12-24/index';
 import video4 from '../videos/bun-1-5-js-toolchain-2026-12-20/index';
-import video5 from '../videos/docker-works-on-my-machine-2026-12-22/index';
-import video6 from '../videos/gemini-decision-2-zero-output-tokens-2026-12-22/index';
-import video7 from '../videos/one-message-ai-cyberattack-2026-12-23/index';
-import video8 from '../videos/rag-vs-fine-tuning-2026-12-20/index';
-import video9 from '../videos/rattle-x86-model-linux-doom-2026-12-21/index';
-import video10 from '../videos/redis-postgres-bodyguard-2026-12-20/index';
-import video11 from '../videos/rust-android-memory-bugs-2026-12-22/index';
+import video5 from '../videos/claude-opus-vs-sonnet-cost-2026-12-25/index';
+import video6 from '../videos/docker-works-on-my-machine-2026-12-22/index';
+import video7 from '../videos/gemini-decision-2-zero-output-tokens-2026-12-22/index';
+import video8 from '../videos/one-message-ai-cyberattack-2026-12-23/index';
+import video9 from '../videos/rag-vs-fine-tuning-2026-12-20/index';
+import video10 from '../videos/rattle-x86-model-linux-doom-2026-12-21/index';
+import video11 from '../videos/redis-postgres-bodyguard-2026-12-20/index';
+import video12 from '../videos/rust-android-memory-bugs-2026-12-22/index';
 import type {VideoDefinition} from './shared/video';
 
 export const VIDEOS: VideoDefinition[] = [
@@ -26,4 +27,5 @@ export const VIDEOS: VideoDefinition[] = [
   video9,
   video10,
   video11,
+  video12,
 ];

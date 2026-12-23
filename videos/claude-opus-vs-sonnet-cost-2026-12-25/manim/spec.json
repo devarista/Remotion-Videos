@@ -1,0 +1,16 @@
+{
+  "clips": [
+    {
+      "id": "score-bars",
+      "kind": "bars",
+      "title": "Intelligence Index",
+      "y_range": [0, 80, 20],
+      "bars": [
+        {"label": "Opus 5.6", "value": 65, "color": "rust"},
+        {"label": "Sonnet 5.6", "value": 59, "color": "accent"}
+      ],
+      "unit": "",
+      "hold_seconds": 2.0
+    }
+  ]
+}

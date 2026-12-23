@@ -1,0 +1,12 @@
+{
+  "slug": "claude-opus-vs-sonnet-cost-2026-12-25",
+  "clips": {
+    "score-bars": {
+      "src": "videos/claude-opus-vs-sonnet-cost-2026-12-25/manim/score-bars.mp4",
+      "durationSec": 4.8,
+      "fps": 30,
+      "width": 1080,
+      "height": 1920
+    }
+  }
+}
