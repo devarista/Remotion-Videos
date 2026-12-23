@@ -35,7 +35,7 @@ What do you think? Faster editor, or only faster where it froze? Send it to some
 - **Story structure:** dopamine addiction loop (user-approved 2026-12-24; supersedes the earlier hybrid/before-to-after drafts).
 - **Thumbnail archetype:** reference-card (topic-recolored: dark terminal skin, macro 181× hero — thumbnail_roll family `macro-number`, 2/9).
 - **Delay 1 archetype:** midnight-scenario — The 3 A.M. Scenario.
-- **Creative direction:** fps 60; dark benchmark lab; canvas `#0B0E14`, grid `#1B2233`, text `#E6EDF3`, Rust `#F0512A`, GNU violet `#8B7CF6`, red `#EF4444`, green `#18B46B`; Inter 700 + JetBrains Mono; no spring UI cards; Manim counters/bars for benchmark pairs.
+- **Creative direction:** fps 60; dopamine escalation ladder; house paper canvas with ink/violet/rust/green/red semantics and dark ink accents only where the editor metaphor needs them; Inter 700 + JetBrains Mono; no spring UI cards, no single wrapper panel — varied per-beat compositions with Remotion-native count-ups/bar races (visual remake 2026-12-24; Manim removed from pipeline).
 
 ## Pause / marker table (60 fps)
 

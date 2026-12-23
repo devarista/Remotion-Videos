@@ -3,22 +3,28 @@ import {Keyboard} from '@phosphor-icons/react';
 import {useCurrentFrame} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {DevIcon} from '../../../../src/shared/components/DevIcon';
+import {PixelBuddy} from '../../../../src/shared/components/PixelBuddy';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
+import {COLORS} from '../constants';
 import {enterAt, hit, tween} from '../../../../src/shared/motion';
 import {BEATS} from '../constants';
 import {cue} from '../cues';
-import {DARK, StagePanel} from '../StagePanel';
 
-const monoLabel = (color: string): React.CSSProperties => ({
+const mono = (color: string, size = 26): React.CSSProperties => ({
   fontFamily: monoFontFamily,
-  fontSize: 27,
+  fontSize: size,
   fontWeight: 700,
-  letterSpacing: 2.2,
+  letterSpacing: 2,
   color,
   lineHeight: 1.15,
 });
 
-/** CLOSING — re-loop: the question lands, the share line names its person, and the panel resolves to frame 0. */
+/**
+ * CLOSING (re-loop) — typographic stage, no wrapper: emacs/rust badges
+ * float at opposite corners, the question lands word-by-word with “froze”
+ * circled by attention (red + pulse), the share pill rises, and everything
+ * resolves back to the frame-0 chrome over the final 0.5 s.
+ */
 export const ClosingScene: FC = () => {
   const frame = useCurrentFrame();
   const beat = BEATS[6];
@@ -27,84 +33,84 @@ export const ClosingScene: FC = () => {
   const cFroze = cue('closing', 11);
   const cSend = cue('closing', 12);
 
-  const shellIn = enterAt(frame, cWhat, 24);
-  const fasterP = hit(frame, cFaster, 8, 0.6);
-  const frozeHit = hit(frame, cFroze, 8, 0.6);
-  const ghostP = tween(frame, cSend, 40, 0, 1);
-  const shareIn = enterAt(frame, cSend, 20);
-  // Final 0.5 s (30 f @ 60 fps) resolves the stage back into the frame-0 chrome for a tight loop.
+  const easier = enterAt(frame, cWhat, 24);
+  const fasterP = hit(frame, cFaster, 9, 0.6);
+  const frozeHit = hit(frame, cFroze, 9, 0.65);
+  const ghostP = tween(frame, cSend, 44, 0, 1);
+  const shareIn = enterAt(frame, cSend, 22);
   const loopOut = tween(frame, beat.durationInFrames - 30, 30, 0, 1);
-  const panelEnter = shellIn * (1 - loopOut);
+  const contentOpacity = easier * (1 - loopOut);
+  const floatA = Math.sin(frame / 26) * 8;
+  const floatB = Math.sin(frame / 26 + 1.8) * 8;
+  const buddyHop = -6 * hit(frame, cFroze + 3, 9, 0.55);
 
   return (
     <Layout beatIndex={6}>
-      <StagePanel
-        enter={panelEnter}
-        title={
-          <>
-            <DevIcon name="emacs" size={52} />
-            <span style={{...monoLabel(DARK.paper), fontSize: 30}}>GNU EMACS</span>
-          </>
-        }
-        right={<span style={monoLabel(DARK.rust)}>ROMACS</span>}
-      >
+      <div style={{position: 'absolute', left: 0, top: 0, width: 826, height: 1087, opacity: contentOpacity}}>
+        {/* ghost macro number behind the question */}
         <div
           style={{
             position: 'absolute',
-            inset: 0,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            pointerEvents: 'none',
+            left: 0,
+            right: 0,
+            top: 330,
+            textAlign: 'center',
+            fontFamily: headingFontFamily,
+            fontSize: 340,
+            fontWeight: 700,
+            letterSpacing: '-0.05em',
+            color: COLORS.rust,
+            opacity: 0.09 * ghostP,
+            lineHeight: 1,
           }}
         >
-          <span
-            style={{
-              fontFamily: headingFontFamily,
-              fontSize: 300,
-              fontWeight: 700,
-              letterSpacing: '-0.04em',
-              color: DARK.rust,
-              opacity: 0.13 * ghostP,
-              transform: `scale(${0.92 + 0.08 * ghostP})`,
-            }}
-          >
-            181×
-          </span>
+          181×
         </div>
 
-        <div style={{position: 'relative', marginTop: 90}}>
+        <div style={{position: 'absolute', left: 0, top: 30, transform: `translateY(${floatA}px)`}}>
+          <DevIcon name="emacs" size={104} />
+        </div>
+        <div style={{position: 'absolute', right: 0, top: 30, transform: `translateY(${floatB}px)`}}>
+          <DevIcon name="rust" size={104} />
+        </div>
+        <PixelBuddy
+          size={92}
+          hop={buddyHop}
+          tilt={-4}
+          style={{position: 'absolute', right: 120, top: 0}}
+        />
+
+        <div style={{position: 'absolute', left: 0, top: 300, width: 826, textAlign: 'center'}}>
+          <div style={{...mono(COLORS.secondary, 25)}}>WHAT DO YOU THINK?</div>
           <div
             style={{
+              marginTop: 26,
               fontFamily: headingFontFamily,
-              fontSize: 84,
+              fontSize: 88,
               fontWeight: 700,
               letterSpacing: '-0.03em',
               lineHeight: 1.08,
-              color: DARK.paper,
+              color: COLORS.ink,
             }}
           >
             <span
               style={{
                 display: 'inline-block',
                 transform: `scale(${1 + 0.045 * fasterP})`,
-                transformOrigin: 'left center',
               }}
             >
               Faster editor —
             </span>
             <br />
-            <span>
-              or only where it{' '}
-              <span
-                style={{
-                  color: DARK.red,
-                  display: 'inline-block',
-                  transform: `scale(${1 + 0.06 * frozeHit})`,
-                }}
-              >
-                froze?
-              </span>
+            or only where it{' '}
+            <span
+              style={{
+                color: COLORS.error,
+                display: 'inline-block',
+                transform: `scale(${1 + 0.07 * frozeHit})`,
+              }}
+            >
+              froze?
             </span>
           </div>
         </div>
@@ -112,22 +118,28 @@ export const ClosingScene: FC = () => {
         <div
           style={{
             position: 'absolute',
-            left: 32,
-            right: 32,
-            bottom: 44,
+            left: 63,
+            right: 63,
+            bottom: 90,
             display: 'flex',
             alignItems: 'center',
+            justifyContent: 'center',
             gap: 16,
+            backgroundColor: COLORS.ink,
+            color: COLORS.canvas,
+            borderRadius: 999,
+            padding: '26px 34px',
+            boxShadow: '0 16px 36px rgba(13,15,20,0.25)',
             opacity: shareIn,
-            transform: `translateY(${(1 - shareIn) * 22}px)`,
+            transform: `translateY(${(1 - shareIn) * 26}px)`,
           }}
         >
-          <Keyboard size={44} weight="bold" color={DARK.greenBright} />
-          <span style={{...monoLabel(DARK.paper), fontSize: 29}}>
+          <Keyboard size={40} weight="bold" color="#2BD98A" />
+          <span style={{...mono(COLORS.canvas, 27), letterSpacing: 1.2}}>
             SEND IT TO SOMEONE HITTING C-g AT 3 A.M.
           </span>
         </div>
-      </StagePanel>
+      </div>
     </Layout>
   );
 };

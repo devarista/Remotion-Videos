@@ -2,22 +2,29 @@ import type {FC} from 'react';
 import {useCurrentFrame, useVideoConfig} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {DevIcon} from '../../../../src/shared/components/DevIcon';
-import {ManimClip} from '../../../../src/shared/components/ManimClip';
+import {MeterBar} from '../../../../src/shared/components/SceneKit';
+import {Stamp} from '../../../../src/shared/components/Stamp';
+import {SparkleBurst} from '../../../../src/shared/components/SparkleBurst';
+import {FileGlyph} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
-import {easeProgress, enterAt, springPop} from '../../../../src/shared/motion';
+import {COLORS} from '../constants';
+import {countUp, easeProgress, enterAt, hit, springPop} from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {DARK, StagePanel} from '../StagePanel';
 
-const monoLabel = (color: string): React.CSSProperties => ({
+const mono = (color: string, size = 26): React.CSSProperties => ({
   fontFamily: monoFontFamily,
-  fontSize: 27,
+  fontSize: size,
   fontWeight: 700,
-  letterSpacing: 2.2,
+  letterSpacing: 2,
   color,
   lineHeight: 1.15,
 });
 
-/** DELAY 2 — bigger question + reveal: 40K-line C file wall dims as the parse skips it; Manim bars land 181×. */
+/**
+ * DELAY 2 (bigger question → reveal) — the file itself is the stage: code
+ * rows highlight-sweep and dim as untouched chunks get skipped, then a
+ * native bar race (108 ms vs 0.594 ms true-scale) lands under the 181× stamp.
+ */
 export const Delay2Scene: FC = () => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
@@ -25,33 +32,29 @@ export const Delay2Scene: FC = () => {
   const cParsing = cue('delay2', 6);
   const cC = cue('delay2', 10);
   const c108 = cue('delay2', 13);
+  const c594 = cue('delay2', 16);
   const c181 = cue('delay2', 21);
 
   const shellIn = enterAt(frame, cSo, 24);
-  const questionP = easeProgress(frame, cSo, 30);
-  const wallP = easeProgress(frame, cParsing, 150);
-  const cIn = enterAt(frame, cC, 16);
-  const chartIn = enterAt(frame, c108, 20);
-  const stamp = springPop(frame, fps, c181, 14, 230, 0.6);
+  const questionP = easeProgress(frame, cSo, 32);
+  const wallP = easeProgress(frame, cParsing, 230);
+  const cIconIn = enterAt(frame, cC, 18);
+  const gnuMs = countUp(frame, c108, 40, 108);
+  const gnuBar = easeProgress(frame, c108, 52);
+  const romMs = countUp(frame, c594, 34, 0.594);
+  const romBar = easeProgress(frame, c594, 30);
+  const stampScale = springPop(frame, fps, c181, 14, 230, 0.6);
+  const stampHit = hit(frame, c181, 10, 0.6);
+  const activeRow = Math.min(13, Math.floor(wallP * 14));
 
-  const rows = [0.9, 0.62, 0.78, 0.5, 0.85, 0.66, 0.94, 0.55, 0.72, 0.6, 0.88, 0.52];
+  const rows = [0.9, 0.62, 0.78, 0.5, 0.85, 0.66, 0.94, 0.55, 0.72, 0.6, 0.88, 0.52, 0.7, 0.58];
 
   return (
     <Layout beatIndex={2}>
-      <StagePanel
-        enter={shellIn}
-        title={
-          <>
-            <DevIcon name="emacs" size={52} />
-            <span style={{...monoLabel(DARK.paper), fontSize: 30}}>SAME FILE</span>
-          </>
-        }
-        right={<span style={monoLabel(DARK.muted)}>NEW ENGINE</span>}
-      >
+      <div style={{position: 'absolute', left: 0, top: 0, width: 826, height: 1087, opacity: shellIn}}>
         <div
           style={{
-            ...monoLabel(DARK.muted),
-            fontSize: 34,
+            ...mono(COLORS.secondary, 32),
             opacity: questionP,
             clipPath: `inset(0 ${(1 - questionP) * 100}% 0 0)`,
           }}
@@ -59,70 +62,94 @@ export const Delay2Scene: FC = () => {
           THE WHOLE TRICK?
         </div>
 
-        <div style={{marginTop: 20, display: 'flex', alignItems: 'center', gap: 16, opacity: cIn}}>
-          <DevIcon name="c" size={56} />
-          <span style={monoLabel(DARK.paper)}>40,000 LINES OF C</span>
+        <div style={{marginTop: 26, display: 'flex', alignItems: 'center', gap: 18}}>
+          <span style={{opacity: cIconIn, transform: `translateY(${(1 - cIconIn) * 18}px)`, display: 'inline-flex'}}>
+            <DevIcon name="c" size={84} />
+          </span>
+          <div>
+            <div style={{fontFamily: headingFontFamily, fontSize: 56, fontWeight: 700, color: COLORS.ink, lineHeight: 1}}>
+              40,000 lines
+            </div>
+            <div style={{...mono(COLORS.secondary, 24), marginTop: 6}}>ONE C FILE · PARSED ON EVERY EDIT</div>
+          </div>
+          <span style={{marginLeft: 'auto', opacity: cIconIn}}>
+            <FileGlyph width={92} height={116} lines={5} color={COLORS.ink} fill={COLORS.accentSoft} />
+          </span>
         </div>
 
-        <div style={{marginTop: 18}}>
+        {/* file wall: rows dim as they are skipped; the sweep row is highlighted */}
+        <div style={{marginTop: 34}}>
           {rows.map((w, i) => {
-            const skipped = i / rows.length < wallP;
+            const skipped = i < activeRow;
+            const active = i === activeRow;
             return (
               <div
                 key={i}
                 style={{
-                  height: 12,
-                  borderRadius: 6,
-                  width: `${w * 700}px`,
-                  marginBottom: 9,
-                  backgroundColor: skipped ? '#22304D' : '#3D547F',
-                  opacity: skipped ? 0.45 : 0.95,
+                  height: 19,
+                  borderRadius: 9,
+                  width: `${w * 730}px`,
+                  marginBottom: 14,
+                  backgroundColor: active ? COLORS.accent : skipped ? COLORS.grid : '#C9CFD9',
+                  opacity: skipped ? 0.4 : 1,
+                  transform: active ? 'scaleX(1.02)' : 'scaleX(1)',
+                  transformOrigin: 'left center',
                 }}
               />
             );
           })}
-          <div style={{...monoLabel(DARK.faint), marginTop: 8}}>UNTOUCHED CHUNKS SKIPPED — NO FULL RESCAN</div>
+          <div style={{...mono(COLORS.secondary, 23), marginTop: 8}}>
+            UNTOUCHED CHUNKS SKIPPED — NO FULL RESCAN
+          </div>
         </div>
 
-        <div
-          style={{
-            marginTop: 40,
-            backgroundColor: '#FFFFFF',
-            borderRadius: 20,
-            padding: 18,
-            opacity: chartIn,
-            transform: `translateY(${(1 - chartIn) * 24}px)`,
-          }}
-        >
-          <div style={{width: '100%', height: 340, overflow: 'hidden'}}>
-            <div style={{width: '100%', height: '100%', transform: 'scale(2.6)', transformOrigin: '50% 47%'}}>
-              <ManimClip clipId="parse-bars" beat="delay2" startFrame={c108} height={340} frameless />
+        {/* native bar race */}
+        <div style={{marginTop: 40, position: 'relative'}}>
+          <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+            <span style={mono(COLORS.error, 25)}>GNU EMACS</span>
+            <span style={{...mono(COLORS.error, 34), opacity: gnuBar}}>{gnuMs.toFixed(0)} ms</span>
+          </div>
+          <div style={{marginTop: 8}}>
+            <MeterBar value={gnuBar} color={COLORS.error} height={30} track="#DDD5C0" />
+          </div>
+          <div style={{marginTop: 26, display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
+            <span style={mono(COLORS.pass, 25)}>ROMACS</span>
+            <span
+              style={{
+                ...mono(COLORS.pass, 34),
+                opacity: romBar,
+                transform: `scale(${1 + 0.08 * hit(frame, c594, 9, 0.6)})`,
+                display: 'inline-block',
+              }}
+            >
+              {romMs.toFixed(3)} ms
+            </span>
+          </div>
+          <div style={{marginTop: 8}}>
+            <MeterBar value={Math.max(0.04, romBar * 0.04)} color={COLORS.pass} height={30} track="#DDD5C0" />
+          </div>
+
+          {frame >= c181 ? (
+            <div style={{position: 'absolute', right: 0, top: -6}}>
+              <Stamp scale={Math.min(1.15, stampScale) * (1 + 0.05 * stampHit)} rotate={-6}>
+                181× faster
+              </Stamp>
+              <span style={{position: 'absolute', left: '50%', top: '50%'}}>
+                <SparkleBurst
+                  t={frame - c181}
+                  dur={26}
+                  items={[
+                    {x: -120, y: -60, dx: -40, dy: -30, s: 26, color: COLORS.rust},
+                    {x: 110, y: -70, dx: 36, dy: -26, s: 22, color: COLORS.accent},
+                    {x: 130, y: 40, dx: 42, dy: 24, s: 24, color: COLORS.pass},
+                    {x: -110, y: 50, dx: -38, dy: 28, s: 20, color: COLORS.rustBright},
+                  ]}
+                />
+              </span>
             </div>
-          </div>
+          ) : null}
         </div>
-
-        {frame >= c181 ? (
-          <div
-            style={{
-              position: 'absolute',
-              right: 36,
-              bottom: 470,
-              transform: `rotate(-6deg) scale(${0.6 + 0.4 * Math.min(1, stamp)})`,
-              opacity: Math.min(1, stamp * 2.2),
-              backgroundColor: DARK.rust,
-              color: '#FFFFFF',
-              fontFamily: headingFontFamily,
-              fontSize: 44,
-              fontWeight: 700,
-              padding: '14px 26px',
-              borderRadius: 16,
-              boxShadow: '0 10px 24px rgba(240,81,42,0.35)',
-            }}
-          >
-            181× faster
-          </div>
-        ) : null}
-      </StagePanel>
+      </div>
     </Layout>
   );
 };

@@ -1,61 +1,29 @@
-import type {FC, ReactNode} from 'react';
+import type {FC} from 'react';
 import {useCurrentFrame} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {DevIcon} from '../../../../src/shared/components/DevIcon';
+import {PixelBuddy} from '../../../../src/shared/components/PixelBuddy';
+import {MeterBar} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
-import {countUp, easeProgress, enterAt, hit} from '../../../../src/shared/motion';
+import {COLORS} from '../constants';
+import {countUp, easeProgress, enterAt, hit, tween} from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {DARK, StagePanel} from '../StagePanel';
 
-const monoLabel = (color: string): React.CSSProperties => ({
+const mono = (color: string, size = 27): React.CSSProperties => ({
   fontFamily: monoFontFamily,
-  fontSize: 27,
+  fontSize: size,
   fontWeight: 700,
   letterSpacing: 2.2,
   color,
   lineHeight: 1.15,
 });
 
-const CodeRows: FC<{children?: ReactNode}> = () => {
-  const frame = useCurrentFrame();
-  const widths = [0.82, 0.64, 0.91, 0.47, 0.74, 0.58];
-  const blink = frame % 60 < 34 ? 1 : 0.15;
-  return (
-    <div style={{marginTop: 8}}>
-      {widths.map((w, i) => (
-        <div key={i} style={{display: 'flex', alignItems: 'center', gap: 12, marginBottom: 24}}>
-          <span style={{...monoLabel(DARK.faint), fontSize: 23, width: 44, textAlign: 'right'}}>
-            {120 + i * 7}
-          </span>
-          <div
-            style={{
-              height: 17,
-              borderRadius: 8,
-              width: `${w * 560}px`,
-              backgroundColor: i === 2 ? DARK.violet : '#2A3752',
-              opacity: 0.85,
-            }}
-          />
-        </div>
-      ))}
-      <div style={{display: 'flex', alignItems: 'center', gap: 12, marginTop: 4}}>
-        <span style={{...monoLabel(DARK.faint), fontSize: 23, width: 44, textAlign: 'right'}}>126</span>
-        <span style={{fontFamily: monoFontFamily, fontSize: 27, color: DARK.muted}}>typing</span>
-        <span
-          style={{
-            width: 14,
-            height: 30,
-            backgroundColor: DARK.red,
-            opacity: blink,
-            borderRadius: 2,
-          }}
-        />
-      </div>
-    </div>
-  );
-};
-
-/** HOOK — micro-hook: freeze bar races to 11.6 s, then the Rust answer (10.3 ms) mask-reveals in. */
+/**
+ * HOOK (micro-hook) — no card: faint code rows drift behind a giant freeze
+ * readout; the “11.6s” slams on “froze”, then spotlight shifts as the Rust
+ * answer (10.3 ms) mask-reveals beside Ferris. Living highlight sweep moves
+ * down the code rows; PixelBuddy hops on the impact word.
+ */
 export const HookScene: FC = () => {
   const frame = useCurrentFrame();
   const cEmacs = cue('hook', 0);
@@ -64,92 +32,126 @@ export const HookScene: FC = () => {
   const cAnswered = cue('hook', 8);
   const c10 = cue('hook', 10);
 
-  const shellIn = enterAt(frame, cEmacs, 24);
-  const freezeSecs = countUp(frame, cFroze, 44, 11.6);
-  const barP = easeProgress(frame, cFroze, 50);
-  const frozeHit = hit(frame, cFroze, 8, 0.6);
-  const rustIn = enterAt(frame, cRust, 20);
-  const answerP = easeProgress(frame, cAnswered, 36);
-  const tenIn = enterAt(frame, c10, 18);
+  const headIn = enterAt(frame, cEmacs, 22);
+  const freezeSecs = countUp(frame, cFroze, 46, 11.6);
+  const barP = easeProgress(frame, cFroze, 52);
+  const frozeHit = hit(frame, cFroze, 9, 0.6);
+  const rustIn = enterAt(frame, cRust, 22);
+  const answerP = easeProgress(frame, cAnswered, 38);
+  const tenIn = enterAt(frame, c10, 20);
+  const tenHit = hit(frame, c10, 9, 0.6);
+  // Spotlight: the freeze number dims once the answer owns the frame.
+  const focusDim = tween(frame, c10, 26, 1, 0.5);
+  const buddyHop = -7 * hit(frame, cFroze + 3, 9, 0.55) - 5 * hit(frame, c10 + 3, 9, 0.55);
+  const floatRust = Math.sin(frame / 26) * 7;
+  const activeRow = Math.floor(frame / 16) % 8;
+  const rows = [0.86, 0.62, 0.94, 0.5, 0.78, 0.66, 0.9, 0.56];
 
   return (
     <Layout beatIndex={0}>
-      <StagePanel
-        enter={shellIn}
-        title={
-          <>
-            <DevIcon name="emacs" size={52} />
-            <span style={{...monoLabel(DARK.paper), fontSize: 30}}>GNU EMACS</span>
-          </>
-        }
-        right={<span style={monoLabel(DARK.muted)}>xdisp.c · 40K lines</span>}
+      {/* faint code rows with a travelling highlight sweep (kept clear of the subject row) */}
+      <div style={{position: 'absolute', left: 0, top: 560, width: 826, opacity: 0.4}}>
+        {rows.map((w, i) => (
+          <div
+            key={i}
+            style={{
+              height: 20,
+              borderRadius: 10,
+              width: `${w * 760}px`,
+              marginBottom: 21,
+              backgroundColor: i === activeRow ? COLORS.accentSoft : COLORS.grid,
+              border: i === activeRow ? `2px solid ${COLORS.accent}` : '2px solid transparent',
+              boxSizing: 'border-box',
+            }}
+          />
+        ))}
+      </div>
+
+      {/* subject cluster */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 196,
+          display: 'flex',
+          alignItems: 'center',
+          gap: 20,
+          opacity: headIn,
+          transform: `translateY(${(1 - headIn) * 24}px)`,
+        }}
       >
-        <CodeRows />
-        <div style={{marginTop: 56}}>
-          <div style={monoLabel(DARK.red)}>UI FREEZE</div>
-          <div
-            style={{
-              fontFamily: headingFontFamily,
-              fontSize: 176,
-              fontWeight: 700,
-              letterSpacing: '-0.04em',
-              lineHeight: 1,
-              color: DARK.red,
-              transform: `scale(${1 + 0.05 * frozeHit})`,
-              transformOrigin: 'left center',
-              marginTop: 6,
-            }}
-          >
-            {freezeSecs.toFixed(1)}s
+        <DevIcon name="emacs" size={96} />
+        <div>
+          <div style={{fontFamily: headingFontFamily, fontSize: 52, fontWeight: 700, color: COLORS.ink, lineHeight: 1}}>
+            GNU Emacs
           </div>
-          <div
-            style={{
-              marginTop: 18,
-              width: 754,
-              height: 26,
-              borderRadius: 13,
-              backgroundColor: '#1B2233',
-              overflow: 'hidden',
-            }}
-          >
-            <div
-              style={{
-                width: `${barP * 100}%`,
-                height: '100%',
-                borderRadius: 13,
-                backgroundColor: DARK.red,
-              }}
-            />
-          </div>
+          <div style={{...mono(COLORS.secondary, 24), marginTop: 8}}>xdisp.c · 40,000 LINES</div>
         </div>
+      </div>
+
+      <PixelBuddy
+        size={104}
+        hop={buddyHop}
+        tilt={-4}
+        style={{position: 'absolute', right: 0, top: 790, opacity: headIn}}
+      />
+
+      {/* the freeze */}
+      <div style={{position: 'absolute', left: 0, top: 380, width: 826, opacity: focusDim}}>
+        <div style={mono(COLORS.error)}>UI FREEZE</div>
         <div
           style={{
-            marginTop: 64,
-            display: 'flex',
-            alignItems: 'center',
-            gap: 22,
-            opacity: tenIn,
-            clipPath: `inset(0 ${(1 - answerP) * 100}% 0 0)`,
+            fontFamily: headingFontFamily,
+            fontSize: 230,
+            fontWeight: 700,
+            letterSpacing: '-0.045em',
+            lineHeight: 0.95,
+            color: COLORS.error,
+            transform: `scale(${1 + 0.05 * frozeHit})`,
+            transformOrigin: 'left center',
           }}
         >
-          <span style={{opacity: rustIn}}>
-            <DevIcon name="rust" size={84} />
-          </span>
-          <span
+          {freezeSecs.toFixed(1)}s
+        </div>
+        <div style={{marginTop: 22, width: 754}}>
+          <MeterBar value={barP} color={COLORS.error} height={34} track="#DDD5C0" />
+        </div>
+      </div>
+
+      {/* the answer */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 800,
+          display: 'flex',
+          alignItems: 'center',
+          gap: 24,
+          opacity: tenIn,
+          clipPath: `inset(0 ${(1 - answerP) * 100}% 0 0)`,
+        }}
+      >
+        <span style={{opacity: rustIn, transform: `translateY(${floatRust}px)`, display: 'inline-flex'}}>
+          <DevIcon name="rust" size={120} />
+        </span>
+        <div>
+          <div
             style={{
               fontFamily: headingFontFamily,
-              fontSize: 104,
+              fontSize: 118,
               fontWeight: 700,
               letterSpacing: '-0.04em',
               lineHeight: 1,
-              color: DARK.greenBright,
+              color: COLORS.pass,
+              transform: `scale(${1 + 0.06 * tenHit})`,
+              transformOrigin: 'left center',
             }}
           >
             10.3&nbsp;ms
-          </span>
-          <span style={monoLabel(DARK.paper)}>ROMACS<br />ANSWERS</span>
+          </div>
+          <div style={{...mono(COLORS.ink, 25), marginTop: 6}}>ROMACS ANSWERS</div>
         </div>
-      </StagePanel>
+      </div>
     </Layout>
   );
 };

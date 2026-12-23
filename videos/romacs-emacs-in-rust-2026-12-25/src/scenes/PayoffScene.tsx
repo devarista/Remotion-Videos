@@ -1,77 +1,44 @@
-import type {FC} from 'react';
+import type {FC, ReactNode} from 'react';
 import {useCurrentFrame} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {DevIcon} from '../../../../src/shared/components/DevIcon';
+import {IconBadge} from '../../../../src/shared/components/IconBadge';
+import {Chip, MeterBar} from '../../../../src/shared/components/SceneKit';
+import {CheckCircle} from '@phosphor-icons/react';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
-import {easeProgress, enterAt} from '../../../../src/shared/motion';
+import {COLORS} from '../constants';
+import {countUp, easeProgress, enterAt, fmtInt, hit, tween} from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {DARK, StagePanel} from '../StagePanel';
 
-const monoLabel = (color: string): React.CSSProperties => ({
+const mono = (color: string, size = 25): React.CSSProperties => ({
   fontFamily: monoFontFamily,
-  fontSize: 27,
+  fontSize: size,
   fontWeight: 700,
-  letterSpacing: 2.2,
+  letterSpacing: 2,
   color,
   lineHeight: 1.15,
 });
 
-const Meter: FC<{
-  label: string;
-  valueLabel: string;
-  color: string;
-  p: number;
-  endLabel: React.ReactNode;
-}> = ({label, valueLabel, color, p, endLabel}) => (
-  <div style={{marginTop: 44}}>
-    <div style={{display: 'flex', alignItems: 'baseline', gap: 18}}>
-      <span style={monoLabel(DARK.paper)}>{label}</span>
-      <span style={{...monoLabel(color), opacity: p}}>{valueLabel}</span>
-    </div>
-    <div
-      style={{
-        marginTop: 14,
-        width: 754,
-        height: 30,
-        borderRadius: 15,
-        backgroundColor: '#1B2233',
-        overflow: 'hidden',
-        display: 'flex',
-        alignItems: 'center',
-      }}
-    >
-      <div
-        style={{
-          width: '100%',
-          height: '100%',
-          borderRadius: 15,
-          backgroundColor: color,
-          transform: `scaleX(${p})`,
-          transformOrigin: 'left center',
-        }}
-      />
-    </div>
-    <div style={{marginTop: 10, opacity: p}}>{endLabel}</div>
-  </div>
-);
+const VIOLET = '#7A5AF8';
 
-const CatchChip: FC<{enter: number; strikeP?: number; children: React.ReactNode}> = ({
-  enter,
-  strikeP,
-  children,
-}) => (
+const CatchChip: FC<{
+  enter: number;
+  strikeP?: number;
+  children: ReactNode;
+}> = ({enter, strikeP, children}) => (
   <span
     style={{
       position: 'relative',
       display: 'inline-flex',
       alignItems: 'center',
       gap: 12,
-      padding: '16px 24px',
+      padding: '22px 30px',
       borderRadius: 999,
-      border: `2px solid ${DARK.border}`,
-      backgroundColor: '#101625',
+      border: `2px solid ${COLORS.cardBorder}`,
+      backgroundColor: COLORS.card,
+      boxShadow: '0 8px 20px rgba(13,15,20,0.08)',
       opacity: enter,
-      transform: `translateY(${(1 - enter) * 18}px)`,
+      transform: `translateY(${(1 - enter) * 20}px)`,
     }}
   >
     {children}
@@ -79,12 +46,12 @@ const CatchChip: FC<{enter: number; strikeP?: number; children: React.ReactNode}
       <span
         style={{
           position: 'absolute',
-          left: 14,
-          right: 14,
-          top: '52%',
-          height: 5,
+          left: 16,
+          right: 16,
+          top: '54%',
+          height: 6,
           borderRadius: 3,
-          backgroundColor: DARK.red,
+          backgroundColor: COLORS.error,
           transform: `scaleX(${strikeP})`,
           transformOrigin: 'left center',
         }}
@@ -93,12 +60,15 @@ const CatchChip: FC<{enter: number; strikeP?: number; children: React.ReactNode}
   </span>
 );
 
-/** PAYOFF — final drop: freezes collapse, pure-Lisp meter stays GNU-long; the catches enter as struck chips. */
+/**
+ * PAYOFF (final drop) — verdict split: collapsed green freeze meter vs the
+ * long violet GNU meter (3× count-up slams on “3”), then the fine-print
+ * chips land one by one across the bottom, strikes drawing through TTY/macOS.
+ */
 export const PayoffScene: FC = () => {
   const frame = useCurrentFrame();
   const cFreezes = cue('payoff', 0);
   const cVanish = cue('payoff', 2);
-  const cGNU = cue('payoff', 7);
   const c3 = cue('payoff', 11);
   const cLinux = cue('payoff', 17);
   const cTTY = cue('payoff', 20);
@@ -106,79 +76,97 @@ export const PayoffScene: FC = () => {
   const c600 = cue('payoff', 23);
 
   const shellIn = enterAt(frame, cFreezes, 24);
-  const freezeP = easeProgress(frame, cFreezes, 40);
-  const vanishIn = enterAt(frame, cVanish, 18);
-  const lispP = easeProgress(frame, c3, 44);
-  const linuxIn = enterAt(frame, cLinux, 18);
-  const ttyIn = enterAt(frame, cTTY, 14);
-  const ttyStrike = easeProgress(frame, cTTY, 18);
-  const macIn = enterAt(frame, cMac, 14);
-  const macStrike = easeProgress(frame, cMac, 18);
-  const linesIn = enterAt(frame, c600, 18);
+  const freezeBar = easeProgress(frame, cFreezes, 40);
+  const vanishIn = enterAt(frame, cVanish, 20);
+  const vanishHit = hit(frame, cVanish, 9, 0.6);
+  const lispBar = easeProgress(frame, c3, 46);
+  const threeCount = countUp(frame, c3, 30, 3);
+  const threeHit = hit(frame, c3, 10, 0.65);
+  const linuxIn = enterAt(frame, cLinux, 20);
+  const ttyIn = enterAt(frame, cTTY, 16);
+  const ttyStrike = easeProgress(frame, cTTY, 20);
+  const macIn = enterAt(frame, cMac, 16);
+  const macStrike = easeProgress(frame, cMac, 20);
+  const linesIn = enterAt(frame, c600, 20);
+  const linesCount = Math.round(countUp(frame, c600, 36, 600000));
+  const fineDim = tween(frame, cLinux, 24, 1, 0.55);
 
   return (
     <Layout beatIndex={5}>
-      <StagePanel
-        enter={shellIn}
-        title={
-          <>
-            <DevIcon name="rust" size={52} />
-            <span style={{...monoLabel(DARK.paper), fontSize: 30}}>ROMACS, HONESTLY</span>
-          </>
-        }
-        right={<span style={monoLabel(DARK.muted)}>THE CATCHES</span>}
-      >
-        <Meter
-          label="FREEZE"
-          valueLabel="≈ GONE"
-          color={DARK.greenBright}
-          p={Math.max(0.035, freezeP * 0.035)}
-          endLabel={<span style={{...monoLabel(DARK.greenBright), opacity: vanishIn}}>NEARLY VANISH</span>}
-        />
-        <Meter
-          label="PURE LISP LOOPS"
-          valueLabel="GNU ≈ 3× FASTER"
-          color={DARK.violet}
-          p={lispP}
-          endLabel={
-            <span style={{display: 'inline-flex', alignItems: 'center', gap: 12, opacity: lispP}}>
-              <DevIcon name="emacs" size={44} />
-              <span style={monoLabel(DARK.paper)}>GNU NATIVE-COMP WINS HERE</span>
-            </span>
-          }
-        />
+      <div style={{position: 'absolute', left: 0, top: 0, width: 826, height: 1087, opacity: shellIn, paddingTop: 110}}>
+        {/* verdict row */}
+        <div style={{display: 'flex', gap: 36, alignItems: 'flex-start'}}>
+          <div style={{width: 470}}>
+            <div style={{display: 'flex', alignItems: 'center', gap: 18}}>
+              <span style={{transform: `scale(${1 + 0.08 * vanishHit})`, display: 'inline-flex'}}>
+                <IconBadge icon={CheckCircle} tone="pass" size={84} radius={24} />
+              </span>
+              <div style={{fontFamily: headingFontFamily, fontSize: 60, fontWeight: 700, color: COLORS.ink, lineHeight: 1.05}}>
+                Freezes
+                <br />
+                nearly vanish
+              </div>
+            </div>
+            <div style={{...mono(COLORS.pass, 24), marginTop: 22, opacity: vanishIn}}>FREEZE METER</div>
+            <div style={{marginTop: 10}}>
+              <MeterBar value={Math.max(0.055, freezeBar * 0.055)} color={COLORS.pass} height={30} track="#DDD5C0" />
+            </div>
+          </div>
 
-        <div style={{...monoLabel(DARK.red), marginTop: 64}}>AND THE FINE PRINT</div>
-        <div style={{marginTop: 20, display: 'flex', flexWrap: 'wrap', gap: 16}}>
-          <CatchChip enter={linuxIn}>
-            <DevIcon name="linux" size={46} />
-            <span style={monoLabel(DARK.paper)}>LINUX-ONLY</span>
-          </CatchChip>
-          <CatchChip enter={ttyIn} strikeP={ttyStrike}>
-            <span style={monoLabel(DARK.paper)}>NO TTY</span>
-          </CatchChip>
-          <CatchChip enter={macIn} strikeP={macStrike}>
-            <span style={monoLabel(DARK.paper)}>NO MACOS</span>
-          </CatchChip>
-          <CatchChip enter={linesIn}>
-            <span
+          <div style={{flex: 1, opacity: fineDim}}>
+            <div style={mono(VIOLET, 24)}>PURE LISP LOOPS</div>
+            <div
               style={{
                 fontFamily: headingFontFamily,
-                fontSize: 34,
+                fontSize: 118,
                 fontWeight: 700,
-                color: DARK.rust,
+                letterSpacing: '-0.04em',
                 lineHeight: 1,
+                color: VIOLET,
+                transform: `scale(${1 + 0.07 * threeHit})`,
+                transformOrigin: 'left center',
+                marginTop: 8,
               }}
             >
-              −600,000
+              {threeCount.toFixed(0)}×
+            </div>
+            <div style={{...mono(COLORS.secondary, 23), marginTop: 4}}>
+              GNU NATIVE-COMP FASTER THERE
+            </div>
+            <div style={{marginTop: 14}}>
+              <MeterBar value={lispBar} color={VIOLET} height={30} track="#DDD5C0" />
+            </div>
+            <div style={{marginTop: 12, display: 'flex', alignItems: 'center', gap: 12, opacity: lispBar}}>
+              <DevIcon name="emacs" size={52} />
+              <span style={mono(COLORS.ink, 24)}>GNU EMACS WINS THIS ONE</span>
+            </div>
+          </div>
+        </div>
+
+        {/* fine print chips */}
+        <div style={{...mono(COLORS.error, 24), marginTop: 110}}>AND THE FINE PRINT</div>
+        <div style={{marginTop: 22, display: 'flex', flexWrap: 'wrap', gap: 18, width: 790}}>
+          <CatchChip enter={linuxIn}>
+            <DevIcon name="linux" size={48} />
+            <span style={mono(COLORS.ink, 26)}>LINUX-ONLY</span>
+          </CatchChip>
+          <CatchChip enter={ttyIn} strikeP={ttyStrike}>
+            <span style={mono(COLORS.ink, 26)}>NO TTY</span>
+          </CatchChip>
+          <CatchChip enter={macIn} strikeP={macStrike}>
+            <span style={mono(COLORS.ink, 26)}>NO MACOS</span>
+          </CatchChip>
+          <CatchChip enter={linesIn}>
+            <span style={{fontFamily: headingFontFamily, fontSize: 42, fontWeight: 700, color: COLORS.rust, lineHeight: 1}}>
+              −{fmtInt(linesCount)}
             </span>
-            <span style={monoLabel(DARK.paper)}>LINES CUT</span>
+            <span style={mono(COLORS.ink, 26)}>LINES CUT</span>
           </CatchChip>
         </div>
-        <div style={{...monoLabel(DARK.faint), marginTop: 22, opacity: linesIn}}>
+        <div style={{...mono(COLORS.secondary, 23), marginTop: 26, opacity: linesIn}}>
           NOT CHASING GNU PARITY — ON PURPOSE
         </div>
-      </StagePanel>
+      </div>
     </Layout>
   );
 };

@@ -9,7 +9,6 @@ import {
 import {BEATS, COLORS, DURATION_IN_FRAMES} from './constants';
 import {CAPTION_CHUNKS, CAPTION_OVERRIDES, NEGATIVE_WORDS} from './captions';
 import {cue} from './cues';
-import {MANIM_CLIPS} from './manim';
 import {VideoSpecProvider} from '../../../src/shared/video';
 import type {VideoSpec} from '../../../src/shared/video';
 import {AnswerScene} from './scenes/AnswerScene';
@@ -39,9 +38,6 @@ const SPEC: VideoSpec = {
   negativeWords: NEGATIVE_WORDS,
   cue,
   audioSrc: 'videos/romacs-emacs-in-rust-2026-12-25/audio/mix_final.wav',
-  // Manim chart clips (scripts/manim_render.py ${'romacs-emacs-in-rust-2026-12-25'}); safe to leave
-  // empty until the first render — ManimClip only resolves ids present here.
-  manimClips: MANIM_CLIPS,
 };
 
 export const Video: FC = () => {

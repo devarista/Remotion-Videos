@@ -34,12 +34,13 @@
       "visual_archetype": "dark benchmark-lab editor stage",
       "layout_structure": "house chrome (masthead + Green Box captions) on cream canvas; main stage is a full-bleed dark editor panel (826x1040 inner px) with giant-number chart cards inset; bottom band empty",
       "visual_theme": "dark stage panel #0B0E14, grid rgba(148,170,220,0.07), paper #E6EDF3, muted #9AA7BD, rust #F0512A, GNU violet #8B7CF6, red #EF4444, green #18B46B; Inter 700 + JetBrains Mono; house cream chrome retained outside the stage",
-      "motion_signature": "kinetic number count-ups/morphs on spoken word cues + Manim counter/bars clips cropped 2.4-2.8x into chart cards + SVG stroke-draw thread-split diagram; no spring UI cards (single 181x stamp impact accent)",
+      "motion_signature": "kinetic number count-ups/morphs on spoken word cues + Remotion-native bar races + SVG stroke-draw thread diagram + highlight sweeps, pulses and spotlight dimming; no spring UI cards (single 181x stamp impact accent)",
       "transition_style": "whoosh cuts with number-morph bridges between beats; closing panel fades to frame-0 chrome over the final 0.5s for a seamless loop",
       "assets_used": [
-        "Manim clips search-counter/parse-bars/freeze-bars",
+        "Remotion-native count-up/bar-race primitives (Manim removed in remake)",
         "DevIcon emacs/rust/c/linux marks (emacs mark added to shared kit)",
-        "Phosphor Moon/Keyboard/ArrowRight",
+        "house kit: MeterBar, Chip, ToneBadge, IconBadge, Stamp, SparkleBurst, FileGlyph, PixelBuddy",
+        "Phosphor Moon/Keyboard/MagnifyingGlass/Cpu/Gear/GraphicsCard/Eye/Code/Terminal",
         "signature SFX pack + @remotion/sfx whoosh (31 cues)",
         "Librosa beat-map (136 BPM)"
       ],

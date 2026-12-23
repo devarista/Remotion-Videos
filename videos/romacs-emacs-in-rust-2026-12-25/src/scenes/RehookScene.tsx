@@ -1,24 +1,29 @@
 import type {FC} from 'react';
-import {Keyboard} from '@phosphor-icons/react';
+import {ArrowRight, Keyboard} from '@phosphor-icons/react';
 import {useCurrentFrame} from 'remotion';
 import {Layout} from '../../../../src/shared/components/Layout';
 import {DevIcon} from '../../../../src/shared/components/DevIcon';
-import {ManimClip} from '../../../../src/shared/components/ManimClip';
+import {IconBadge} from '../../../../src/shared/components/IconBadge';
+import {MeterBar} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
-import {countUp, enterAt} from '../../../../src/shared/motion';
+import {COLORS} from '../constants';
+import {countUp, easeProgress, enterAt, hit} from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {DARK, StagePanel} from '../StagePanel';
 
-const monoLabel = (color: string): React.CSSProperties => ({
+const mono = (color: string, size = 26): React.CSSProperties => ({
   fontFamily: monoFontFamily,
-  fontSize: 27,
+  fontSize: size,
   fontWeight: 700,
-  letterSpacing: 2.2,
+  letterSpacing: 2,
   color,
   lineHeight: 1.15,
 });
 
-/** REHOOK — escalating reveal: 15 MB header freeze bars (Manim); keyboard stays alive on the Romacs side. */
+/**
+ * REHOOK (escalating reveal) — the freeze duel: two oversized stat blocks
+ * with true-scale native bars racing on their cues (1.84 s vs 12.8 ms);
+ * the keyboard chip pulses alive while the GNU side is still counting.
+ */
 export const RehookScene: FC = () => {
   const frame = useCurrentFrame();
   const cNow = cue('rehook', 0);
@@ -27,81 +32,119 @@ export const RehookScene: FC = () => {
   const c128 = cue('rehook', 12);
 
   const shellIn = enterAt(frame, cNow, 24);
-  const titleIn = enterAt(frame, cNow, 20);
-  const chartIn = enterAt(frame, cHeader, 20);
-  const gnuSecs = countUp(frame, c184, 40, 1.84);
-  const romacsMs = countUp(frame, c128, 36, 12.8);
-  const aliveIn = enterAt(frame, c128, 18);
+  const titleP = easeProgress(frame, cNow, 30);
+  const headerIn = enterAt(frame, cHeader, 20);
+  const gnuSecs = countUp(frame, c184, 44, 1.84);
+  const gnuBar = easeProgress(frame, c184, 54);
+  const gnuHit = hit(frame, c184, 9, 0.6);
+  const romMs = countUp(frame, c128, 34, 12.8);
+  const romBar = easeProgress(frame, c128, 30);
+  const romHit = hit(frame, c128, 9, 0.6);
+  const aliveIn = enterAt(frame, c128, 20);
+  const aliveFloat = Math.sin(frame / 24) * 5;
+  const arrowPulse = hit(frame, c128, 10, 0.6);
 
   return (
     <Layout beatIndex={3}>
-      <StagePanel
-        enter={shellIn}
-        title={
-          <>
-            <DevIcon name="emacs" size={52} />
-            <span style={{...monoLabel(DARK.paper), fontSize: 30}}>15 MB HEADER</span>
-          </>
-        }
-        right={<span style={monoLabel(DARK.muted)}>OPEN IT</span>}
-      >
-        <div style={{...monoLabel(DARK.red), fontSize: 34, opacity: titleIn}}>NOW THE FREEZE</div>
-
+      <div style={{position: 'absolute', left: 0, top: 0, width: 826, height: 1087, opacity: shellIn}}>
         <div
           style={{
-            marginTop: 26,
-            backgroundColor: '#FFFFFF',
-            borderRadius: 20,
-            padding: 18,
-            opacity: chartIn,
-            transform: `translateY(${(1 - chartIn) * 24}px)`,
+            ...mono(COLORS.error, 34),
+            opacity: titleP,
+            clipPath: `inset(0 ${(1 - titleP) * 100}% 0 0)`,
           }}
         >
-          <div style={{width: '100%', height: 440, overflow: 'hidden'}}>
-            <div style={{width: '100%', height: '100%', transform: 'scale(2.8)', transformOrigin: '50% 52%'}}>
-              <ManimClip clipId="freeze-bars" beat="rehook" startFrame={cHeader} height={440} frameless />
+          NOW THE FREEZE
+        </div>
+
+        <div style={{marginTop: 24, display: 'flex', alignItems: 'center', gap: 18, opacity: headerIn}}>
+          <DevIcon name="emacs" size={76} />
+          <div>
+            <div style={{fontFamily: headingFontFamily, fontSize: 52, fontWeight: 700, color: COLORS.ink, lineHeight: 1}}>
+              One 15&nbsp;MB header
             </div>
+            <div style={{...mono(COLORS.secondary, 24), marginTop: 6}}>OPEN IT · WATCH THE FREEZE</div>
           </div>
         </div>
 
-        <div style={{marginTop: 34, display: 'flex', gap: 48, alignItems: 'flex-end'}}>
-          <div>
-            <div style={monoLabel(DARK.red)}>GNU FREEZE</div>
+        <div style={{marginTop: 56, display: 'flex', alignItems: 'flex-start', gap: 28}}>
+          <div style={{width: 380}}>
+            <div style={mono(COLORS.error, 25)}>GNU FREEZE</div>
             <div
               style={{
                 fontFamily: headingFontFamily,
-                fontSize: 76,
+                fontSize: 112,
                 fontWeight: 700,
-                letterSpacing: '-0.03em',
-                lineHeight: 1.05,
-                color: DARK.red,
+                letterSpacing: '-0.04em',
+                lineHeight: 1,
+                color: COLORS.error,
+                transform: `scale(${1 + 0.05 * gnuHit})`,
+                transformOrigin: 'left center',
+                marginTop: 8,
               }}
             >
               {gnuSecs.toFixed(2)}s
             </div>
+            <div style={{marginTop: 16}}>
+              <MeterBar value={gnuBar} color={COLORS.error} height={28} track="#DDD5C0" />
+            </div>
+            <div style={{...mono(COLORS.secondary, 22), marginTop: 10}}>1,840 ms · KEYBOARD WAITS</div>
           </div>
-          <div>
-            <div style={monoLabel(DARK.greenBright)}>ROMACS</div>
+
+          <ArrowRight
+            size={54}
+            weight="bold"
+            color={COLORS.ink}
+            style={{
+              marginTop: 54,
+              opacity: Math.max(headerIn, romBar),
+              transform: `scale(${1 + 0.25 * arrowPulse})`,
+            }}
+          />
+
+          <div style={{width: 330}}>
+            <div style={mono(COLORS.pass, 25)}>ROMACS</div>
             <div
               style={{
                 fontFamily: headingFontFamily,
-                fontSize: 76,
+                fontSize: 112,
                 fontWeight: 700,
-                letterSpacing: '-0.03em',
-                lineHeight: 1.05,
-                color: DARK.greenBright,
+                letterSpacing: '-0.04em',
+                lineHeight: 1,
+                color: COLORS.pass,
+                transform: `scale(${1 + 0.06 * romHit})`,
+                transformOrigin: 'left center',
+                marginTop: 8,
               }}
             >
-              {romacsMs.toFixed(1)}&nbsp;ms
+              {romMs.toFixed(1)}<span style={{fontSize: 52}}>ms</span>
             </div>
+            <div style={{marginTop: 16}}>
+              <MeterBar value={Math.max(0.04, romBar * 0.04)} color={COLORS.pass} height={28} track="#DDD5C0" />
+            </div>
+            <div style={{...mono(COLORS.secondary, 22), marginTop: 10}}>12.8 ms · SAME FILE</div>
           </div>
         </div>
 
-        <div style={{marginTop: 30, display: 'flex', alignItems: 'center', gap: 14, opacity: aliveIn}}>
-          <Keyboard size={40} weight="bold" color={DARK.greenBright} />
-          <span style={monoLabel(DARK.paper)}>KEYBOARD KEEPS ANSWERING</span>
+        <div
+          style={{
+            marginTop: 64,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 18,
+            opacity: aliveIn,
+            transform: `translateY(${(1 - aliveIn) * 22 + aliveFloat}px)`,
+          }}
+        >
+          <IconBadge icon={Keyboard} tone="pass" size={76} radius={20} />
+          <div>
+            <div style={{fontFamily: headingFontFamily, fontSize: 40, fontWeight: 700, color: COLORS.ink, lineHeight: 1.1}}>
+              Keyboard keeps answering
+            </div>
+            <div style={{...mono(COLORS.secondary, 23), marginTop: 4}}>TYPING NEVER BLOCKS</div>
+          </div>
         </div>
-      </StagePanel>
+      </div>
     </Layout>
   );
 };
