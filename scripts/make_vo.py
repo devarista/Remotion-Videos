@@ -40,6 +40,7 @@ from gate import (
 
 VOICE = "en-US-AndrewNeural"
 RATE = "+15%"
+# Default only; configure() overrides from videos/<slug>/video.json ("fps": 30|60).
 FPS = 30
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -53,7 +54,9 @@ CHUNK_WORDS_DIR = ROOT
 SCRIPT_MD = ROOT / "script-editable.md"
 TIMELINE_DST = ROOT / "timeline.json"
 
-# Tail silence in frames after the narration (including any trailing [[pause:]]).
+# Tail silence after the narration (including any trailing [[pause:]]),
+# authored at 30 fps and scaled to the per-video fps in load_segments()
+# (so 8f @30 becomes 16f @60).
 TAIL_FRAMES = {
     "hook": 8,
     "delay1": 8,
@@ -71,10 +74,23 @@ MARKER_RE = re.compile(r"\[\[.*?\]\]", re.S)
 def configure(slug: str):
     """Resolve per-video paths and enforce the approved Review Gate."""
     global SLUG, VIDEO_DIR, OUT_DIR, RAW_DIR, CHUNK_DIR, CHUNK_WORDS_DIR
-    global SCRIPT_MD, TIMELINE_DST
+    global SCRIPT_MD, TIMELINE_DST, FPS
     gate = require_approved(slug, check_timeline=False)
     SLUG = slug
     VIDEO_DIR = resolve_video_dir(slug)
+    # Per-video fps (Pipeline v4: 30 or 60 from video.json, default 30 for
+    # pre-v4 videos that predate the field).
+    FPS = 30
+    config_path = VIDEO_DIR / "video.json"
+    if config_path.exists():
+        try:
+            config = json.loads(config_path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            raise SystemExit(f"Cannot read {config_path}: {exc}") from exc
+        candidate = config.get("fps", 30)
+        if candidate not in (30, 60):
+            raise SystemExit(f"{config_path}: fps must be 30 or 60, got {candidate!r}")
+        FPS = int(candidate)
     OUT_DIR = VIDEO_DIR / "voiceover"
     RAW_DIR = OUT_DIR / "raw_words"
     CHUNK_DIR = OUT_DIR / "chunks"
@@ -92,7 +108,10 @@ def load_segments() -> list[tuple[str, str, int]]:
         parsed = parse_editable_script(SCRIPT_MD)
     except GateError as exc:
         raise SystemExit(str(exc)) from exc
-    return [(seg_id, raw, TAIL_FRAMES[seg_id]) for seg_id, raw in parsed]
+    return [
+        (seg_id, raw, int(round(TAIL_FRAMES[seg_id] * FPS / 30)))
+        for seg_id, raw in parsed
+    ]
 
 
 def parse_narration(raw: str) -> tuple[str, list[tuple[str, object]]]:

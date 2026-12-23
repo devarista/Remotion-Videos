@@ -5,6 +5,7 @@
 
 export const VIDEO_WIDTH = 1080;
 export const VIDEO_HEIGHT = 1920;
+/** Fallback only: per-video fps (30 or 60) comes from timeline.fps via VideoDefinition.fps. */
 export const FPS = 30;
 
 /** Exact calculated layout zones (1080 × 1920) — never draw debug borders. */

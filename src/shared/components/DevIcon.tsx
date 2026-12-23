@@ -16,6 +16,7 @@ import {
   brand_swift,
   brand_kotlin,
   brand_docker,
+  brand_emacs,
   brand_kubernetes,
   brand_postgresql,
   brand_redis,
@@ -77,6 +78,7 @@ export type DevIconName =
   | 'swift'
   | 'kotlin'
   | 'docker'
+  | 'emacs'
   | 'kubernetes'
   | 'postgresql'
   | 'redis'
@@ -129,6 +131,7 @@ const TINTS: Record<DevIconName, string> = {
   swift: '#FDEEE6',
   kotlin: '#EDE9FA',
   docker: '#E8F4FE',
+  emacs: '#EFE7FA',
   kubernetes: '#E8EEFD',
   postgresql: '#E7EEF6',
   redis: '#FDECEA',
@@ -188,6 +191,7 @@ const SVG_TEXT: Record<Exclude<DevIconName, 'rust'>, string> = {
   swift: brand_swift,
   kotlin: brand_kotlin,
   docker: brand_docker,
+  emacs: brand_emacs,
   kubernetes: brand_kubernetes,
   postgresql: brand_postgresql,
   redis: brand_redis,

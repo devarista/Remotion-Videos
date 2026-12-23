@@ -3,7 +3,7 @@
 // NO npm install, NO template project copy, NO git init.
 //
 // Usage (from the Remotion-Videos root, ONLY after explicit user approval):
-//   npm run new -- <slug> [--title "Working title"] [--publish YYYY-MM-DD]
+//   npm run new -- <slug> [--title "Working title"] [--publish YYYY-MM-DD] [--fps 30|60]
 //
 // Creates videos/<slug>/ from scripts/video-template, writes a pending
 // review-gate.json, and regenerates src/registry.ts so the composition
@@ -40,7 +40,7 @@ function fail(message) {
 }
 
 function parseArgs(argv) {
-  const out = {slug: '', title: '', publishDate: null};
+  const out = {slug: '', title: '', publishDate: null, fps: 30};
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--title') {
@@ -49,10 +49,15 @@ function parseArgs(argv) {
     } else if (arg === '--publish') {
       out.publishDate = argv[i + 1] ?? '';
       i += 1;
+    } else if (arg === '--fps') {
+      out.fps = Number(argv[i + 1]);
+      i += 1;
     } else if (arg.startsWith('--title=')) {
       out.title = arg.slice('--title='.length);
     } else if (arg.startsWith('--publish=')) {
       out.publishDate = arg.slice('--publish='.length);
+    } else if (arg.startsWith('--fps=')) {
+      out.fps = Number(arg.slice('--fps='.length));
     } else if (!arg.startsWith('-') && !out.slug) {
       out.slug = arg;
     } else {
@@ -85,25 +90,25 @@ export const ${scene.exportName}: FC = () => {
 `;
 }
 
-function placeholderTimeline() {
+function placeholderTimeline(fps = 30) {
   const beats = BEAT_ORDER.map((id, i) => ({
     id,
     text: 'Pending narration',
     startFrame: i,
     durationInFrames: 1,
-    startSec: i / 30,
-    narrationSec: 1 / 30,
+    startSec: i / fps,
+    narrationSec: 1 / fps,
   }));
   const words = BEAT_ORDER.flatMap((id, i) => [
-    {text: 'Pending', start: i / 30, end: (i + 0.5) / 30, segment: id},
-    {text: 'narration', start: (i + 0.5) / 30, end: (i + 1) / 30, segment: id},
+    {text: 'Pending', start: i / fps, end: (i + 0.5) / fps, segment: id},
+    {text: 'narration', start: (i + 0.5) / fps, end: (i + 1) / fps, segment: id},
   ]);
   return {
-    fps: 30,
+    fps,
     voice: 'en-US-AndrewNeural',
     rate: '+15%',
     totalFrames: BEAT_ORDER.length,
-    totalDurationSec: Number((BEAT_ORDER.length / 30).toFixed(4)),
+    totalDurationSec: Number((BEAT_ORDER.length / fps).toFixed(4)),
     beats,
     words,
   };
@@ -139,10 +144,13 @@ function main() {
   const args = parseArgs(process.argv.slice(2));
   const slug = args.slug;
   if (!slug || !SLUG_RE.test(slug)) {
-    fail('Usage: npm run new -- <slug> [--title "..."] [--publish YYYY-MM-DD]\nSlug: lowercase letters, digits and single hyphens.');
+    fail('Usage: npm run new -- <slug> [--title "..."] [--publish YYYY-MM-DD] [--fps 30|60]\nSlug: lowercase letters, digits and single hyphens.');
   }
   if (args.publishDate && !/^\d{4}-\d{2}-\d{2}$/.test(args.publishDate)) {
     fail(`Invalid --publish date: ${args.publishDate} (expected YYYY-MM-DD)`);
+  }
+  if (![30, 60].includes(args.fps)) {
+    fail(`Invalid --fps: ${args.fps} (expected 30 or 60)`);
   }
   const videoDir = path.join(videosDir, slug);
   if (existsSync(videoDir)) {
@@ -184,7 +192,7 @@ function main() {
   // Placeholder timeline so typecheck/Studio registry stay valid before VO.
   writeFile(
     path.join(videoDir, 'src', 'timeline.json'),
-    `${JSON.stringify(placeholderTimeline(), null, 2)}\n`,
+    `${JSON.stringify(placeholderTimeline(args.fps), null, 2)}\n`,
   );
   // Per-video agent working dirs + empty cue schedule.
   for (const dir of ['audio/sfx', 'voiceover', 'out', 'manim']) {
@@ -205,6 +213,7 @@ function main() {
   const videoConfig = {
     slug,
     title,
+    fps: args.fps,
     publishDate: args.publishDate,
     mix: {keyLines: []},
     stills: {frames: []},

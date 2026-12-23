@@ -17,7 +17,7 @@ export const Root: FC = () => {
             id={video.compositionId}
             component={video.component}
             durationInFrames={video.durationInFrames}
-            fps={FPS}
+            fps={video.fps ?? FPS}
             width={VIDEO_WIDTH}
             height={VIDEO_HEIGHT}
           />

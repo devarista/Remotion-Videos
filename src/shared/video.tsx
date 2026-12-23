@@ -74,6 +74,8 @@ export interface VideoDefinition {
   compositionId: string;
   thumbnailId: string;
   durationInFrames: number;
+  /** 30 or 60. Defaults to 30 (shared fallback) when omitted by older videos. */
+  fps?: number;
   component: FC;
   thumbnail: FC;
 }

@@ -30,6 +30,7 @@ MARKS: dict[str, tuple[str, str | None]] = {
     "swift": ("swift", "swift/swift-original"),
     "kotlin": ("kotlin", "kotlin/kotlin-original"),
     "docker": ("docker-icon", "docker/docker-original"),
+    "emacs": ("emacs", "emacs/emacs-original"),
     "kubernetes": ("kubernetes", "kubernetes/kubernetes-original"),
     "postgresql": ("postgresql", "postgresql/postgresql-original"),
     "redis": ("redis", "redis/redis-original"),

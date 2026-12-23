@@ -8,6 +8,7 @@ export const video: VideoDefinition = {
   compositionId: '__SLUG__',
   thumbnailId: '__SLUG__-thumbnail',
   durationInFrames: Math.max(1, timeline.totalFrames),
+  fps: timeline.fps,
   component: Video,
   thumbnail: Thumbnail,
 };
