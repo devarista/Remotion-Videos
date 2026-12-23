@@ -6,7 +6,7 @@ import {IconBadge} from '../../../../src/shared/components/IconBadge';
 import {Chip, MeterBar, ToneBadge} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {COLORS} from '../constants';
-import {countUp, easeProgress, enterAt, fmtInt, hit} from '../../../../src/shared/motion';
+import {countUp, easeProgress, enterAt, fmtInt, hit, tween, EASE_IN_OUT} from '../../../../src/shared/motion';
 import {cue} from '../cues';
 
 const mono = (color: string, size = 26): React.CSSProperties => ({
@@ -43,11 +43,12 @@ export const Delay1Scene: FC = () => {
   const panelIn = enterAt(frame, cRomacs, 26);
   const filesCount = Math.round(countUp(frame, cFiles, 52, 5000));
   const ms88 = countUp(frame, c88, 26, 88);
-  const bar88 = easeProgress(frame, c88, 44);
+  const bar88 = tween(frame, c88, 44, 0, 1, EASE_IN_OUT);
   const ms25 = countUp(frame, c25, 30, 2.5);
-  const bar25 = easeProgress(frame, c25, 26);
+  const bar25 = tween(frame, c25, 30, 0, 1, EASE_IN_OUT);
   const payoffHit = hit(frame, c25, 9, 0.6);
   const floatPanel = Math.sin(frame / 30) * 5;
+  const zoomPanel = 1 + 0.015 * Math.sin(frame / 41 + 1.3);
 
   const stack = [
     {label: 'REDISPLAY', sub: 'draws the screen', at: cStops},
@@ -92,7 +93,7 @@ export const Delay1Scene: FC = () => {
                     marginBottom: 16,
                     marginLeft: i * 18,
                     opacity: p,
-                    transform: `translateY(${(1 - p) * 22}px)`,
+                    transform: `translateY(${(1 - p) * 22}px) scale(${1 + 0.013 * Math.sin(frame / 37 + i * 1.9)})`,
                     boxShadow: '0 8px 20px rgba(13,15,20,0.08)',
                   }}
                 >
@@ -121,7 +122,7 @@ export const Delay1Scene: FC = () => {
             padding: '28px 30px',
             boxShadow: '0 16px 36px rgba(13,15,20,0.12)',
             opacity: panelIn,
-            transform: `translateY(${(1 - panelIn) * 30 + floatPanel}px)`,
+            transform: `translateY(${(1 - panelIn) * 30 + floatPanel}px) scale(${zoomPanel})`,
             clipPath: `inset(0 0 ${(1 - panelIn) * 100}% 0)`,
           }}
         >

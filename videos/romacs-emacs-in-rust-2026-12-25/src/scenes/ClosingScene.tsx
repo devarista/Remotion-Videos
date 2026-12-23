@@ -6,7 +6,7 @@ import {DevIcon} from '../../../../src/shared/components/DevIcon';
 import {PixelBuddy} from '../../../../src/shared/components/PixelBuddy';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {COLORS} from '../constants';
-import {enterAt, hit, tween} from '../../../../src/shared/motion';
+import {enterAt, hit, tween, EASE_IN_OUT} from '../../../../src/shared/motion';
 import {BEATS} from '../constants';
 import {cue} from '../cues';
 
@@ -36,12 +36,13 @@ export const ClosingScene: FC = () => {
   const easier = enterAt(frame, cWhat, 24);
   const fasterP = hit(frame, cFaster, 9, 0.6);
   const frozeHit = hit(frame, cFroze, 9, 0.65);
-  const ghostP = tween(frame, cSend, 44, 0, 1);
+  const ghostP = tween(frame, cSend, 44, 0, 1, EASE_IN_OUT);
   const shareIn = enterAt(frame, cSend, 22);
-  const loopOut = tween(frame, beat.durationInFrames - 30, 30, 0, 1);
+  const loopOut = tween(frame, beat.durationInFrames - 30, 30, 0, 1, EASE_IN_OUT);
   const contentOpacity = easier * (1 - loopOut);
   const floatA = Math.sin(frame / 26) * 8;
   const floatB = Math.sin(frame / 26 + 1.8) * 8;
+  const zoomQ = 1 + 0.013 * Math.sin(frame / 43 + 0.9);
   const buddyHop = -6 * hit(frame, cFroze + 3, 9, 0.55);
 
   return (
@@ -67,20 +68,35 @@ export const ClosingScene: FC = () => {
           181×
         </div>
 
-        <div style={{position: 'absolute', left: 0, top: 30, transform: `translateY(${floatA}px)`}}>
+        <div style={{position: 'absolute', left: 24, top: 222, transform: `translateY(${floatA}px) scale(${1 + 0.02 * Math.sin(frame / 37)})`}}>
           <DevIcon name="emacs" size={104} />
         </div>
-        <div style={{position: 'absolute', right: 0, top: 30, transform: `translateY(${floatB}px)`}}>
+        <div style={{position: 'absolute', right: 24, top: 222, transform: `translateY(${floatB}px) scale(${1 + 0.02 * Math.sin(frame / 37 + 2.2)})`}}>
           <DevIcon name="rust" size={104} />
         </div>
         <PixelBuddy
           size={92}
           hop={buddyHop}
           tilt={-4}
-          style={{position: 'absolute', right: 120, top: 0}}
+          style={{position: 'absolute', right: 140, top: 192}}
         />
 
-        <div style={{position: 'absolute', left: 0, top: 300, width: 826, textAlign: 'center'}}>
+        <div
+          style={{
+            position: 'absolute',
+            left: 63,
+            top: 300,
+            width: 700,
+            textAlign: 'center',
+            backgroundColor: COLORS.card,
+            border: `2px solid ${COLORS.cardBorder}`,
+            borderRadius: 28,
+            padding: '42px 36px',
+            boxSizing: 'border-box',
+            boxShadow: '0 16px 36px rgba(13,15,20,0.10)',
+            transform: `scale(${zoomQ})`,
+          }}
+        >
           <div style={{...mono(COLORS.secondary, 25)}}>WHAT DO YOU THINK?</div>
           <div
             style={{

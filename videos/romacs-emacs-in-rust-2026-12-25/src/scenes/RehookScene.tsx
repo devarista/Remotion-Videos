@@ -7,7 +7,7 @@ import {IconBadge} from '../../../../src/shared/components/IconBadge';
 import {MeterBar} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {COLORS} from '../constants';
-import {countUp, easeProgress, enterAt, hit} from '../../../../src/shared/motion';
+import {countUp, easeProgress, enterAt, hit, tween, EASE_IN_OUT} from '../../../../src/shared/motion';
 import {cue} from '../cues';
 
 const mono = (color: string, size = 26): React.CSSProperties => ({
@@ -35,14 +35,16 @@ export const RehookScene: FC = () => {
   const titleP = easeProgress(frame, cNow, 30);
   const headerIn = enterAt(frame, cHeader, 20);
   const gnuSecs = countUp(frame, c184, 44, 1.84);
-  const gnuBar = easeProgress(frame, c184, 54);
+  const gnuBar = tween(frame, c184, 54, 0, 1, EASE_IN_OUT);
   const gnuHit = hit(frame, c184, 9, 0.6);
   const romMs = countUp(frame, c128, 34, 12.8);
-  const romBar = easeProgress(frame, c128, 30);
+  const romBar = tween(frame, c128, 34, 0, 1, EASE_IN_OUT);
   const romHit = hit(frame, c128, 9, 0.6);
   const aliveIn = enterAt(frame, c128, 20);
   const aliveFloat = Math.sin(frame / 24) * 5;
   const arrowPulse = hit(frame, c128, 10, 0.6);
+  const zoomLeft = 1 + 0.013 * Math.sin(frame / 43 + 0.4);
+  const zoomRight = 1 + 0.015 * Math.sin(frame / 39 + 2.6);
 
   return (
     <Layout beatIndex={3}>
@@ -67,8 +69,18 @@ export const RehookScene: FC = () => {
           </div>
         </div>
 
-        <div style={{marginTop: 56, display: 'flex', alignItems: 'flex-start', gap: 28}}>
-          <div style={{width: 380}}>
+        <div style={{marginTop: 56, display: 'flex', alignItems: 'stretch', gap: 28}}>
+          <div
+            style={{
+              width: 380,
+              backgroundColor: COLORS.card,
+              border: `2px solid ${COLORS.cardBorder}`,
+              borderRadius: 28,
+              padding: '28px 30px',
+              boxShadow: '0 14px 32px rgba(13,15,20,0.10)',
+              transform: `scale(${zoomLeft})`,
+            }}
+          >
             <div style={mono(COLORS.error, 25)}>GNU FREEZE</div>
             <div
               style={{
@@ -102,7 +114,17 @@ export const RehookScene: FC = () => {
             }}
           />
 
-          <div style={{width: 330}}>
+          <div
+            style={{
+              width: 330,
+              backgroundColor: COLORS.card,
+              border: `2px solid ${COLORS.cardBorder}`,
+              borderRadius: 28,
+              padding: '28px 30px',
+              boxShadow: '0 14px 32px rgba(13,15,20,0.10)',
+              transform: `scale(${zoomRight})`,
+            }}
+          >
             <div style={mono(COLORS.pass, 25)}>ROMACS</div>
             <div
               style={{
@@ -128,12 +150,17 @@ export const RehookScene: FC = () => {
 
         <div
           style={{
-            marginTop: 64,
+            marginTop: 44,
             display: 'flex',
             alignItems: 'center',
             gap: 18,
+            backgroundColor: COLORS.card,
+            border: `2px solid ${COLORS.cardBorder}`,
+            borderRadius: 999,
+            padding: '18px 28px',
+            boxShadow: '0 10px 24px rgba(13,15,20,0.08)',
             opacity: aliveIn,
-            transform: `translateY(${(1 - aliveIn) * 22 + aliveFloat}px)`,
+            transform: `translateY(${(1 - aliveIn) * 22 + aliveFloat}px) scale(${1 + 0.012 * Math.sin(frame / 35 + 5)})`,
           }}
         >
           <IconBadge icon={Keyboard} tone="pass" size={76} radius={20} />

@@ -6,9 +6,10 @@ import {MeterBar} from '../../../../src/shared/components/SceneKit';
 import {Stamp} from '../../../../src/shared/components/Stamp';
 import {SparkleBurst} from '../../../../src/shared/components/SparkleBurst';
 import {FileGlyph} from '../../../../src/shared/components/SceneKit';
+import {WindowBar} from '../../../../src/shared/components/WindowBar';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {COLORS} from '../constants';
-import {countUp, easeProgress, enterAt, hit, springPop} from '../../../../src/shared/motion';
+import {countUp, easeProgress, enterAt, hit, springPop, tween, EASE_IN_OUT} from '../../../../src/shared/motion';
 import {cue} from '../cues';
 
 const mono = (color: string, size = 26): React.CSSProperties => ({
@@ -40,12 +41,14 @@ export const Delay2Scene: FC = () => {
   const wallP = easeProgress(frame, cParsing, 230);
   const cIconIn = enterAt(frame, cC, 18);
   const gnuMs = countUp(frame, c108, 40, 108);
-  const gnuBar = easeProgress(frame, c108, 52);
+  const gnuBar = tween(frame, c108, 52, 0, 1, EASE_IN_OUT);
   const romMs = countUp(frame, c594, 34, 0.594);
-  const romBar = easeProgress(frame, c594, 30);
+  const romBar = tween(frame, c594, 34, 0, 1, EASE_IN_OUT);
   const stampScale = springPop(frame, fps, c181, 14, 230, 0.6);
   const stampHit = hit(frame, c181, 10, 0.6);
   const activeRow = Math.min(13, Math.floor(wallP * 14));
+  const zoomWall = 1 + 0.011 * Math.sin(frame / 45 + 0.6);
+  const zoomRace = 1 + 0.014 * Math.sin(frame / 41 + 2.8);
 
   const rows = [0.9, 0.62, 0.78, 0.5, 0.85, 0.66, 0.94, 0.55, 0.72, 0.6, 0.88, 0.52, 0.7, 0.58];
 
@@ -77,8 +80,20 @@ export const Delay2Scene: FC = () => {
           </span>
         </div>
 
-        {/* file wall: rows dim as they are skipped; the sweep row is highlighted */}
-        <div style={{marginTop: 34}}>
+        {/* file wall — its own editor-window wrapper */}
+        <div
+          style={{
+            marginTop: 34,
+            backgroundColor: COLORS.card,
+            border: `2px solid ${COLORS.cardBorder}`,
+            borderRadius: 24,
+            overflow: 'hidden',
+            boxShadow: '0 14px 32px rgba(13,15,20,0.10)',
+            transform: `scale(${zoomWall})`,
+          }}
+        >
+          <WindowBar title="xdisp.c" right="40,000 lines" />
+          <div style={{padding: '22px 26px 18px'}}>
           {rows.map((w, i) => {
             const skipped = i < activeRow;
             const active = i === activeRow;
@@ -101,10 +116,22 @@ export const Delay2Scene: FC = () => {
           <div style={{...mono(COLORS.secondary, 23), marginTop: 8}}>
             UNTOUCHED CHUNKS SKIPPED — NO FULL RESCAN
           </div>
+          </div>
         </div>
 
-        {/* native bar race */}
-        <div style={{marginTop: 40, position: 'relative'}}>
+        {/* native bar race — its own wrapper card */}
+        <div
+          style={{
+            marginTop: 40,
+            position: 'relative',
+            backgroundColor: COLORS.card,
+            border: `2px solid ${COLORS.cardBorder}`,
+            borderRadius: 24,
+            padding: '28px 30px',
+            boxShadow: '0 14px 32px rgba(13,15,20,0.10)',
+            transform: `scale(${zoomRace})`,
+          }}
+        >
           <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline'}}>
             <span style={mono(COLORS.error, 25)}>GNU EMACS</span>
             <span style={{...mono(COLORS.error, 34), opacity: gnuBar}}>{gnuMs.toFixed(0)} ms</span>
@@ -130,7 +157,7 @@ export const Delay2Scene: FC = () => {
           </div>
 
           {frame >= c181 ? (
-            <div style={{position: 'absolute', right: 0, top: -6}}>
+            <div style={{position: 'absolute', right: 150, top: -38}}>
               <Stamp scale={Math.min(1.15, stampScale) * (1 + 0.05 * stampHit)} rotate={-6}>
                 181× faster
               </Stamp>

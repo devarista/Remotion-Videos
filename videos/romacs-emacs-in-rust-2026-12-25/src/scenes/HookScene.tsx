@@ -6,7 +6,7 @@ import {PixelBuddy} from '../../../../src/shared/components/PixelBuddy';
 import {MeterBar} from '../../../../src/shared/components/SceneKit';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {COLORS} from '../constants';
-import {countUp, easeProgress, enterAt, hit, tween} from '../../../../src/shared/motion';
+import {countUp, easeProgress, enterAt, hit, tween, EASE_IN_OUT} from '../../../../src/shared/motion';
 import {cue} from '../cues';
 
 const mono = (color: string, size = 27): React.CSSProperties => ({
@@ -34,7 +34,7 @@ export const HookScene: FC = () => {
 
   const headIn = enterAt(frame, cEmacs, 22);
   const freezeSecs = countUp(frame, cFroze, 46, 11.6);
-  const barP = easeProgress(frame, cFroze, 52);
+  const barP = tween(frame, cFroze, 52, 0, 1, EASE_IN_OUT);
   const frozeHit = hit(frame, cFroze, 9, 0.6);
   const rustIn = enterAt(frame, cRust, 22);
   const answerP = easeProgress(frame, cAnswered, 38);
@@ -44,6 +44,9 @@ export const HookScene: FC = () => {
   const focusDim = tween(frame, c10, 26, 1, 0.5);
   const buddyHop = -7 * hit(frame, cFroze + 3, 9, 0.55) - 5 * hit(frame, c10 + 3, 9, 0.55);
   const floatRust = Math.sin(frame / 26) * 7;
+  const zoomSubject = 1 + 0.014 * Math.sin(frame / 43);
+  const zoomFreeze = 1 + 0.012 * Math.sin(frame / 47 + 2.1);
+  const zoomAnswer = 1 + 0.016 * Math.sin(frame / 39 + 4.0);
   const activeRow = Math.floor(frame / 16) % 8;
   const rows = [0.86, 0.62, 0.94, 0.5, 0.78, 0.66, 0.9, 0.56];
 
@@ -72,12 +75,17 @@ export const HookScene: FC = () => {
         style={{
           position: 'absolute',
           left: 0,
-          top: 196,
+          top: 180,
           display: 'flex',
           alignItems: 'center',
           gap: 20,
+          backgroundColor: COLORS.card,
+          border: `2px solid ${COLORS.cardBorder}`,
+          borderRadius: 24,
+          padding: '20px 26px',
+          boxShadow: '0 12px 28px rgba(13,15,20,0.10)',
           opacity: headIn,
-          transform: `translateY(${(1 - headIn) * 24}px)`,
+          transform: `translateY(${(1 - headIn) * 24}px) scale(${zoomSubject})`,
         }}
       >
         <DevIcon name="emacs" size={96} />
@@ -93,11 +101,26 @@ export const HookScene: FC = () => {
         size={104}
         hop={buddyHop}
         tilt={-4}
-        style={{position: 'absolute', right: 0, top: 790, opacity: headIn}}
+        style={{position: 'absolute', right: 0, top: 792, opacity: headIn}}
       />
 
-      {/* the freeze */}
-      <div style={{position: 'absolute', left: 0, top: 380, width: 826, opacity: focusDim}}>
+      {/* the freeze — its own wrapper card */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 360,
+          width: 826,
+          backgroundColor: COLORS.card,
+          border: `2px solid ${COLORS.cardBorder}`,
+          borderRadius: 28,
+          padding: '30px 36px',
+          boxSizing: 'border-box',
+          boxShadow: '0 16px 36px rgba(13,15,20,0.10)',
+          opacity: focusDim,
+          transform: `scale(${zoomFreeze})`,
+        }}
+      >
         <div style={mono(COLORS.error)}>UI FREEZE</div>
         <div
           style={{
@@ -118,17 +141,23 @@ export const HookScene: FC = () => {
         </div>
       </div>
 
-      {/* the answer */}
+      {/* the answer — its own wrapper card */}
       <div
         style={{
           position: 'absolute',
           left: 0,
-          top: 800,
+          top: 806,
           display: 'flex',
           alignItems: 'center',
           gap: 24,
+          backgroundColor: COLORS.card,
+          border: `2px solid ${COLORS.cardBorder}`,
+          borderRadius: 24,
+          padding: '20px 28px',
+          boxShadow: '0 12px 28px rgba(13,15,20,0.10)',
           opacity: tenIn,
           clipPath: `inset(0 ${(1 - answerP) * 100}% 0 0)`,
+          transform: `scale(${zoomAnswer})`,
         }}
       >
         <span style={{opacity: rustIn, transform: `translateY(${floatRust}px)`, display: 'inline-flex'}}>
