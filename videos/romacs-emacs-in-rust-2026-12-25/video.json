@@ -12,8 +12,8 @@
       },
       {
         "name": "Payoff catch: pure Lisp loops lose, GNU native-comp 3x faster, Linux-only",
-        "start": 41.0,
-        "end": 45.6
+        "start": 41.5,
+        "end": 46.1
       }
     ]
   },

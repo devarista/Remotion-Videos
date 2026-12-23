@@ -134,6 +134,90 @@ def parse_narration(raw: str) -> tuple[str, list[tuple[str, object]]]:
     return spoken, parts
 
 
+# Pronunciation expansions applied ONLY to the text handed to edge-tts
+# (captions, the gate hash, and timeline narration keep the original):
+# a standalone number followed by x ("181x") is spoken "181 times", and a
+# slash between words ("search/parsing") is spoken "search or parsing".
+# The x pattern requires a non-word char after x, so resolution strings
+# like "1080x1920" are untouched.
+MULTIPLIER_RE = re.compile(r"(?<![\w])(\d+(?:\.\d+)?)x(?![\w])")
+SLASH_RE = re.compile(r"(?<=\w)\s*/\s*(?=\w)")
+
+
+def expand_spoken(text: str) -> str:
+    """TTS-only pronunciation: '181x' -> '181 times', 'a/b' -> 'a or b'."""
+    text = MULTIPLIER_RE.sub(r"\1 times", text)
+    # 'and/or' is spoken 'and or' (the slash itself is silent/drop — the
+    # following word already IS 'or'); handle before the general rule.
+    text = re.sub(r"(?<=\band)\s*/\s*(?=or\b)", " ", text, flags=re.I)
+    text = SLASH_RE.sub(" or ", text)
+    return text
+
+
+def _norm_word(s: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", s.lower())
+
+
+def _expected_tts_norms(token: str) -> list[str]:
+    """Normalized TTS words one original caption token expands to."""
+    m = re.match(r"^(\d+(?:\.\d+)?)x(?=$|[^\w])", token)
+    if m:
+        return [_norm_word(m.group(1)), "times"]
+    if "/" in token:
+        parts = [_norm_word(p) for p in token.split("/")]
+        parts = [p for p in parts if p]
+        if parts == ["and", "or"]:
+            return ["and", "or"]
+        out: list[str] = []
+        for i, part in enumerate(parts):
+            if i:
+                out.append("or")
+            out.append(part)
+        return out
+    return [_norm_word(token)]
+
+
+def merge_expanded_words(spoken: str, words: list[dict]) -> list[dict]:
+    """Fold expanded TTS word groups back into single original tokens.
+
+    edge-tts returns '181' + 'times' for one caption token '181x'; merging
+    them (span = first.start .. last.end, text = original token) keeps
+    timeline word indices aligned with caption/narration tokens. Tokens
+    without expansions pass through untouched (pre-existing edge-tts
+    merges such as '11 seconds' are left for cues.ts to remap).
+    """
+    tokens = spoken.split()
+    if not any(len(_expected_tts_norms(t)) > 1 for t in tokens):
+        return words
+    out: list[dict] = []
+    i = 0
+    for token in tokens:
+        expected = _expected_tts_norms(token)
+        if i >= len(words):
+            break
+        if len(expected) > 1:
+            group = words[i : i + len(expected)]
+            if len(group) == len(expected) and [
+                _norm_word(str(w["text"])) for w in group
+            ] == expected:
+                first_off = float(group[0]["offset"])
+                last_end = float(group[-1]["offset"]) + float(group[-1]["duration"])
+                label = token.rstrip(".,!?;:")
+                out.append(
+                    {
+                        "text": label,
+                        "offset": round(first_off, 4),
+                        "duration": round(last_end - first_off, 4),
+                    }
+                )
+                i += len(expected)
+                continue
+        out.append(words[i])
+        i += 1
+    out.extend(words[i:])
+    return out
+
+
 def probe_duration(path: Path) -> float:
     out = subprocess.check_output(
         [
@@ -227,15 +311,18 @@ async def synth_segment(seg_id: str, raw_text: str):
     mp3_path = OUT_DIR / f"{seg_id}.mp3"
     words_path = RAW_DIR / f"{seg_id}.json"
     meta_path = RAW_DIR / f"{seg_id}.meta.json"
-    cache_key = hashlib.sha1(f"{VOICE}|{RATE}|{raw_text}".encode("utf-8")).hexdigest()
+    spoken, parts = parse_narration(raw_text)
+    # Cache key includes the expanded TTS text so pronunciation-rule changes
+    # invalidate stale chunks/beat audio (gate hash itself is unaffected).
+    cache_key = hashlib.sha1(
+        f"{VOICE}|{RATE}|{raw_text}|{expand_spoken(spoken)}".encode("utf-8")
+    ).hexdigest()
     if mp3_path.exists() and words_path.exists() and meta_path.exists():
         try:
             if json.loads(meta_path.read_text(encoding="utf-8")).get("key") == cache_key:
                 return mp3_path, json.loads(words_path.read_text(encoding="utf-8"))
         except (json.JSONDecodeError, OSError):
             pass
-
-    spoken, parts = parse_narration(raw_text)
     cursor = 0.0
     words: list[dict] = []
     specs: list[dict] = []
@@ -252,7 +339,7 @@ async def synth_segment(seg_id: str, raw_text: str):
         while j < len(parts) and parts[j][0] == "pause":
             pause_ms += int(parts[j][1])
             j += 1
-        chunk_mp3, cwords = await synth_chunk(str(val))
+        chunk_mp3, cwords = await synth_chunk(expand_spoken(str(val)))
         dur = probe_duration(chunk_mp3)
         # Trim edge-tts lead/tail padding around the phrase's own words so
         # silences at [[pause:]] boundaries stay exactly as marked.
@@ -280,6 +367,7 @@ async def synth_segment(seg_id: str, raw_text: str):
 
     if not specs:
         raise SystemExit(f"{seg_id}: narration has no speech text")
+    words = merge_expanded_words(spoken, words)
     compose_beat_mp3(mp3_path, specs)
     words_path.write_text(json.dumps(words, indent=2), encoding="utf-8")
     meta_path.write_text(json.dumps({"key": cache_key}, indent=2), encoding="utf-8")
