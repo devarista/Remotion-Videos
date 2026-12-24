@@ -10,7 +10,7 @@ Markers: Hook verbatim user-supplied (exempt from humanizer). Spoken hook says "
 ## 2 · Delay 1
 
 Narration:
-Because they were never doing the same job. [[pause: 250ms]] C was built to move messages fast. [[pause: 250ms]] Rust was built to move them safely.
+Because they were never built for the same thing. [[pause: 250ms]] The C version was built to move messages fast. [[pause: 250ms]] Rust was written to move them safely.
 
 Markers: Delay 1 archetype: unfair-fight-reframe (user override of deterministic roll zoom-out-multiplier 7/11, seed "linux-7-4-rust-binder-2026-12-26"). Purpose contrast in regular narrative (no "Picture + verb" analogy framing, per user rule).
 
@@ -31,14 +31,14 @@ Markers: Links 2009 -> now. No pause marker after "?" per House Style v3.9.
 ## 5 · Answer
 
 Narration:
-Because the old way kept causing memory crashes. [[pause: 250ms]] Rust was rewritten to block that class of bug. [[pause: 250ms]] It landed in 6.18 and ran beside C for a year.
+Because the old way kept causing memory crashes. [[pause: 250ms]] Binder was rewritten in Rust to block most of that class of bug. [[pause: 250ms]] It landed in 6.18 and ran beside C for a year.
 
 Markers: Rust Binder merged in Linux 6.18 (Nov 2025, Google/Alice Ryhl); ran alongside C ~1 year; C deleted in 7.4 (Hook/Closing). Google memory-safety rationale.
 
 ## 6 · Payoff
 
 Narration:
-And the numbers moved with it. [[pause: 250ms]] Android memory bugs fell from 76% to under 20% as safe code spread. [[pause: 250ms]] Linux 7.4 also enabled AMD HDMI 2.1, early Apple M4 support, and an optional faster ext4 path.
+And the numbers moved too. [[pause: 250ms]] Android's memory-bug share fell from 76% to under 20% as safe code spread. [[pause: 250ms]] Linux 7.4 also added AMD HDMI 2.1, early Apple M4 support, and an optional faster ext4 path.
 
 Markers: 76% (2019) -> under 20% (2025) is Android-wide memory-safety share as safe code spread (Google figures), not Binder-only. AMD HDMI 2.1 FRL on by default in 7.4; Apple M4/M4 Pro/A18 Pro early bring-up; ext4 optional buffered_iomap path (off by default).
 

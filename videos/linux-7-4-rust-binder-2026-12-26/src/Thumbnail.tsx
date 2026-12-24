@@ -75,7 +75,7 @@ export const Thumbnail: FC = () => {
           left: 102,
           top: 740,
           fontFamily: headingFontFamily,
-          fontSize: 92,
+          fontSize: 88,
           fontWeight: 700,
           lineHeight: 1.08,
           letterSpacing: -1,
@@ -99,7 +99,7 @@ export const Thumbnail: FC = () => {
           whiteSpace: 'nowrap',
         }}
       >
-        76% → &lt;20% MEMORY BUGS · 2009—2026
+        76% → &lt;20% BUG SHARE · 2009—2026
       </div>
 
       <div

@@ -4,19 +4,20 @@
   "status": "approved",
   "narration": {
     "hook": "Linux just deleted thousands of lines of C because of Rust. Why?",
-    "delay1": "Because they were never doing the same job. C was built to move messages fast. Rust was built to move them safely.",
+    "delay1": "Because they were never built for the same thing. The C version was built to move messages fast. Rust was written to move them safely.",
     "delay2": "Binder does that work underneath every Android app. Apps use it to talk to each other. The C version had been there since 2009.",
     "rehook": "So after 17 years, why replace it now?",
-    "answer": "Because the old way kept causing memory crashes. Rust was rewritten to block that class of bug. It landed in 6.18 and ran beside C for a year.",
-    "payoff": "And the numbers moved with it. Android memory bugs fell from 76% to under 20% as safe code spread. Linux 7.4 also enabled AMD HDMI 2.1, early Apple M4 support, and an optional faster ext4 path.",
+    "answer": "Because the old way kept causing memory crashes. Binder was rewritten in Rust to block most of that class of bug. It landed in 6.18 and ran beside C for a year.",
+    "payoff": "And the numbers moved too. Android's memory-bug share fell from 76% to under 20% as safe code spread. Linux 7.4 also added AMD HDMI 2.1, early Apple M4 support, and an optional faster ext4 path.",
     "closing": "That is why those lines mattered. Rust is now the only Binder. What do you think?"
   },
-  "narrationSha256": "a8fc8d6d06075771648efe596cfcbb1169fc6753d565bf165f50e99623befb68",
+  "narrationSha256": "f009c744dfd6f2df9ccbc590afb70ee978431021ed4f3940ab677e0e6e299678",
   "note": "Workspace gate bound to videos/linux-7-4-rust-binder-2026-12-26. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal linux-7-4-rust-binder-2026-12-26`, then approve with --quote.",
-  "sealedAt": "2026-12-24T16:53:04+00:00",
+  "sealedAt": "2026-12-24T19:22:21+00:00",
+  "reopenedAt": "2026-12-24T19:20:52+00:00",
   "approval": {
     "approvedBy": "user",
-    "approvedAt": "2026-12-24T16:53:10+00:00",
-    "quote": "Nice I like this rule. NOw it feels alive. Proceed with extended version and remove the 30-xx seconds something cap. Just the script decide how long the video. Max is 2 minutes. That is long enough"
+    "approvedAt": "2026-12-24T19:22:21+00:00",
+    "quote": "approved, proceed to the next step"
   }
 }

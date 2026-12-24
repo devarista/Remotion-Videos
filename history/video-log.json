@@ -93,6 +93,28 @@
         "Gate 2 stills approval added as AGENTS Rule 19 after a v1 render was started before stills review; user approved v3 stills before this render"
       ],
       "id": 4
+    },
+    {
+      "topic": "Linux 7.4 deleted 11,470 lines of C: Android Binder goes Rust-only (recreation)",
+      "date": "2026-12-26",
+      "fps": 30,
+      "narrative_archetype": "versus showdown",
+      "visual_archetype": "dark cinematic OS-stack cutaway (LinearB v3.1 recreation)",
+      "layout_structure": "top karaoke captions y~150 (narration->TTS mapped, spaced active word); hero OS-stack composition y~600-1350 over perspective grid floor; content x102-978 post-zoom, <=850 below y1050",
+      "visual_theme": "ground #121212, surfaces #1E1E1E/#26262A, ember #FF8A3D, coral #EA868E, copper #C9855B, text #EDEDED/#A3A3A3; Inter 700 + JetBrains Mono",
+      "motion_signature": "linear cue-locked travel/rotation/counters (lin(), bezier banned for travel); OS-stack mechanisms morph per beat (binder.c erase + rotating kernel die, packet lanes with check gates, app-kernel exchange, memory grid overflow/guard, kernel module sockets); camera push-in 1.02->1.07 + blur-in; CRT bookends; no spring UI cards",
+      "transition_style": "whoosh cuts between beats; OS strata carry across beats; closing holds then CRT-off blackout",
+      "assets_used": [
+        "Full-frame OS-stack mechanism illustrations per beat (no card/slab chrome); hero-sized DevIcons 56-88px (linux/android/c/rust/amd/apple) + phosphor glyphs",
+        "Motion-skills vendored subset at pinned commit eaa7341 (remotion-video, motion-art-direction, animation-principles, chart-animation) under AGENTS Rule 21 precedence",
+        "Rule 20 subagent pipeline: Stage1 deepseek-v4.1-flash#max (fact check found causal wording defects -> gate reopened, 152-word revision), Stage2 hy4-flash#high (layout/motion spec), Stage3 deepseek-v4.1-flash#high (rebuild + render), Stage4 muse-ember-1.1#max (stills/MP4 audits, final SHIP)",
+        "Signature SFX pack + @remotion/sfx whoosh transitions (36 cues, remapped to revised TTS tokens); edge-tts VO at +15%, 152 words"
+      ],
+      "what_to_beat": [
+        "v1/v2 slab-card versions were generic PR-style bars and a chip-with-sticker 'kernel' with nut-sized language icons; the recreation draws the thing itself per beat (OS stack with binder.c erased and binder.rs inserted in the kernel band, unchecked vs check-gated packet lanes, apps calling through the binder core, out-of-bounds memory write vs guarded cells, 7.4 module sockets)",
+        "Previous timing failures (front-loaded bezier arrivals before keywords, invisible packets outside the SVG viewport, tick rail completing after the beat cut, binder socket lit 6s early, pill crushed by CRT-off) fixed by linear word-span-tied motion computed from words_raw.json; Stage 4 final audit = SHIP with minors only"
+      ],
+      "id": 5
     }
   ]
 }

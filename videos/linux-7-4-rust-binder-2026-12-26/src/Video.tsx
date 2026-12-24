@@ -10,6 +10,7 @@ import {
 import {BEATS, DURATION_IN_FRAMES} from './constants';
 import {CAPTION_CHUNKS, CAPTION_OVERRIDES, NEGATIVE_WORDS} from './captions';
 import {cue} from './cues';
+import timeline from './timeline.json';
 import {VideoSpecProvider} from '../../../src/shared/video';
 import type {VideoSpec} from '../../../src/shared/video';
 import {easeProgress, enterAt} from '../../../src/shared/motion';
@@ -82,6 +83,35 @@ const DUST = Array.from({length: 26}, (_, i) => ({
  *   (instead of lime/grey); the active negative word's underline is red too.
  * - Chunk settles in with enterAt opacity/translateY(6px) on chunk start.
  */
+const normToken = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+/**
+ * Maps each NARRATION token index to its TTS word index in timeline.words.
+ * edge-tts merges some words into one timeline token (e.g. "17 years",
+ * "since 2009") and cue(beat, i) indexes TTS tokens directly — without this
+ * map the captions on those beats slip a word early ("why" highlighted on
+ * "replace", etc). Greedy char-count alignment; 1:1 everywhere else.
+ */
+const narrationToTts = (beatId: string, tokens: string[]): number[] => {
+  const tts = timeline.words.filter((w) => w.segment === beatId);
+  const map: number[] = [];
+  let j = 0;
+  let consumed = 0;
+  for (let i = 0; i < tokens.length; i++) {
+    if (j >= tts.length) {
+      map.push(Math.max(0, tts.length - 1));
+      continue;
+    }
+    map.push(j);
+    consumed += normToken(tokens[i]).length;
+    if (consumed >= normToken(tts[j].text).length) {
+      j++;
+      consumed = 0;
+    }
+  }
+  return map;
+};
+
 const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   const frame = useCurrentFrame();
   const beat = BEATS[beatIndex];
@@ -89,10 +119,13 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   const chunks = CAPTION_CHUNKS[beat.id];
   const overrides = CAPTION_OVERRIDES[beat.id] ?? {};
   const negatives: readonly number[] = NEGATIVE_WORDS[beat.id] ?? [];
+  const ttsMap = narrationToTts(beat.id, tokens);
+  const nCue = (i: number): number =>
+    cue(beat.id, ttsMap[Math.min(Math.max(i, 0), ttsMap.length - 1)] ?? i);
 
   let active = -1;
   for (let i = 0; i < tokens.length; i++) {
-    if (cue(beat.id, i) <= frame) {
+    if (nCue(i) <= frame) {
       active = i;
     }
   }
@@ -110,7 +143,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
     }
   }
   const [start, end] = chunks[chunkIndex];
-  const chunkStartFrame = cue(beat.id, start);
+  const chunkStartFrame = nCue(start);
   const enter = enterAt(frame, chunkStartFrame, 9);
 
   // A hidden word (override null) keeps the previous visible word active.
@@ -118,7 +151,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   while (activeVisible >= start && overrides[activeVisible] === null) {
     activeVisible--;
   }
-  const underlineP = enterAt(frame, cue(beat.id, activeVisible), 8);
+  const underlineP = enterAt(frame, nCue(activeVisible), 8);
 
   return (
     <div
@@ -146,7 +179,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          columnGap: 14,
+          columnGap: 0,
         }}
       >
         {Array.from({length: end - start + 1}, (_, k) => start + k).map(
@@ -168,24 +201,35 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
                     ? '#D8D8D8'
                     : '#A3A3A3';
             return (
+              // Outer token box keeps 12px of clearance per side so the active
+              // word's 1.1x scale + 800 weight can never touch its neighbours
+              // (the old 14px columnGap gave ~"thousandsof" collisions).
               <span
                 key={i}
                 style={{
                   display: 'inline-block',
                   position: 'relative',
-                  color,
-                  fontWeight: isActive ? 800 : 600,
-                  transform: isActive ? 'scale(1.12)' : 'none',
-                  transformOrigin: 'center center',
+                  whiteSpace: 'nowrap',
+                  padding: '0 12px',
                 }}
               >
-                {text}
+                <span
+                  style={{
+                    display: 'inline-block',
+                    color,
+                    fontWeight: isActive ? 800 : 600,
+                    transform: isActive ? 'scale(1.1)' : 'none',
+                    transformOrigin: 'center center',
+                  }}
+                >
+                  {text}
+                </span>
                 {isActive ? (
                   <span
                     style={{
                       position: 'absolute',
-                      left: 0,
-                      right: 0,
+                      left: 12,
+                      right: 12,
                       bottom: -8,
                       height: 4,
                       borderRadius: 2,
