@@ -15,7 +15,7 @@ import {PhysicalPrCard} from './PhysicalPrCard';
 
 const LIME = '#FF8A3D';
 const AMBER = '#C9855B';
-const CARD_W = 400;
+const CARD_W = 560;
 const CARD_H = Math.round((252 * CARD_W) / 560);
 
 const CLAMP = {
@@ -72,7 +72,7 @@ export const ClosingScene: FC = () => {
           }}
         >
           <div style={{opacity: resolve}}>
-            <div style={riseStyle(promptIn, 18)}>
+            <div style={{...riseStyle(promptIn, 18), textAlign: 'center'}}>
               <span
                 style={{
                   display: 'inline-block',
@@ -97,7 +97,7 @@ export const ClosingScene: FC = () => {
               style={{
                 marginTop: 24,
                 position: 'relative',
-                height: 200,
+                height: 272,
                 overflow: 'hidden',
                 width: '100%',
               }}
@@ -109,7 +109,7 @@ export const ClosingScene: FC = () => {
                   top: 8,
                   width: CARD_W,
                   height: CARD_H,
-                  transform: `translateX(calc(-50% + ${exitP * 720}px))`,
+                  transform: `translateX(calc(-50% + ${exitP * 760}px))`,
                   opacity: 1,
                 }}
               >
@@ -127,6 +127,8 @@ export const ClosingScene: FC = () => {
               style={{
                 marginTop: 16,
                 display: 'flex',
+                justifyContent: 'center',
+                textAlign: 'center',
                 gap: 12,
                 opacity: queueIn,
                 transform: `translateX(${-creep}px)`,
@@ -144,6 +146,9 @@ export const ClosingScene: FC = () => {
             <div
               style={{
                 ...riseStyle(questionIn, 22),
+                textAlign: 'center',
+                marginLeft: 'auto',
+                marginRight: 'auto',
                 marginTop: 20,
                 fontFamily: headingFontFamily,
                 fontWeight: 700,

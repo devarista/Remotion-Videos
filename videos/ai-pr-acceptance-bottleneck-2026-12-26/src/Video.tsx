@@ -12,7 +12,7 @@ import {CAPTION_CHUNKS, CAPTION_OVERRIDES, NEGATIVE_WORDS} from './captions';
 import {cue} from './cues';
 import {VideoSpecProvider} from '../../../src/shared/video';
 import type {VideoSpec} from '../../../src/shared/video';
-import {enterAt} from '../../../src/shared/motion';
+import {easeProgress, enterAt} from '../../../src/shared/motion';
 import {headingFontFamily} from '../../../src/shared/fonts';
 import {AnswerScene} from './scenes/AnswerScene';
 import {ClosingScene} from './scenes/ClosingScene';
@@ -281,6 +281,82 @@ const Backdrop: FC = () => {
   );
 };
 
+/**
+ * CRT television power on/off (1s at each end, overlay only — timeline,
+ * narration, and audio sync are untouched):
+ * - ON (frames 0–29): black void with a bright horizontal line that expands
+ *   vertically to full picture (two black bars retreat from center), with a
+ *   rolling scan band + flicker; picture fully revealed by ~frame 22.
+ * - OFF (final 30 frames): picture collapses into the center line (black
+ *   bars close in), line flashes and dies; last frames are pure black.
+ */
+const TvPowerFx: FC = () => {
+  const frame = useCurrentFrame();
+  const {durationInFrames} = useVideoConfig();
+  const total = durationInFrames;
+  const onP = easeProgress(frame, 2, 20); // 0 -> picture open
+  const offStart = total - 30;
+  const offP = easeProgress(frame, total - 24, 18); // 0 -> picture closed
+  const inOn = frame < 30;
+  const inOff = frame >= offStart;
+  if (!inOn && !inOff) {
+    return null;
+  }
+  const insetPct = inOn ? (1 - onP) * 50 : offP * 50;
+  const flicker = 0.85 + 0.15 * Math.sin(frame * 2.1);
+  const lineOpacity = inOn
+    ? Math.max(0, 1 - frame / 18) * flicker
+    : Math.max(0, Math.min(1, (offP - 0.55) / 0.3)) * flicker * (frame < total - 2 ? 1 : 0);
+  const rollY = inOn ? -160 + (frame / 26) * 2240 : 0;
+  return (
+    <div style={{position: 'absolute', inset: 0, zIndex: 70, pointerEvents: 'none'}}>
+      {/* black bars closing/receding from center */}
+      <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: `${insetPct}%`, backgroundColor: '#000000'}} />
+      <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: `${insetPct}%`, backgroundColor: '#000000'}} />
+      {/* CRT collapse line flash */}
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          top: '50%',
+          height: 4,
+          marginTop: -2,
+          backgroundColor: '#FFF6E8',
+          boxShadow: '0 0 24px 6px rgba(255,246,232,0.75)',
+          opacity: lineOpacity,
+        }}
+      />
+      {/* rolling scan band (power-on only) */}
+      {inOn ? (
+        <div
+          style={{
+            position: 'absolute',
+            left: 0,
+            right: 0,
+            top: 0,
+            height: 170,
+            background:
+              'linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.16) 50%, rgba(255,255,255,0) 100%)',
+            transform: `translateY(${rollY}px)`,
+            opacity: 1 - onP * 0.5,
+          }}
+        />
+      ) : null}
+      {/* scanlines while the set is settling */}
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          backgroundImage:
+            'repeating-linear-gradient(0deg, rgba(0,0,0,0.20) 0 2px, rgba(0,0,0,0) 2px 5px)',
+          opacity: inOn ? 0.5 * (1 - onP) + 0.1 : 0.35,
+        }}
+      />
+    </div>
+  );
+};
+
 export const Video: FC = () => {
   const frame = useCurrentFrame();
   const {durationInFrames} = useVideoConfig();
@@ -324,6 +400,7 @@ export const Video: FC = () => {
             }}
           />
         </div>
+        <TvPowerFx />
         {/* Mastered VO + SFX bed (-14 LUFS / -1 dBTP); written by mix_audio.py <slug>. */}
         <Audio src={staticFile(SPEC.audioSrc)} />
       </AbsoluteFill>
