@@ -1,0 +1,74 @@
+{
+  "title": "AI PRs Merge at 32.7% vs 84.4% Human. The Queue Decides.",
+  "description": "Minutes to write. Then 4.6 times longer waiting than a human pull request.\n\nLinearB looked at 8.1 million pull requests from 4,800+ engineering teams and found the delay is rarely the review itself. AI pull requests waited 4.6 times longer to be picked up, merged within 30 days only 32.7% of the time (vs 84.4% for manual work), and arrived about 2.6 times larger. Once a reviewer picked one up, the review ran faster. The queue was the bottleneck.\n\n▶ Watch next: The Cheapest AI Isn't Actually the Cheapest\nhttps://www.youtube.com/shorts/pcrLf-pHwJY\n\n🔔 Subscribe to @the_techprofessor for a new tech lesson every day.\n\n#AICoding #CodeReview #SoftwareEngineering #LinearB",
+  "tags": [
+    "ai pull requests",
+    "code review bottleneck",
+    "linearb 2026 benchmarks",
+    "ai coding tools",
+    "pull request wait time",
+    "code review queue",
+    "software engineering metrics",
+    "ai generated code",
+    "pr acceptance rate",
+    "developer productivity"
+  ],
+  "hashtags": [
+    "AICoding",
+    "CodeReview",
+    "SoftwareEngineering",
+    "LinearB"
+  ],
+  "settings": {
+    "category_id": "28",
+    "privacy_status": "private",
+    "publish_at": "2026-12-26T01:30:00Z",
+    "made_for_kids": false,
+    "default_language": "en",
+    "default_audio_language": "en",
+    "license": "youtube",
+    "embeddable": true,
+    "public_stats_viewable": true,
+    "notify_subscribers": true
+  },
+  "pinnedComment": "Is review now the bottleneck, or is it just the queue nobody owns? What do you think?",
+  "watchNext": {
+    "title": "The Cheapest AI Isn't Actually the Cheapest",
+    "url": "https://www.youtube.com/shorts/pcrLf-pHwJY",
+    "videoId": "pcrLf-pHwJY"
+  },
+  "playlist": {
+    "name": "AI Coding Economics",
+    "note": "Add in YouTube Studio after upload (manual)"
+  },
+  "communityPoll": {
+    "question": "Where do AI PRs actually stall?",
+    "options": [
+      "Queue with no owner",
+      "Oversized diffs",
+      "Reviewer distrust"
+    ]
+  },
+  "crossPost": {
+    "tiktok": "AI PRs wait 4.6x longer for review. The queue, not the code. #AICoding #CodeReview #SoftwareEngineering",
+    "reels": "AI PRs wait 4.6x longer for review. The queue, not the code. #AICoding #CodeReview #SoftwareEngineering"
+  },
+  "video": {
+    "path": "videos/ai-pr-acceptance-bottleneck-2026-12-26/out/tech-short.mp4",
+    "sizeBytes": 10695761,
+    "durationSec": 46.08
+  },
+  "thumbnail": {
+    "path": "videos/ai-pr-acceptance-bottleneck-2026-12-26/out/thumbnail.png",
+    "sizeBytes": 539840
+  },
+  "scheduledPublishWib": "2026-12-26 08:30 WIB (UTC+7) = 2026-12-26T01:30:00Z",
+  "youtube": {
+    "videoId": "v501xfLeQrg",
+    "url": "https://www.youtube.com/shorts/v501xfLeQrg",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-26T01:30:00Z",
+    "uploadStatus": "uploaded",
+    "scheduledPublishWib": "2026-12-26 08:30 WIB"
+  }
+}
