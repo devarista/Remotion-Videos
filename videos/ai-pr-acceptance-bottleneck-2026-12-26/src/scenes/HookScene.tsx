@@ -1,59 +1,51 @@
 import type {FC} from 'react';
-import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {
   countUp,
   easeProgress,
   enterAt,
-  fmtNum,
   riseStyle,
 } from '../../../../src/shared/motion';
+import {BEATS} from '../constants';
 import {cue} from '../cues';
-import {GlassPrCard} from './GlassPrCard';
+import {PhysicalPrCard} from './PhysicalPrCard';
 
-const AMBER = '#FFB224';
-const RED = '#FF5A5A';
-const MUTED = '#8FA3C8';
-
-const TICKS = Array.from({length: 12}, (_, i) => {
-  const a = (i * Math.PI) / 6;
-  const inner = 82;
-  const outer = 96;
-  return {
-    x1: 110 + Math.sin(a) * inner,
-    y1: 110 - Math.cos(a) * inner,
-    x2: 110 + Math.sin(a) * outer,
-    y2: 110 - Math.cos(a) * outer,
-  };
-});
+const LIME = '#C7FC48';
+const AMBER = '#E8B34B';
 
 /**
- * HOOK — new dark cinematic format. The glass
- * PR card settles in and its diff lines draw on "Minutes ... write"; the
- * giant red 4.6x lands on its cue beside a continuously sweeping amber
- * clock hand, with the mono label following on "waiting".
+ * HOOK — v3 example style. The metallic PR card floats center-frame while
+ * its diff draws on; the giant lime wait counter and amber clock land on
+ * "4.6×", and the spaced callout leader-lines in on "waiting". A slow
+ * camera push-in with a rack-focus blur-in runs under the whole beat.
  */
 export const HookScene: FC = () => {
   const frame = useCurrentFrame();
-  const {fps} = useVideoConfig();
 
-  const cMinutes = cue('hook', 0);
+  const beatDuration = BEATS[0].durationInFrames;
+  const cCard = cue('hook', 0);
   const c46 = cue('hook', 4);
   const cWaiting = cue('hook', 7);
 
-  const cardIn = enterAt(frame, cMinutes, 14);
-  const diffP = easeProgress(frame, cMinutes, Math.round(0.53 * fps));
-  const tiltY = Math.sin(frame / 18) * 2.5;
+  const cameraScale = 1.02 + 0.05 * easeProgress(frame, 0, beatDuration);
+  const cameraBlur = 10 * (1 - enterAt(frame, 0, 10));
 
-  const numIn = enterAt(frame, c46, 12);
-  const numScale = 1.25 - 0.25 * numIn;
-  const waitVal = countUp(frame, c46, Math.round(0.6 * fps), 4.6);
-  const handDeg = frame < c46 ? -55 : -55 + (frame - c46) * 1.15;
+  const cardIn = enterAt(frame, cCard, 14);
+  const bobY = Math.sin(frame / 16) * 6;
+  const diffP = easeProgress(frame, cCard + 4, 16);
 
-  const labelIn = enterAt(frame, cWaiting, 12);
+  const numIn = enterAt(frame, c46, 10);
+  const numScale = 1.25 - 0.25 * enterAt(frame, c46, 10);
+  const waitVal = countUp(frame, c46, 18, 4.6);
+  const handDeg = -55 + (frame - c46) * 1.15;
+
+  const calloutIn = enterAt(frame, cWaiting, 10);
+  const leaderIn = enterAt(frame, cWaiting, 14);
 
   return (
     <AbsoluteFill style={{backgroundColor: 'transparent'}}>
+      {/* camera wrapper: slow push-in + rack-focus blur-in over the beat */}
       <div
         style={{
           position: 'absolute',
@@ -61,105 +53,145 @@ export const HookScene: FC = () => {
           left: 0,
           width: 1080,
           height: 1450,
-          display: 'flex',
-          flexDirection: 'column',
-          alignItems: 'center',
-          justifyContent: 'center',
+          transform: `scale(${cameraScale})`,
+          transformOrigin: 'center 40%',
+          filter: `blur(${cameraBlur}px)`,
         }}
       >
-        {/* hero glass card — 640x288 wrapper for the 560x252 base box */}
         <div
           style={{
-            ...riseStyle(cardIn, 30),
-            width: 640,
-            height: 288,
-            perspective: '1400px',
-          }}
-        >
-          <GlassPrCard
-            diffProgress={diffP}
-            owner="none"
-            state="open"
-            width={640}
-            tiltY={tiltY}
-          />
-        </div>
-
-        {/* clock + giant number row */}
-        <div
-          style={{
-            marginTop: 72,
             display: 'flex',
+            flexDirection: 'column',
             alignItems: 'center',
-            gap: 44,
+            paddingTop: 590,
+            boxSizing: 'border-box',
           }}
         >
-          <div style={{...riseStyle(numIn, 16), width: 220, height: 220}}>
-            <svg width="220" height="220" viewBox="0 0 220 220">
-              <circle
-                cx="110"
-                cy="110"
-                r="102"
-                fill="rgba(255,178,36,0.06)"
-                stroke={AMBER}
-                strokeWidth="9"
+          {/* hero card: bob on the outer wrapper, enter on the inner wrapper */}
+          <div
+            style={{
+              width: 700,
+              height: 315,
+              transform: `translateY(${bobY}px)`,
+            }}
+          >
+            <div
+              style={{
+                ...riseStyle(cardIn, 30),
+                width: 700,
+                height: 315,
+                perspective: '1400px',
+              }}
+            >
+              <PhysicalPrCard
+                diffProgress={diffP}
+                owner="none"
+                state="open"
+                width={700}
+                tiltX={5}
+                tiltY={-6}
               />
-              {TICKS.map((t, i) => (
-                <line
-                  key={i}
-                  x1={t.x1}
-                  y1={t.y1}
-                  x2={t.x2}
-                  y2={t.y2}
-                  stroke={AMBER}
-                  strokeWidth="5"
-                  strokeLinecap="round"
-                />
-              ))}
-              <line
-                x1="110"
-                y1="110"
-                x2="110"
-                y2="42"
-                stroke={RED}
-                strokeWidth="9"
-                strokeLinecap="round"
-                transform={`rotate(${handDeg} 110 110)`}
-              />
-              <circle cx="110" cy="110" r="10" fill={AMBER} />
-            </svg>
+            </div>
           </div>
 
-          <div>
-            <div
+          {/* callout: spaced label + drawn leader line + endpoint dot */}
+          <div
+            style={{
+              marginTop: 44,
+              width: 700,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 16,
+              opacity: calloutIn,
+            }}
+          >
+            <span
               style={{
-                ...riseStyle(numIn, 16),
-                transform: `translateY(${(1 - numIn) * 16}px) scale(${numScale})`,
-                transformOrigin: 'left center',
-                fontFamily: headingFontFamily,
-                fontWeight: 700,
-                fontSize: 156,
-                lineHeight: '156px',
-                color: RED,
-                fontVariantNumeric: 'tabular-nums',
-                whiteSpace: 'nowrap',
-              }}
-            >
-              {`${fmtNum(waitVal, 1)}×`}
-            </div>
-            <div
-              style={{
-                ...riseStyle(labelIn, 14),
-                marginTop: 10,
                 fontFamily: monoFontFamily,
                 fontWeight: 700,
-                fontSize: 27,
+                fontSize: 24,
                 letterSpacing: 4,
-                color: MUTED,
+                color: '#E8EAE8',
                 whiteSpace: 'nowrap',
               }}
             >
-              TIMES LONGER WAITING
+              WAIT — 4.6× LONGER
+            </span>
+            <span
+              style={{
+                display: 'block',
+                width: 180,
+                height: 2,
+                flexShrink: 0,
+                backgroundColor: 'rgba(255,255,255,0.7)',
+                transform: `scaleX(${leaderIn})`,
+                transformOrigin: 'left center',
+              }}
+            />
+            <span
+              style={{
+                display: 'block',
+                width: 10,
+                height: 10,
+                borderRadius: '50%',
+                backgroundColor: '#FFFFFF',
+                flexShrink: 0,
+              }}
+            />
+          </div>
+
+          {/* wait counter row: amber clock + giant lime number, left-aligned */}
+          <div
+            style={{
+              marginTop: 28,
+              width: 700,
+              display: 'flex',
+              alignItems: 'center',
+              gap: 30,
+              opacity: numIn,
+            }}
+          >
+            <svg
+              width={150}
+              height={150}
+              viewBox="0 0 150 150"
+              style={{flexShrink: 0}}
+            >
+              <circle
+                cx={75}
+                cy={75}
+                r={68}
+                fill="none"
+                stroke={AMBER}
+                strokeWidth={7}
+              />
+              <g transform={`rotate(${handDeg} 75 75)`}>
+                <line
+                  x1={75}
+                  y1={75}
+                  x2={75}
+                  y2={32}
+                  stroke={AMBER}
+                  strokeWidth={7}
+                  strokeLinecap="round"
+                />
+              </g>
+              <circle cx={75} cy={75} r={7} fill={AMBER} />
+            </svg>
+            <div
+              style={{
+                fontFamily: headingFontFamily,
+                fontWeight: 700,
+                fontSize: 150,
+                lineHeight: '150px',
+                color: LIME,
+                fontVariantNumeric: 'tabular-nums',
+                transform: `scale(${numScale})`,
+                transformOrigin: 'left center',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {waitVal.toFixed(1)}×
             </div>
           </div>
         </div>

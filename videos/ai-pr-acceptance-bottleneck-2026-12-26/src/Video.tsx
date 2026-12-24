@@ -3,9 +3,9 @@ import {
   AbsoluteFill,
   Audio,
   Sequence,
-  interpolate,
   staticFile,
   useCurrentFrame,
+  useVideoConfig,
 } from 'remotion';
 import {BEATS, DURATION_IN_FRAMES} from './constants';
 import {CAPTION_CHUNKS, CAPTION_OVERRIDES, NEGATIVE_WORDS} from './captions';
@@ -34,49 +34,53 @@ const SCENE_COMPONENTS = [
 
 /** Per-video runtime data handed to scene components via useVideoSpec(). */
 const SPEC: VideoSpec = {
+  cue,
   beats: BEATS,
-  totalFrames: DURATION_IN_FRAMES,
   captionChunks: CAPTION_CHUNKS,
   captionOverrides: CAPTION_OVERRIDES,
   negativeWords: NEGATIVE_WORDS,
-  cue,
+  totalFrames: DURATION_IN_FRAMES,
   audioSrc: 'videos/ai-pr-acceptance-bottleneck-2026-12-26/audio/mix_final.wav',
 };
 
-/** Deterministic pseudo-random fraction in [0, 1) from a seed (sin hash). */
-const frac = (n: number): number => n - Math.floor(n);
-const hash01 = (seed: number): number =>
-  frac(Math.abs(Math.sin(seed) * 43758.5453));
+const LIME = '#C7FC48';
+const NEGATIVE = '#FF5A3C';
+
+const hash01 = (n: number): number => {
+  const s = Math.sin(n) * 43758.5453;
+  return s - Math.floor(s);
+};
 
 /**
- * Dust motes: 26 deterministic dots drifting up inside a 480px band at the
- * top of the frame. Position/opacity are precomputed from sin-hash seeds so
- * every render (and every viewer) sees the identical field; per-frame work
- * is a single modular rise + compositor transform only.
+ * Dust motes: 26 deterministic dots drifting inside a 480px band at the top
+ * of the frame. Position/opacity are precomputed from sin-hash seeds so the
+ * render is frame-stable. Each dot translates Y on a wrap cycle:
+ * y = (offset + frame * speed) % 480, applied via transform (top: 0).
  */
 const DUST_BAND_H = 480;
 const DUST = Array.from({length: 26}, (_, i) => ({
   x: hash01(i * 12.9898 + 78.233) * 1080,
-  size: 3 + Math.round(hash01(i * 7.13 + 3.1) * 2),
+  size: 2 + Math.round(hash01(i * 7.13 + 3.1) * 3),
   speed: 0.35 + hash01(i * 26.651 + 13.7) * 0.9,
   offset: hash01(i * 39.425 + 5.5) * DUST_BAND_H,
-  opacity: 0.25 + hash01(i * 17.3 + 9.2) * 0.35,
-  amber: i % 3 === 0,
+  opacity: 0.2 + hash01(i * 17.3 + 9.2) * 0.35,
+  color: i % 3 === 0 ? '#F5A623' : '#FFFFFF',
 }));
 
 /**
- * Dark-cinematic caption mapping (bottom overlay, no Green Box):
+ * Top karaoke captions (no Green Box):
  * - Active split index = last i with cue(beatId, i) <= local frame. cue()
  *   indexes timeline.json words, and CAPTION_OVERRIDES keep split and
- *   timeline indices aligned (each override at split index i carries the
- *   text spoken by timeline token i — e.g. delay2 split 11 shows "30 days",
- *   split 12 shows "AI"), so identity mapping is correct and matches the
- *   shared CaptionTrack timing. The hidden delay2 tail (override null at
- *   split 23) walks back to the last visible word, as in CaptionTrack.
- * - The current chunk is the CAPTION_CHUNKS range containing the active
- *   split index; it mounts with an enterAt settle on its first word's cue.
- * - Negative words (NEGATIVE_WORDS) render #FF6B6B; the active one gets a
- *   red glow underline. Past words dim, future words stay bright.
+ *   timeline indices aligned (the delay2 override remaps visible text only),
+ *   so this identity timing matches the shared CaptionTrack.
+ * - Current chunk only, from CAPTION_CHUNKS[beatId]; renders nothing before
+ *   the beat's first word (active < 0). A hidden word (override null) keeps
+ *   the previous visible word active and renders no token.
+ * - Past words #D8D8D8, future words #9AA3AD, active word lime bold 800
+ *   scaled 1.12 with an underline sweep (enterAt on the active word's cue).
+ * - Negative words (NEGATIVE_WORDS) render #FF5A3C when active or past
+ *   (instead of lime/grey); the active negative word's underline is red too.
+ * - Chunk settles in with enterAt opacity/translateY(6px) on chunk start.
  */
 const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   const frame = useCurrentFrame();
@@ -114,6 +118,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   while (activeVisible >= start && overrides[activeVisible] === null) {
     activeVisible--;
   }
+  const underlineP = enterAt(frame, cue(beat.id, activeVisible), 8);
 
   return (
     <div
@@ -121,7 +126,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
         position: 'absolute',
         left: 0,
         right: 0,
-        bottom: 90,
+        top: 150,
         display: 'flex',
         justifyContent: 'center',
         pointerEvents: 'none',
@@ -131,60 +136,65 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
       <div
         style={{
           maxWidth: 880,
+          textAlign: 'center',
+          fontFamily: headingFontFamily,
+          fontSize: 44,
+          lineHeight: '52px',
+          letterSpacing: 0,
+          opacity: enter,
+          transform: `translateY(${(1 - enter) * 6}px)`,
           display: 'flex',
           flexWrap: 'wrap',
           justifyContent: 'center',
-          alignItems: 'baseline',
-          columnGap: 18,
-          rowGap: 8,
-          fontFamily: headingFontFamily,
-          fontSize: 44,
-          letterSpacing: 0,
-          lineHeight: 1.15,
-          textAlign: 'center',
-          opacity: enter,
-          transform: `translateY(${(1 - enter) * 14}px)`,
+          columnGap: 14,
         }}
       >
         {Array.from({length: end - start + 1}, (_, k) => start + k).map(
-          (gi) => {
-            const ov = overrides[gi];
-            if (ov === null) {
+          (i) => {
+            const override = overrides[i];
+            if (override === null) {
               return null;
             }
-            const text = ov ?? tokens[gi];
-            const isActive = gi === activeVisible;
-            const isPast = gi < active;
-            const isNegative = negatives.includes(gi);
-            const color = isNegative
-              ? isPast && !isActive
-                ? 'rgba(255,107,107,0.6)'
-                : '#FF6B6B'
-              : isActive
-                ? '#FFFFFF'
-                : isPast
-                  ? 'rgba(255,255,255,0.38)'
-                  : 'rgba(255,255,255,0.75)';
+            const text = override ?? tokens[i];
+            const isActive = i === activeVisible;
+            const isPast = i < activeVisible;
+            const isNegative = negatives.includes(i);
+            const color =
+              isNegative && (isActive || isPast)
+                ? NEGATIVE
+                : isActive
+                  ? LIME
+                  : isPast
+                    ? '#D8D8D8'
+                    : '#9AA3AD';
             return (
               <span
-                key={`${chunkIndex}-${gi}`}
+                key={i}
                 style={{
                   display: 'inline-block',
+                  position: 'relative',
                   color,
-                  fontWeight: isActive ? 700 : 600,
-                  transform: isActive ? 'scale(1.14)' : 'none',
+                  fontWeight: isActive ? 800 : 600,
+                  transform: isActive ? 'scale(1.12)' : 'none',
                   transformOrigin: 'center center',
-                  borderBottom:
-                    isActive && isNegative
-                      ? '3px solid #FF6B6B'
-                      : '3px solid transparent',
-                  textShadow:
-                    isActive && isNegative
-                      ? '0 0 18px rgba(255,107,107,0.55)'
-                      : '0 2px 12px rgba(0,0,0,0.45)',
                 }}
               >
                 {text}
+                {isActive ? (
+                  <span
+                    style={{
+                      position: 'absolute',
+                      left: 0,
+                      right: 0,
+                      bottom: -8,
+                      height: 4,
+                      borderRadius: 2,
+                      backgroundColor: isNegative ? NEGATIVE : LIME,
+                      transform: `scaleX(${underlineP})`,
+                      transformOrigin: 'left center',
+                    }}
+                  />
+                ) : null}
               </span>
             );
           },
@@ -194,9 +204,10 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
   );
 };
 
-/** Static dark-cinematic backdrop: glows, perspective grid floor, dust. */
-const Backdrop: FC<{frame: number}> = ({frame}) => {
-  const gridShift = (frame * 0.3) % 44;
+/** Static near-black backdrop: glows, perspective grid floor, dust. */
+const Backdrop: FC = () => {
+  const frame = useCurrentFrame();
+
   return (
     <>
       {/* Amber glow, top-right (static). */}
@@ -205,7 +216,7 @@ const Backdrop: FC<{frame: number}> = ({frame}) => {
           position: 'absolute',
           inset: 0,
           background:
-            'radial-gradient(900px 800px at 92% 0%, rgba(255,166,66,0.16), rgba(255,166,66,0) 65%)',
+            'radial-gradient(900px 800px at 92% 0%, rgba(199,252,72,0.10), rgba(199,252,72,0) 65%)',
         }}
       />
       {/* Blue glow, bottom-left (static). */}
@@ -214,29 +225,28 @@ const Backdrop: FC<{frame: number}> = ({frame}) => {
           position: 'absolute',
           inset: 0,
           background:
-            'radial-gradient(900px 820px at 0% 100%, rgba(59,108,255,0.18), rgba(59,108,255,0) 65%)',
+            'radial-gradient(900px 820px at 0% 100%, rgba(26,33,43,0.55), rgba(26,33,43,0) 65%)',
         }}
       />
-      {/* Perspective grid floor creeping toward the viewer (bottom third). */}
+      {/* Perspective grid floor, creeping toward the viewer via transform. */}
       <div
         style={{
           position: 'absolute',
-          left: '50%',
-          top: '60%',
-          width: 1600,
-          height: 760,
-          marginLeft: -800,
+          bottom: -60,
+          height: 620,
+          width: '140%',
+          left: '-20%',
           backgroundImage:
-            'linear-gradient(rgba(255,255,255,0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.07) 1px, transparent 1px)',
+            'linear-gradient(rgba(255,255,255,0.13) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.13) 1px, transparent 1px)',
           backgroundSize: '44px 44px',
-          transform: `translateY(${-gridShift}px) perspective(600px) rotateX(62deg) scale(2.2)`,
-          transformOrigin: '50% 100%',
+          transformOrigin: 'bottom center',
+          transform: `perspective(620px) rotateX(63deg) translateY(${-(frame * 0.35 % 44)}px)`,
           WebkitMaskImage:
-            'linear-gradient(to bottom, transparent 0%, black 38%)',
-          maskImage: 'linear-gradient(to bottom, transparent 0%, black 38%)',
+            'linear-gradient(to bottom, transparent 0%, black 48%)',
+          maskImage: 'linear-gradient(to bottom, transparent 0%, black 48%)',
         }}
       />
-      {/* Rising dust motes (top band, overflow hidden). */}
+      {/* Dust band at the top of the frame. */}
       <div
         style={{
           position: 'absolute',
@@ -248,22 +258,20 @@ const Backdrop: FC<{frame: number}> = ({frame}) => {
         }}
       >
         {DUST.map((dot, i) => {
-          const travelled =
-            (frame * dot.speed + dot.offset) % DUST_BAND_H;
-          const y = DUST_BAND_H - travelled;
+          const y = (dot.offset + frame * dot.speed) % DUST_BAND_H;
           return (
             <div
               key={i}
               style={{
                 position: 'absolute',
-                left: 0,
+                left: dot.x,
                 top: 0,
                 width: dot.size,
                 height: dot.size,
                 borderRadius: '50%',
-                backgroundColor: dot.amber ? '#FFB35C' : '#FFFFFF',
+                backgroundColor: dot.color,
                 opacity: dot.opacity,
-                transform: `translate3d(${dot.x}px, ${y}px, 0)`,
+                transform: `translateY(${y}px)`,
               }}
             />
           );
@@ -275,17 +283,13 @@ const Backdrop: FC<{frame: number}> = ({frame}) => {
 
 export const Video: FC = () => {
   const frame = useCurrentFrame();
-  const progress = interpolate(
-    frame,
-    [0, DURATION_IN_FRAMES],
-    [0, 1],
-    {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'},
-  );
+  const {durationInFrames} = useVideoConfig();
+  const progress = Math.min(1, frame / Math.max(1, durationInFrames));
 
   return (
     <VideoSpecProvider spec={SPEC}>
-      <AbsoluteFill style={{backgroundColor: '#070B16', overflow: 'hidden'}}>
-        <Backdrop frame={frame} />
+      <AbsoluteFill style={{backgroundColor: '#06090F', overflow: 'hidden'}}>
+        <Backdrop />
         {BEATS.map((beat, i) => {
           const Component = SCENE_COMPONENTS[i];
           return (
@@ -299,7 +303,7 @@ export const Video: FC = () => {
             </Sequence>
           );
         })}
-        {/* 3px progress hairline at the very top (blue -> amber). */}
+        {/* Progress hairline. */}
         <div
           style={{
             position: 'absolute',
@@ -314,7 +318,7 @@ export const Video: FC = () => {
             style={{
               width: '100%',
               height: '100%',
-              background: 'linear-gradient(90deg, #5B8CFF, #FFB35C)',
+              background: 'linear-gradient(90deg, #9AA3AD, #C7FC48)',
               transform: `scaleX(${progress})`,
               transformOrigin: 'left center',
             }}
