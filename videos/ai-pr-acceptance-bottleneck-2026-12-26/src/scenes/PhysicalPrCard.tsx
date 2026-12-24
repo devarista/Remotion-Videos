@@ -20,9 +20,9 @@ export interface PhysicalPrCardProps {
 const DIFF_WIDTHS = [410, 290, 460, 230];
 const DIFF_SIGNS = ['+', '−', '+', '+'] as const;
 
-const LIME = '#C7FC48';
-const AMBER = '#E8B34B';
-const RED = '#FF5A3C';
+const LIME = '#FF8A3D';
+const AMBER = '#C9855B';
+const RED = '#EA868E';
 
 /**
  * Metallic PR slab for the v3 example-style format. Rendered at a fixed
@@ -52,7 +52,7 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
         height: 252,
         transform: `scale(${scale}) rotateX(${tiltX}deg) rotateY(${tiltY}deg)`,
         transformOrigin: 'top left',
-        background: 'linear-gradient(145deg,#1B212B,#0D1219 55%,#151B24)',
+        background: 'linear-gradient(145deg,#26262A,#171717 55%,#1E1E1E)',
         border: '1.5px solid rgba(255,255,255,0.14)',
         borderRadius: 18,
         boxShadow:
@@ -85,21 +85,21 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
             width: 44,
             height: 44,
             borderRadius: 12,
-            backgroundColor: '#1A212B',
+            backgroundColor: '#26262A',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
             flexShrink: 0,
           }}
         >
-          <GitPullRequest size={26} weight="bold" color="#E8EAE8" />
+          <GitPullRequest size={26} weight="bold" color="#EDEDED" />
         </span>
         <span
           style={{
             fontFamily: monoFontFamily,
             fontWeight: 700,
             fontSize: 23,
-            color: '#E8EAE8',
+            color: '#EDEDED',
             whiteSpace: 'nowrap',
           }}
         >
@@ -115,8 +115,8 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
             fontWeight: 700,
             fontSize: 20,
             letterSpacing: 1,
-            color: merged ? '#0A0F05' : '#9AA3AD',
-            backgroundColor: merged ? LIME : '#1A212B',
+            color: merged ? '#0A0F05' : '#A3A3A3',
+            backgroundColor: merged ? LIME : '#26262A',
             borderRadius: 999,
             padding: '5px 14px',
             whiteSpace: 'nowrap',
@@ -134,7 +134,7 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
           fontWeight: 700,
           fontSize: 31,
           lineHeight: '34px',
-          color: '#E8EAE8',
+          color: '#EDEDED',
           marginTop: 12,
           whiteSpace: 'nowrap',
         }}
@@ -189,8 +189,8 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
                     transform: `scaleX(${p})`,
                     transformOrigin: 'left center',
                     backgroundColor: minus
-                      ? 'rgba(255,90,60,0.7)'
-                      : 'rgba(199,252,72,0.85)',
+                      ? 'rgba(234,134,142,0.7)'
+                      : 'rgba(255,138,61,0.85)',
                   }}
                 />
               </span>
@@ -218,7 +218,7 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
             style={{
               height: 12,
               borderRadius: 6,
-              backgroundColor: '#1A212B',
+              backgroundColor: '#26262A',
               overflow: 'hidden',
             }}
           >
@@ -229,7 +229,7 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
                 borderRadius: 6,
                 transform: 'scaleX(0.78)',
                 transformOrigin: 'left center',
-                backgroundColor: merged ? LIME : '#9AA3AD',
+                backgroundColor: merged ? LIME : '#A3A3A3',
               }}
             />
           </div>
@@ -237,7 +237,7 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
             style={{
               fontFamily: monoFontFamily,
               fontSize: 17,
-              color: '#9AA3AD',
+              color: '#A3A3A3',
               marginTop: 5,
               whiteSpace: 'nowrap',
             }}
@@ -276,8 +276,8 @@ export const PhysicalPrCard: FC<PhysicalPrCardProps> = ({
               fontSize: 19,
               letterSpacing: 1,
               color: AMBER,
-              backgroundColor: 'rgba(232,179,75,0.08)',
-              border: '2px dashed rgba(232,179,75,0.6)',
+              backgroundColor: 'rgba(201,133,91,0.08)',
+              border: '2px dashed rgba(201,133,91,0.6)',
               borderRadius: 999,
               padding: '7px 14px',
               whiteSpace: 'nowrap',

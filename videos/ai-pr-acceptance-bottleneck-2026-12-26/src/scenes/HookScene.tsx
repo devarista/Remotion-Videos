@@ -11,8 +11,8 @@ import {BEATS} from '../constants';
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
-const AMBER = '#E8B34B';
+const LIME = '#FF8A3D';
+const AMBER = '#C9855B';
 
 /**
  * HOOK — v3 example style. The metallic PR card floats center-frame while
@@ -111,7 +111,7 @@ export const HookScene: FC = () => {
                 fontWeight: 700,
                 fontSize: 24,
                 letterSpacing: 4,
-                color: '#E8EAE8',
+                color: '#EDEDED',
                 whiteSpace: 'nowrap',
               }}
             >

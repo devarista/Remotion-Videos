@@ -12,8 +12,8 @@ import {BEATS} from '../constants';
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
-const INK = '#E8EAE8';
+const LIME = '#FF8A3D';
+const INK = '#EDEDED';
 
 const CARD_W = 520;
 const CARD_H = (252 * CARD_W) / 560;
@@ -183,13 +183,13 @@ export const AnswerScene: FC = () => {
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'center',
-                  backgroundColor: '#1A212B',
+                  backgroundColor: '#26262A',
                   border: '1.5px solid rgba(255,255,255,0.25)',
                   boxShadow:
                     'inset 0 1px 0 rgba(232,234,232,0.25), 0 18px 40px rgba(0,0,0,0.45)',
                 }}
               >
-                <User size={52} weight="regular" color="#E8EAE8" />
+                <User size={52} weight="regular" color="#EDEDED" />
               </div>
               <div
                 style={{
@@ -198,7 +198,7 @@ export const AnswerScene: FC = () => {
                   fontWeight: 700,
                   fontSize: 20,
                   letterSpacing: 3,
-                  color: '#9AA3AD',
+                  color: '#A3A3A3',
                 }}
               >
                 REVIEWER
@@ -212,7 +212,7 @@ export const AnswerScene: FC = () => {
               <polyline
                 points={ECG_POINTS}
                 fill="none"
-                stroke="rgba(199,252,72,0.18)"
+                stroke="rgba(255,138,61,0.18)"
                 strokeWidth="4"
                 strokeLinejoin="round"
                 strokeLinecap="round"
@@ -234,7 +234,7 @@ export const AnswerScene: FC = () => {
                     cx={dotX}
                     cy={35}
                     r={13}
-                    fill="rgba(199,252,72,0.28)"
+                    fill="rgba(255,138,61,0.28)"
                     opacity={dotPulse}
                   />
                   <circle cx={dotX} cy={35} r={6} fill={LIME} opacity={dotPulse} />
@@ -264,7 +264,7 @@ export const AnswerScene: FC = () => {
                 width: 420,
                 height: 16,
                 borderRadius: 999,
-                backgroundColor: '#1A212B',
+                backgroundColor: '#26262A',
                 overflow: 'hidden',
               }}
             >

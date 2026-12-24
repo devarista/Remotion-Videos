@@ -11,10 +11,10 @@ import {BEATS} from '../constants';
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
-const RED = '#FF5A3C';
-const MUTED = '#9AA3AD';
-const INK = '#E8EAE8';
+const LIME = '#FF8A3D';
+const RED = '#EA868E';
+const MUTED = '#A3A3A3';
+const INK = '#EDEDED';
 
 /** 560x252 base box scaled down to a rendered width. */
 const H = (w: number): number => (252 * w) / 560;
@@ -100,7 +100,7 @@ const TwinColumn: FC<TwinColumnProps> = ({
           width: 10,
           height: 10,
           borderRadius: '50%',
-          backgroundColor: '#E8EAE8',
+          backgroundColor: '#EDEDED',
           opacity: leaderP,
           transform: 'translateX(-50%)',
         }}
@@ -147,7 +147,7 @@ const TwinColumn: FC<TwinColumnProps> = ({
         width: '100%',
         height: 18,
         borderRadius: 999,
-        backgroundColor: '#1A212B',
+        backgroundColor: '#26262A',
         opacity: barOpacity,
         overflow: 'hidden',
       }}
@@ -207,7 +207,9 @@ export const Delay2Scene: FC = () => {
   const aiBarP = 0.327 * easeProgress(frame, cAi, 27);
 
   const growP = easeProgress(frame, cLarger, 15);
-  const aiW = Math.round(350 + (470 - 350) * growP);
+  // Constant total: AI grows +110 while manual shrinks -110, pair stays centered.
+  const aiW = Math.round(350 + growP * 110);
+  const manualW = Math.round(350 - growP * 110);
 
   const chipPop = springPop(frame, fps, c26, 14, 240, 0.6);
 
@@ -261,14 +263,15 @@ export const Delay2Scene: FC = () => {
           <div
             style={{
               marginTop: 34,
-              width: 900,
+              width: 740,
               display: 'flex',
               alignItems: 'flex-end',
+              justifyContent: 'center',
               gap: 40,
             }}
           >
             <TwinColumn
-              width={350}
+              width={manualW}
               label="MANUAL PRs"
               labelP={manualLabelIn}
               leaderP={manualLeaderP}

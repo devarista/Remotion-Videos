@@ -13,7 +13,7 @@ import {BEATS} from '../constants';
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
+const LIME = '#FF8A3D';
 
 /**
  * DELAY 1 — v3 example style. The wrong-belief panel lands on "slowly" and
@@ -53,8 +53,9 @@ export const Delay1Scene: FC = () => {
   const headingIn = enterAt(frame, cWait, 12);
 
   const laneIn = enterAt(frame, cThe, 14);
-  const ghost1In = enterAt(frame, cThe, 12);
-  const ghost2In = enterAt(frame, cThe + 8, 12);
+  // Stacking animation: ghost cards slide in one-by-one behind the hero
+  // card on "queue", staggered 7f apart (full opacity once stacked).
+  const ghostPs = [0, 1, 2].map((i) => easeProgress(frame, cQueue + i * 7, 14));
 
   const lanePulse = 1 + 0.06 * hit(frame, cNobody, 8, 0.5);
 
@@ -95,7 +96,7 @@ export const Delay1Scene: FC = () => {
               overflow: 'hidden',
               width: 876,
               height: 210,
-              backgroundColor: '#12181F',
+              backgroundColor: '#1E1E1E',
               border: '1.5px solid rgba(255,255,255,0.14)',
               borderRadius: 18,
               padding: '28px 34px',
@@ -109,7 +110,7 @@ export const Delay1Scene: FC = () => {
                   fontWeight: 700,
                   fontSize: 21,
                   letterSpacing: 3,
-                  color: '#9AA3AD',
+                  color: '#A3A3A3',
                   whiteSpace: 'nowrap',
                   opacity: kickerIn,
                 }}
@@ -123,7 +124,7 @@ export const Delay1Scene: FC = () => {
                   fontWeight: 700,
                   fontSize: 44,
                   lineHeight: '52px',
-                  color: '#E8EAE8',
+                  color: '#EDEDED',
                 }}
               >
                 Reviewers read AI code slowly
@@ -166,7 +167,7 @@ export const Delay1Scene: FC = () => {
                 letterSpacing: 2,
                 color: LIME,
                 backgroundColor: 'transparent',
-                border: '1.5px solid rgba(199,252,72,0.5)',
+                border: '1.5px solid rgba(255,138,61,0.5)',
                 borderRadius: 999,
                 padding: '9px 20px',
                 whiteSpace: 'nowrap',
@@ -181,7 +182,7 @@ export const Delay1Scene: FC = () => {
                 fontWeight: 700,
                 fontSize: 42,
                 lineHeight: '48px',
-                color: '#E8EAE8',
+                color: '#EDEDED',
                 whiteSpace: 'nowrap',
               }}
             >
@@ -208,36 +209,32 @@ export const Delay1Scene: FC = () => {
                 transformOrigin: 'center center',
               }}
             >
-              {/* ghost slab 1 */}
-              <div
-                style={{
-                  position: 'absolute',
-                  left: 18,
-                  top: 14,
-                  width: 660,
-                  height: 297,
-                  borderRadius: 18,
-                  backgroundColor: '#12181F',
-                  border: '1.5px solid rgba(255,255,255,0.14)',
-                  opacity: ghost1In * 0.9,
-                  transform: `translateY(${(1 - ghost1In) * 18}px)`,
-                }}
-              />
-              {/* ghost slab 2 */}
-              <div
-                style={{
-                  position: 'absolute',
-                  left: 36,
-                  top: 28,
-                  width: 660,
-                  height: 297,
-                  borderRadius: 18,
-                  backgroundColor: '#12181F',
-                  border: '1.5px solid rgba(255,255,255,0.14)',
-                  opacity: ghost2In * 0.6,
-                  transform: `translateY(${(1 - ghost2In) * 18}px)`,
-                }}
-              />
+              {/* ghost slabs: slide in and stack behind the hero card on
+                  "queue", staggered — full opacity once stacked */}
+              {[
+                [12, 9],
+                [24, 18],
+                [36, 27],
+              ].map(([gx, gy], i) => {
+                const p = ghostPs[i];
+                return (
+                  <div
+                    key={i}
+                    style={{
+                      position: 'absolute',
+                      left: gx,
+                      top: gy,
+                      width: 660,
+                      height: 297,
+                      borderRadius: 18,
+                      backgroundColor: '#1E1E1E',
+                      border: '1.5px solid rgba(255,255,255,0.18)',
+                      opacity: p,
+                      transform: `translate(${(1 - p) * 84}px, ${(1 - p) * -36}px)`,
+                    }}
+                  />
+                );
+              })}
               {/* hero card */}
               <div style={{position: 'absolute', left: 0, top: 0}}>
                 <PhysicalPrCard
@@ -281,7 +278,7 @@ export const Delay1Scene: FC = () => {
                   fontWeight: 700,
                   fontSize: 24,
                   letterSpacing: 4,
-                  color: '#E8EAE8',
+                  color: '#EDEDED',
                   whiteSpace: 'nowrap',
                 }}
               >

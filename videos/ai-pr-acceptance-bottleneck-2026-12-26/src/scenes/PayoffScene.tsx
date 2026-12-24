@@ -19,7 +19,7 @@ import {
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
+const LIME = '#FF8A3D';
 const SECOND_W = 240;
 const SECOND_H = Math.round((252 * SECOND_W) / 560);
 const CARD_TOP = 72;
@@ -81,9 +81,14 @@ export const PayoffScene: FC = () => {
   const tagPop = springPop(frame, fps, cOwner, 12, 230, 0.55);
   const sparkP = enterAt(frame, cMoves, 16);
 
-  const mainW = Math.round(540 - splitP * 130);
+  const mainW = Math.round(540 - splitP * 200);
   const mainH = Math.round((252 * mainW) / 560);
-  const secondX = Math.round(splitP * 24);
+  const secondW = Math.round(SECOND_W + splitP * 100);
+  const secondH = Math.round((252 * secondW) / 560);
+  // Equal pair (340 + 340) after split, group always centered in the 876 stage.
+  const groupW = mainW + Math.round(splitP * (24 + secondW));
+  const mainLeft = Math.round((876 - groupW) / 2);
+  const secondX = 0;
   const state = merged ? 'merged' : 'open';
   const owner = ownerOn ? 'attached' : 'none';
 
@@ -93,8 +98,8 @@ export const PayoffScene: FC = () => {
     fontSize: 24,
     letterSpacing: 1,
     color: LIME,
-    backgroundColor: 'rgba(13,16,22,0.72)',
-    border: '1.5px solid rgba(199,252,72,0.4)',
+    backgroundColor: 'rgba(23,23,23,0.72)',
+    border: '1.5px solid rgba(255,138,61,0.4)',
     borderRadius: 999,
     padding: '10px 22px',
     whiteSpace: 'nowrap' as const,
@@ -128,7 +133,7 @@ export const PayoffScene: FC = () => {
               style={{
                 ...riseStyle(cardIn, 22),
                 position: 'absolute',
-                left: 0,
+                left: mainLeft,
                 top: CARD_TOP,
                 width: mainW,
                 height: mainH,
@@ -145,10 +150,10 @@ export const PayoffScene: FC = () => {
             <div
               style={{
                 position: 'absolute',
-                left: 436,
+                left: mainLeft + mainW + 24,
                 top: CARD_TOP,
-                width: SECOND_W,
-                height: SECOND_H,
+                width: secondW,
+                height: secondH,
                 opacity: splitP,
                 transform: `translate(${secondX}px, ${(1 - splitP) * 14}px)`,
               }}
@@ -157,14 +162,14 @@ export const PayoffScene: FC = () => {
                 diffProgress={1}
                 owner="attached"
                 state={state}
-                width={SECOND_W}
+                width={secondW}
               />
             </div>
             {/* swinging owner price-tag on a string to the card corner */}
             <div
               style={{
                 position: 'absolute',
-                left: mainW - 30,
+                left: mainLeft + mainW - 30,
                 top: CARD_TOP - 78,
                 width: 210,
                 height: 64,
@@ -217,7 +222,7 @@ export const PayoffScene: FC = () => {
                     width: 14,
                     height: 14,
                     borderRadius: '50%',
-                    backgroundColor: '#0B0F14',
+                    backgroundColor: '#1A1A1A',
                     border: '2px solid rgba(11,15,20,0.55)',
                     boxSizing: 'border-box',
                   }}
@@ -228,7 +233,7 @@ export const PayoffScene: FC = () => {
                     fontWeight: 700,
                     fontSize: 25,
                     letterSpacing: 1,
-                    color: '#10150A',
+                    color: '#221105',
                     whiteSpace: 'nowrap',
                   }}
                 >
@@ -240,13 +245,13 @@ export const PayoffScene: FC = () => {
             <div
               style={{
                 position: 'absolute',
-                left: mainW - 46,
+                left: mainLeft + mainW - 46,
                 top: CARD_TOP + mainH - 46,
                 width: 92,
                 height: 92,
                 borderRadius: 46,
                 backgroundColor: LIME,
-                boxShadow: '0 0 32px rgba(199,252,72,0.45)',
+                boxShadow: '0 0 32px rgba(255,138,61,0.45)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
@@ -260,7 +265,7 @@ export const PayoffScene: FC = () => {
                 <path
                   d="M18 54 L42 78 L82 26"
                   fill="none"
-                  stroke="#0B1206"
+                  stroke="#221105"
                   strokeWidth={13}
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -272,7 +277,7 @@ export const PayoffScene: FC = () => {
               <div
                 style={{
                   position: 'absolute',
-                  left: mainW - 70,
+                  left: mainLeft + mainW - 70,
                   top: CARD_TOP + mainH - 46,
                   width: 140,
                   height: 92,
@@ -321,7 +326,7 @@ export const PayoffScene: FC = () => {
               fontWeight: 700,
               fontSize: 40,
               lineHeight: '48px',
-              color: '#F4F7FF',
+              color: '#EDEDED',
               whiteSpace: 'nowrap',
             }}
           >

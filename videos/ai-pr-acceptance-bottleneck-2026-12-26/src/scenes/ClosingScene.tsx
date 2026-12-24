@@ -13,8 +13,8 @@ import {
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
-const AMBER = '#E8B34B';
+const LIME = '#FF8A3D';
+const AMBER = '#C9855B';
 const CARD_W = 400;
 const CARD_H = Math.round((252 * CARD_W) / 560);
 
@@ -81,8 +81,8 @@ export const ClosingScene: FC = () => {
                   fontSize: 26,
                   letterSpacing: 3,
                   color: LIME,
-                  backgroundColor: 'rgba(199,252,72,0.08)',
-                  border: '1.5px solid rgba(199,252,72,0.4)',
+                  backgroundColor: 'rgba(255,138,61,0.08)',
+                  border: '1.5px solid rgba(255,138,61,0.4)',
                   borderRadius: 999,
                   padding: '10px 24px',
                   whiteSpace: 'nowrap',
@@ -105,12 +105,12 @@ export const ClosingScene: FC = () => {
               <div
                 style={{
                   position: 'absolute',
-                  left: 0,
+                  left: '50%',
                   top: 8,
                   width: CARD_W,
                   height: CARD_H,
-                  transform: `translateX(${exitP * 260}px)`,
-                  opacity: 1 - exitP * 0.88,
+                  transform: `translateX(calc(-50% + ${exitP * 560}px))`,
+                  opacity: 1,
                 }}
               >
                 <PhysicalPrCard
@@ -120,25 +120,25 @@ export const ClosingScene: FC = () => {
                   width={CARD_W}
                 />
               </div>
-              <div
-                style={{
-                  position: 'absolute',
-                  left: 0,
-                  bottom: 12,
-                  display: 'flex',
-                  gap: 12,
-                  opacity: queueIn,
-                  transform: `translateX(${-creep}px)`,
-                  fontFamily: monoFontFamily,
-                  fontSize: 20,
-                  color: AMBER,
-                  fontWeight: 700,
-                  letterSpacing: 2,
-                  whiteSpace: 'nowrap',
-                }}
-              >
-                QUEUE → PR #4822 WAITING · PR #4823 WAITING
-              </div>
+              {/* queue text lives below the lane (moved out — no overlap) */}
+            </div>
+
+            <div
+              style={{
+                marginTop: 16,
+                display: 'flex',
+                gap: 12,
+                opacity: queueIn,
+                transform: `translateX(${-creep}px)`,
+                fontFamily: monoFontFamily,
+                fontSize: 20,
+                color: AMBER,
+                fontWeight: 700,
+                letterSpacing: 2,
+                whiteSpace: 'nowrap',
+              }}
+            >
+              QUEUE → PR #4822 WAITING · PR #4823 WAITING
             </div>
 
             <div
@@ -149,7 +149,7 @@ export const ClosingScene: FC = () => {
                 fontWeight: 700,
                 fontSize: 56,
                 lineHeight: '68px',
-                color: '#F4F7FF',
+                color: '#EDEDED',
                 maxWidth: 760,
               }}
             >

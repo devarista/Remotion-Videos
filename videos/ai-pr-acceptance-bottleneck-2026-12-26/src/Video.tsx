@@ -43,8 +43,8 @@ const SPEC: VideoSpec = {
   audioSrc: 'videos/ai-pr-acceptance-bottleneck-2026-12-26/audio/mix_final.wav',
 };
 
-const LIME = '#C7FC48';
-const NEGATIVE = '#FF5A3C';
+const LIME = '#FF8A3D';
+const NEGATIVE = '#EA868E';
 
 const hash01 = (n: number): number => {
   const s = Math.sin(n) * 43758.5453;
@@ -64,7 +64,7 @@ const DUST = Array.from({length: 26}, (_, i) => ({
   speed: 0.35 + hash01(i * 26.651 + 13.7) * 0.9,
   offset: hash01(i * 39.425 + 5.5) * DUST_BAND_H,
   opacity: 0.2 + hash01(i * 17.3 + 9.2) * 0.35,
-  color: i % 3 === 0 ? '#F5A623' : '#FFFFFF',
+  color: i % 3 === 0 ? '#C9855B' : '#FFFFFF',
 }));
 
 /**
@@ -76,9 +76,9 @@ const DUST = Array.from({length: 26}, (_, i) => ({
  * - Current chunk only, from CAPTION_CHUNKS[beatId]; renders nothing before
  *   the beat's first word (active < 0). A hidden word (override null) keeps
  *   the previous visible word active and renders no token.
- * - Past words #D8D8D8, future words #9AA3AD, active word lime bold 800
+ * - Past words #D8D8D8, future words #A3A3A3, active word lime bold 800
  *   scaled 1.12 with an underline sweep (enterAt on the active word's cue).
- * - Negative words (NEGATIVE_WORDS) render #FF5A3C when active or past
+ * - Negative words (NEGATIVE_WORDS) render #EA868E when active or past
  *   (instead of lime/grey); the active negative word's underline is red too.
  * - Chunk settles in with enterAt opacity/translateY(6px) on chunk start.
  */
@@ -166,7 +166,7 @@ const BeatCaptions: FC<{beatIndex: number}> = ({beatIndex}) => {
                   ? LIME
                   : isPast
                     ? '#D8D8D8'
-                    : '#9AA3AD';
+                    : '#A3A3A3';
             return (
               <span
                 key={i}
@@ -216,7 +216,7 @@ const Backdrop: FC = () => {
           position: 'absolute',
           inset: 0,
           background:
-            'radial-gradient(900px 800px at 92% 0%, rgba(199,252,72,0.10), rgba(199,252,72,0) 65%)',
+            'radial-gradient(900px 800px at 92% 0%, rgba(255,138,61,0.10), rgba(255,138,61,0) 65%)',
         }}
       />
       {/* Blue glow, bottom-left (static). */}
@@ -288,7 +288,7 @@ export const Video: FC = () => {
 
   return (
     <VideoSpecProvider spec={SPEC}>
-      <AbsoluteFill style={{backgroundColor: '#06090F', overflow: 'hidden'}}>
+      <AbsoluteFill style={{backgroundColor: '#121212', overflow: 'hidden'}}>
         <Backdrop />
         {BEATS.map((beat, i) => {
           const Component = SCENE_COMPONENTS[i];
@@ -318,7 +318,7 @@ export const Video: FC = () => {
             style={{
               width: '100%',
               height: '100%',
-              background: 'linear-gradient(90deg, #9AA3AD, #C7FC48)',
+              background: 'linear-gradient(90deg, #A3A3A3, #FF8A3D)',
               transform: `scaleX(${progress})`,
               transformOrigin: 'left center',
             }}

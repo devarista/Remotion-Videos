@@ -11,9 +11,9 @@ import {BEATS} from '../constants';
 import {cue} from '../cues';
 import {PhysicalPrCard} from './PhysicalPrCard';
 
-const LIME = '#C7FC48';
-const RED = '#FF5A3C';
-const AMBER = '#E8B34B';
+const LIME = '#FF8A3D';
+const RED = '#EA868E';
+const AMBER = '#C9855B';
 
 const CARD_W = 620;
 const CARD_H = (252 * CARD_W) / 560;
@@ -188,7 +188,7 @@ export const RehookScene: FC = () => {
             <polyline
               points={ECG_POINTS}
               fill="none"
-              stroke="rgba(199,252,72,0.18)"
+              stroke="rgba(255,138,61,0.18)"
               strokeWidth="4"
               strokeLinejoin="round"
               strokeLinecap="round"
@@ -229,9 +229,9 @@ export const RehookScene: FC = () => {
                 fontWeight: 700,
                 fontSize: 23,
                 letterSpacing: 3,
-                color: '#E8EAE8',
+                color: '#EDEDED',
                 backgroundColor: 'rgba(18,24,31,0.85)',
-                border: '1.5px solid rgba(255,90,60,0.55)',
+                border: '1.5px solid rgba(234,134,142,0.55)',
                 borderRadius: 999,
                 padding: '10px 20px',
               }}
@@ -249,13 +249,13 @@ export const RehookScene: FC = () => {
                 fontWeight: 700,
                 fontSize: 23,
                 letterSpacing: 3,
-                color: queueLit ? '#E8EAE8' : '#9AA3AD',
+                color: queueLit ? '#EDEDED' : '#A3A3A3',
                 backgroundColor: 'rgba(18,24,31,0.85)',
-                border: `1.5px solid ${queueLit ? AMBER : 'rgba(232,179,75,0.25)'}`,
+                border: `1.5px solid ${queueLit ? AMBER : 'rgba(201,133,91,0.25)'}`,
                 borderRadius: 999,
                 padding: '10px 20px',
                 boxShadow: queueLit
-                  ? '0 0 22px rgba(232,179,75,0.35)'
+                  ? '0 0 22px rgba(201,133,91,0.35)'
                   : 'none',
               }}
             >
