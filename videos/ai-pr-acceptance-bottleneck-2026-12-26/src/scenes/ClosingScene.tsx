@@ -45,6 +45,8 @@ export const ClosingScene: FC = () => {
   const queueIn = enterAt(frame, cQueue, 10);
   const creep = Math.min(18, Math.max(0, (frame - cQueue) * 0.16));
   const exitP = easeProgress(frame, cBottleneck, 16);
+  // After the card swipes out, the pill eases down to sit right above the queue line.
+  const pillDrop = easeProgress(frame, cBottleneck, 22) * 294;
 
   const resolveStart = Math.max(0, beatDur - 15);
   const resolve = interpolate(frame, [resolveStart, beatDur], [1, 0.35], CLAMP);
@@ -72,6 +74,7 @@ export const ClosingScene: FC = () => {
           }}
         >
           <div style={{opacity: resolve}}>
+            <div style={{transform: `translateY(${pillDrop}px)`}}>
             <div style={{...riseStyle(promptIn, 18), textAlign: 'center'}}>
               <span
                 style={{
@@ -90,6 +93,7 @@ export const ClosingScene: FC = () => {
               >
                 WHAT DO YOU THINK?
               </span>
+            </div>
             </div>
 
             {/* merged card exits right; queue text creeps beneath it */}
