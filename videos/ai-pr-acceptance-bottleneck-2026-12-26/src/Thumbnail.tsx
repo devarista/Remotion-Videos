@@ -6,16 +6,17 @@ import {headingFontFamily, monoFontFamily} from '../../../src/shared/fonts';
 /**
  * Static 1-frame Shorts/TikTok cover (`<slug>-thumbnail`).
  * Dark-cinematic poster (new format, no reference-card house format):
- * navy #070B16 canvas, flat grid + static amber/blue radial glows, giant
- * red 4.6x macro numeral, two-line headline, mono stat subline and a small
- * tilted glass PR-card mock at bottom-right.
+ * Charcoal & Ember palette (video-matched): #121212 ground, flat grid +
+ * static ember/copper radial glows, giant ember 4.6x macro numeral,
+ * two-line headline, mono stat subline and a small tilted glass PR-card
+ * mock at bottom-right.
  * Modelled reference: Fireship/terminal macro-number poster.
  * Topic skin: LinearB review-queue data (8.1M PRs; manual 84.4% merged vs
  * AI 32.7%; AI PRs wait 4.6x longer for review).
  */
 export const Thumbnail: FC = () => {
   return (
-    <AbsoluteFill style={{backgroundColor: '#070B16', overflow: 'hidden'}}>
+    <AbsoluteFill style={{backgroundColor: '#121212', overflow: 'hidden'}}>
       {/* Flat grid lines. */}
       <div
         style={{
@@ -26,13 +27,13 @@ export const Thumbnail: FC = () => {
           backgroundSize: '44px 44px',
         }}
       />
-      {/* Amber glow top-right + blue glow bottom-left (static). */}
+      {/* Ember glow top-right + copper glow bottom-left (static). */}
       <div
         style={{
           position: 'absolute',
           inset: 0,
           background:
-            'radial-gradient(900px 800px at 92% 0%, rgba(255,166,66,0.20), rgba(255,166,66,0) 65%), radial-gradient(900px 820px at 0% 100%, rgba(59,108,255,0.22), rgba(59,108,255,0) 65%)',
+            'radial-gradient(900px 800px at 92% 0%, rgba(255,138,61,0.18), rgba(255,138,61,0) 65%), radial-gradient(900px 820px at 0% 100%, rgba(201,133,91,0.14), rgba(201,133,91,0) 65%)',
         }}
       />
 
@@ -46,7 +47,7 @@ export const Thumbnail: FC = () => {
           fontSize: 30,
           fontWeight: 700,
           letterSpacing: 6,
-          color: '#8FA3C8',
+          color: '#A3A3A3',
           whiteSpace: 'nowrap',
         }}
       >
@@ -64,7 +65,7 @@ export const Thumbnail: FC = () => {
           fontWeight: 700,
           lineHeight: 1,
           letterSpacing: -6,
-          color: '#FF5A5A',
+          color: '#FF8A3D',
         }}
       >
         4.6×
@@ -83,8 +84,8 @@ export const Thumbnail: FC = () => {
           letterSpacing: -1,
         }}
       >
-        <div style={{color: '#EAF0FF'}}>AI PRs WAIT</div>
-        <div style={{color: '#5B8CFF'}}>FOR REVIEW</div>
+        <div style={{color: '#EDEDED'}}>AI PRs WAIT</div>
+        <div style={{color: '#EA868E'}}>FOR REVIEW</div>
       </div>
 
       {/* Stat subline. */}
@@ -97,7 +98,7 @@ export const Thumbnail: FC = () => {
           fontSize: 27,
           fontWeight: 600,
           letterSpacing: 2,
-          color: '#8FA3C8',
+          color: '#A3A3A3',
           whiteSpace: 'nowrap',
         }}
       >
@@ -113,7 +114,7 @@ export const Thumbnail: FC = () => {
           width: 380,
           boxSizing: 'border-box',
           padding: '26px 28px',
-          backgroundColor: 'rgba(255,255,255,0.06)',
+          backgroundColor: '#1E1E1E',
           border: '1px solid rgba(255,255,255,0.18)',
           borderRadius: 20,
           transform: 'rotate(-4deg)',
@@ -121,13 +122,13 @@ export const Thumbnail: FC = () => {
         }}
       >
         <div style={{display: 'flex', alignItems: 'center', gap: 12}}>
-          <GitPullRequest size={34} color="#FFB35C" weight="bold" />
+          <GitPullRequest size={34} color="#FF8A3D" weight="bold" />
           <span
             style={{
               fontFamily: headingFontFamily,
               fontSize: 36,
               fontWeight: 700,
-              color: '#EAF0FF',
+              color: '#EDEDED',
             }}
           >
             PR #4821
@@ -139,7 +140,7 @@ export const Thumbnail: FC = () => {
             width: '70%',
             height: 22,
             borderRadius: 6,
-            backgroundColor: '#FF5A5A',
+            backgroundColor: '#EA868E',
           }}
         />
         <div
@@ -149,7 +150,7 @@ export const Thumbnail: FC = () => {
             fontSize: 22,
             fontWeight: 600,
             letterSpacing: 3,
-            color: '#8FA3C8',
+            color: '#C9855B',
           }}
         >
           WAITING 4.6× LONGER
