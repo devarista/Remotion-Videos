@@ -44,7 +44,7 @@ export const ClosingScene: FC = () => {
   const questionIn = enterAt(frame, cBottleneck, 14);
   const queueIn = enterAt(frame, cQueue, 10);
   const creep = Math.min(18, Math.max(0, (frame - cQueue) * 0.16));
-  const exitP = easeProgress(frame, cWhat + 6, 36);
+  const exitP = easeProgress(frame, cBottleneck, 16);
 
   const resolveStart = Math.max(0, beatDur - 15);
   const resolve = interpolate(frame, [resolveStart, beatDur], [1, 0.35], CLAMP);
@@ -109,7 +109,7 @@ export const ClosingScene: FC = () => {
                   top: 8,
                   width: CARD_W,
                   height: CARD_H,
-                  transform: `translateX(calc(-50% + ${exitP * 560}px))`,
+                  transform: `translateX(calc(-50% + ${exitP * 720}px))`,
                   opacity: 1,
                 }}
               >
