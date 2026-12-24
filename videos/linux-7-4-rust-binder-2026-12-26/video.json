@@ -1,0 +1,23 @@
+{
+  "slug": "linux-7-4-rust-binder-2026-12-26",
+  "title": "Linux 7.4 Deleted C Binder for Rust",
+  "fps": 30,
+  "publishDate": "2026-12-26",
+  "mix": {
+    "keyLines": [
+      {
+        "name": "Hook: thousands of C lines deleted because of Rust",
+        "start": 0.0,
+        "end": 3.8
+      },
+      {
+        "name": "Payoff: Android memory bugs fell 76% to under 20%",
+        "start": 30.1,
+        "end": 34.6
+      }
+    ]
+  },
+  "stills": {
+    "frames": [0, 60, 110, 123, 180, 300, 311, 410, 500, 515, 560, 600, 682, 760, 845, 856, 950, 1100, 1250, 1299, 1390, 1451]
+  }
+}

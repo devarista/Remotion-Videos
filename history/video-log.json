@@ -71,6 +71,28 @@
         "Hero card text is small at phone size in its Delay2 mini state; review-speed claim kept qualitative due to the LinearB 2x-headline vs 1.3x-minutes-table discrepancy"
       ],
       "id": 3
+    },
+    {
+      "topic": "Linux 7.4 deleted 11,470 lines of C: Android Binder goes Rust-only",
+      "date": "2026-12-26",
+      "fps": 30,
+      "narrative_archetype": "versus showdown",
+      "visual_archetype": "dark cinematic OS-stack mechanism world (LinearB v3.1)",
+      "layout_structure": "top karaoke captions y~150; hero OS-stack composition y~600-1350 over perspective grid floor; content x102-978",
+      "visual_theme": "ground #121212, surfaces #1E1E1E/#26262A, ember #FF8A3D, coral #EA868E, copper #C9855B, text #EDEDED/#A3A3A3; Inter 700 + JetBrains Mono",
+      "motion_signature": "camera push-in 1.02->1.07 + blur-in per scene; OS-stack mechanism morphs (module delete/insert, packet lanes with check gates, app-kernel exchange, memory-grid overflow/guard, module sockets); tabular count-ups; CRT bookends; no spring UI cards",
+      "transition_style": "whoosh cuts between beats; OS-stack bands carry across beats; closing holds then resolves into CRT-off",
+      "assets_used": [
+        "Per-video full-frame OS-stack illustrations (binder.c erased / binder.rs inserted in kernel band, packet lanes, app-kernel exchange, memory grid, 7.4 module sockets)",
+        "Self-hosted DevIcon marks at hero size (linux/android/c/rust/amd/apple, 56-88px)",
+        "LinearB v3.1 Video shell from ai-pr reference (CRT bookends, top karaoke captions, camera wrappers)",
+        "Signature SFX pack + @remotion/sfx whoosh transitions (36 cues); edge-tts VO at +15%"
+      ],
+      "what_to_beat": [
+        "v1/v2 slab-card illustrations (generic PR-style bars, chip-with-sticker 'kernel', nut-sized language icons) read as labels, not mechanisms; v3 redraws each beat as the thing itself: OS stack with binder.c erased and binder.rs inserted in the kernel band, unchecked vs check-gated packet lanes, apps calling through the kernel binder core, out-of-bounds memory write vs guarded Rust cells, 7.4 module sockets lighting up on their cues",
+        "Gate 2 stills approval added as AGENTS Rule 19 after a v1 render was started before stills review; user approved v3 stills before this render"
+      ],
+      "id": 4
     }
   ]
 }

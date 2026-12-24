@@ -1,0 +1,931 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1452,
+  "totalDurationSec": 48.4,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Linux just deleted thousands of lines of C because of Rust. Why?",
+      "startFrame": 0,
+      "durationInFrames": 123,
+      "startSec": 0.0,
+      "narrationSec": 3.8315
+    },
+    {
+      "id": "delay1",
+      "text": "Because they were never doing the same job. C was built to move messages fast. Rust was built to move them safely.",
+      "startFrame": 123,
+      "durationInFrames": 188,
+      "startSec": 4.1,
+      "narrationSec": 5.9973
+    },
+    {
+      "id": "delay2",
+      "text": "Binder does that work underneath every Android app. Apps use it to talk to each other. The C version had been there since 2009.",
+      "startFrame": 311,
+      "durationInFrames": 204,
+      "startSec": 10.3667,
+      "narrationSec": 6.5297
+    },
+    {
+      "id": "rehook",
+      "text": "So after 17 years, why replace it now?",
+      "startFrame": 515,
+      "durationInFrames": 85,
+      "startSec": 17.1667,
+      "narrationSec": 2.5463
+    },
+    {
+      "id": "answer",
+      "text": "Because the old way kept causing memory crashes. Rust was rewritten to block that class of bug. It landed in 6.18 and ran beside C for a year.",
+      "startFrame": 600,
+      "durationInFrames": 256,
+      "startSec": 20.0,
+      "narrationSec": 8.1713
+    },
+    {
+      "id": "payoff",
+      "text": "And the numbers moved with it. Android memory bugs fell from 76% to under 20% as safe code spread. Linux 7.4 also enabled AMD HDMI 2.1, early Apple M4 support, and an optional faster ext4 path.",
+      "startFrame": 856,
+      "durationInFrames": 443,
+      "startSec": 28.5333,
+      "narrationSec": 14.4212
+    },
+    {
+      "id": "closing",
+      "text": "That is why those lines mattered. Rust is now the only Binder. What do you think?",
+      "startFrame": 1299,
+      "durationInFrames": 153,
+      "startSec": 43.3,
+      "narrationSec": 4.432
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Linux",
+      "start": 0.06,
+      "end": 0.451
+    },
+    {
+      "segment": "hook",
+      "text": "just",
+      "start": 0.462,
+      "end": 0.647
+    },
+    {
+      "segment": "hook",
+      "text": "deleted",
+      "start": 0.658,
+      "end": 0.995
+    },
+    {
+      "segment": "hook",
+      "text": "thousands",
+      "start": 1.006,
+      "end": 1.397
+    },
+    {
+      "segment": "hook",
+      "text": "of",
+      "start": 1.408,
+      "end": 1.484
+    },
+    {
+      "segment": "hook",
+      "text": "lines",
+      "start": 1.495,
+      "end": 1.821
+    },
+    {
+      "segment": "hook",
+      "text": "of",
+      "start": 1.832,
+      "end": 1.908
+    },
+    {
+      "segment": "hook",
+      "text": "C",
+      "start": 1.919,
+      "end": 2.147
+    },
+    {
+      "segment": "hook",
+      "text": "because",
+      "start": 2.158,
+      "end": 2.419
+    },
+    {
+      "segment": "hook",
+      "text": "of",
+      "start": 2.43,
+      "end": 2.506
+    },
+    {
+      "segment": "hook",
+      "text": "Rust",
+      "start": 2.517,
+      "end": 2.875
+    },
+    {
+      "segment": "hook",
+      "text": "Why",
+      "start": 3.345,
+      "end": 3.65
+    },
+    {
+      "segment": "delay1",
+      "text": "Because",
+      "start": 4.16,
+      "end": 4.432
+    },
+    {
+      "segment": "delay1",
+      "text": "they",
+      "start": 4.443,
+      "end": 4.519
+    },
+    {
+      "segment": "delay1",
+      "text": "were",
+      "start": 4.53,
+      "end": 4.627
+    },
+    {
+      "segment": "delay1",
+      "text": "never",
+      "start": 4.638,
+      "end": 4.856
+    },
+    {
+      "segment": "delay1",
+      "text": "doing",
+      "start": 4.866,
+      "end": 5.073
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 5.084,
+      "end": 5.149
+    },
+    {
+      "segment": "delay1",
+      "text": "same",
+      "start": 5.16,
+      "end": 5.421
+    },
+    {
+      "segment": "delay1",
+      "text": "job",
+      "start": 5.432,
+      "end": 5.779
+    },
+    {
+      "segment": "delay1",
+      "text": "C",
+      "start": 6.25,
+      "end": 6.5
+    },
+    {
+      "segment": "delay1",
+      "text": "was",
+      "start": 6.51,
+      "end": 6.608
+    },
+    {
+      "segment": "delay1",
+      "text": "built",
+      "start": 6.619,
+      "end": 6.782
+    },
+    {
+      "segment": "delay1",
+      "text": "to",
+      "start": 6.793,
+      "end": 6.847
+    },
+    {
+      "segment": "delay1",
+      "text": "move",
+      "start": 6.858,
+      "end": 7.087
+    },
+    {
+      "segment": "delay1",
+      "text": "messages",
+      "start": 7.097,
+      "end": 7.521
+    },
+    {
+      "segment": "delay1",
+      "text": "fast",
+      "start": 7.532,
+      "end": 7.989
+    },
+    {
+      "segment": "delay1",
+      "text": "Rust",
+      "start": 8.459,
+      "end": 8.709
+    },
+    {
+      "segment": "delay1",
+      "text": "was",
+      "start": 8.72,
+      "end": 8.828
+    },
+    {
+      "segment": "delay1",
+      "text": "built",
+      "start": 8.839,
+      "end": 9.013
+    },
+    {
+      "segment": "delay1",
+      "text": "to",
+      "start": 9.024,
+      "end": 9.1
+    },
+    {
+      "segment": "delay1",
+      "text": "move",
+      "start": 9.111,
+      "end": 9.361
+    },
+    {
+      "segment": "delay1",
+      "text": "them",
+      "start": 9.372,
+      "end": 9.481
+    },
+    {
+      "segment": "delay1",
+      "text": "safely",
+      "start": 9.491,
+      "end": 9.915
+    },
+    {
+      "segment": "delay2",
+      "text": "Binder",
+      "start": 10.427,
+      "end": 10.731
+    },
+    {
+      "segment": "delay2",
+      "text": "does",
+      "start": 10.742,
+      "end": 10.861
+    },
+    {
+      "segment": "delay2",
+      "text": "that",
+      "start": 10.872,
+      "end": 11.003
+    },
+    {
+      "segment": "delay2",
+      "text": "work",
+      "start": 11.014,
+      "end": 11.198
+    },
+    {
+      "segment": "delay2",
+      "text": "underneath",
+      "start": 11.209,
+      "end": 11.611
+    },
+    {
+      "segment": "delay2",
+      "text": "every",
+      "start": 11.644,
+      "end": 11.829
+    },
+    {
+      "segment": "delay2",
+      "text": "Android",
+      "start": 11.84,
+      "end": 12.231
+    },
+    {
+      "segment": "delay2",
+      "text": "app.",
+      "start": 12.242,
+      "end": 12.492
+    },
+    {
+      "segment": "delay2",
+      "text": "Apps",
+      "start": 12.962,
+      "end": 13.255
+    },
+    {
+      "segment": "delay2",
+      "text": "use",
+      "start": 13.266,
+      "end": 13.386
+    },
+    {
+      "segment": "delay2",
+      "text": "it",
+      "start": 13.397,
+      "end": 13.462
+    },
+    {
+      "segment": "delay2",
+      "text": "to",
+      "start": 13.473,
+      "end": 13.527
+    },
+    {
+      "segment": "delay2",
+      "text": "talk",
+      "start": 13.538,
+      "end": 13.712
+    },
+    {
+      "segment": "delay2",
+      "text": "to",
+      "start": 13.723,
+      "end": 13.788
+    },
+    {
+      "segment": "delay2",
+      "text": "each",
+      "start": 13.799,
+      "end": 13.929
+    },
+    {
+      "segment": "delay2",
+      "text": "other",
+      "start": 13.94,
+      "end": 14.19
+    },
+    {
+      "segment": "delay2",
+      "text": "The",
+      "start": 14.66,
+      "end": 14.823
+    },
+    {
+      "segment": "delay2",
+      "text": "C",
+      "start": 14.834,
+      "end": 15.03
+    },
+    {
+      "segment": "delay2",
+      "text": "version",
+      "start": 15.041,
+      "end": 15.312
+    },
+    {
+      "segment": "delay2",
+      "text": "had",
+      "start": 15.323,
+      "end": 15.421
+    },
+    {
+      "segment": "delay2",
+      "text": "been",
+      "start": 15.432,
+      "end": 15.551
+    },
+    {
+      "segment": "delay2",
+      "text": "there",
+      "start": 15.562,
+      "end": 15.704
+    },
+    {
+      "segment": "delay2",
+      "text": "since 2009",
+      "start": 15.714,
+      "end": 16.714
+    },
+    {
+      "segment": "rehook",
+      "text": "So",
+      "start": 17.227,
+      "end": 17.455
+    },
+    {
+      "segment": "rehook",
+      "text": "after",
+      "start": 17.466,
+      "end": 17.651
+    },
+    {
+      "segment": "rehook",
+      "text": "17 years",
+      "start": 17.661,
+      "end": 18.488
+    },
+    {
+      "segment": "rehook",
+      "text": "why",
+      "start": 18.694,
+      "end": 18.824
+    },
+    {
+      "segment": "rehook",
+      "text": "replace",
+      "start": 18.835,
+      "end": 19.205
+    },
+    {
+      "segment": "rehook",
+      "text": "it",
+      "start": 19.216,
+      "end": 19.281
+    },
+    {
+      "segment": "rehook",
+      "text": "now",
+      "start": 19.292,
+      "end": 19.531
+    },
+    {
+      "segment": "answer",
+      "text": "Because",
+      "start": 20.06,
+      "end": 20.364
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 20.375,
+      "end": 20.462
+    },
+    {
+      "segment": "answer",
+      "text": "old",
+      "start": 20.473,
+      "end": 20.712
+    },
+    {
+      "segment": "answer",
+      "text": "way",
+      "start": 20.723,
+      "end": 20.875
+    },
+    {
+      "segment": "answer",
+      "text": "kept",
+      "start": 20.886,
+      "end": 21.114
+    },
+    {
+      "segment": "answer",
+      "text": "causing",
+      "start": 21.125,
+      "end": 21.473
+    },
+    {
+      "segment": "answer",
+      "text": "memory",
+      "start": 21.484,
+      "end": 21.756
+    },
+    {
+      "segment": "answer",
+      "text": "crashes",
+      "start": 21.767,
+      "end": 22.267
+    },
+    {
+      "segment": "answer",
+      "text": "Rust",
+      "start": 22.736,
+      "end": 22.997
+    },
+    {
+      "segment": "answer",
+      "text": "was",
+      "start": 23.008,
+      "end": 23.117
+    },
+    {
+      "segment": "answer",
+      "text": "rewritten",
+      "start": 23.128,
+      "end": 23.421
+    },
+    {
+      "segment": "answer",
+      "text": "to",
+      "start": 23.432,
+      "end": 23.487
+    },
+    {
+      "segment": "answer",
+      "text": "block",
+      "start": 23.497,
+      "end": 23.823
+    },
+    {
+      "segment": "answer",
+      "text": "that",
+      "start": 23.834,
+      "end": 23.932
+    },
+    {
+      "segment": "answer",
+      "text": "class",
+      "start": 23.943,
+      "end": 24.226
+    },
+    {
+      "segment": "answer",
+      "text": "of",
+      "start": 24.236,
+      "end": 24.323
+    },
+    {
+      "segment": "answer",
+      "text": "bug",
+      "start": 24.334,
+      "end": 24.639
+    },
+    {
+      "segment": "answer",
+      "text": "It",
+      "start": 25.109,
+      "end": 25.283
+    },
+    {
+      "segment": "answer",
+      "text": "landed",
+      "start": 25.294,
+      "end": 25.533
+    },
+    {
+      "segment": "answer",
+      "text": "in",
+      "start": 25.544,
+      "end": 25.62
+    },
+    {
+      "segment": "answer",
+      "text": "6.18",
+      "start": 25.63,
+      "end": 26.467
+    },
+    {
+      "segment": "answer",
+      "text": "and",
+      "start": 26.62,
+      "end": 26.739
+    },
+    {
+      "segment": "answer",
+      "text": "ran",
+      "start": 26.75,
+      "end": 26.935
+    },
+    {
+      "segment": "answer",
+      "text": "beside",
+      "start": 26.946,
+      "end": 27.315
+    },
+    {
+      "segment": "answer",
+      "text": "C",
+      "start": 27.326,
+      "end": 27.489
+    },
+    {
+      "segment": "answer",
+      "text": "for",
+      "start": 27.5,
+      "end": 27.663
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 27.674,
+      "end": 27.706
+    },
+    {
+      "segment": "answer",
+      "text": "year",
+      "start": 27.717,
+      "end": 27.989
+    },
+    {
+      "segment": "payoff",
+      "text": "And",
+      "start": 28.593,
+      "end": 28.735
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 28.746,
+      "end": 28.8
+    },
+    {
+      "segment": "payoff",
+      "text": "numbers",
+      "start": 28.811,
+      "end": 29.126
+    },
+    {
+      "segment": "payoff",
+      "text": "moved",
+      "start": 29.137,
+      "end": 29.452
+    },
+    {
+      "segment": "payoff",
+      "text": "with",
+      "start": 29.463,
+      "end": 29.604
+    },
+    {
+      "segment": "payoff",
+      "text": "it",
+      "start": 29.615,
+      "end": 29.724
+    },
+    {
+      "segment": "payoff",
+      "text": "Android",
+      "start": 30.194,
+      "end": 30.596
+    },
+    {
+      "segment": "payoff",
+      "text": "memory",
+      "start": 30.607,
+      "end": 30.922
+    },
+    {
+      "segment": "payoff",
+      "text": "bugs",
+      "start": 30.933,
+      "end": 31.194
+    },
+    {
+      "segment": "payoff",
+      "text": "fell",
+      "start": 31.205,
+      "end": 31.411
+    },
+    {
+      "segment": "payoff",
+      "text": "from",
+      "start": 31.422,
+      "end": 31.563
+    },
+    {
+      "segment": "payoff",
+      "text": "76%",
+      "start": 31.574,
+      "end": 32.552
+    },
+    {
+      "segment": "payoff",
+      "text": "to",
+      "start": 32.563,
+      "end": 32.639
+    },
+    {
+      "segment": "payoff",
+      "text": "under",
+      "start": 32.65,
+      "end": 32.857
+    },
+    {
+      "segment": "payoff",
+      "text": "20%",
+      "start": 32.868,
+      "end": 33.487
+    },
+    {
+      "segment": "payoff",
+      "text": "as",
+      "start": 33.542,
+      "end": 33.629
+    },
+    {
+      "segment": "payoff",
+      "text": "safe",
+      "start": 33.639,
+      "end": 33.857
+    },
+    {
+      "segment": "payoff",
+      "text": "code",
+      "start": 33.868,
+      "end": 34.096
+    },
+    {
+      "segment": "payoff",
+      "text": "spread",
+      "start": 34.107,
+      "end": 34.476
+    },
+    {
+      "segment": "payoff",
+      "text": "Linux",
+      "start": 34.946,
+      "end": 35.294
+    },
+    {
+      "segment": "payoff",
+      "text": "7.4",
+      "start": 35.305,
+      "end": 36.153
+    },
+    {
+      "segment": "payoff",
+      "text": "also",
+      "start": 36.175,
+      "end": 36.479
+    },
+    {
+      "segment": "payoff",
+      "text": "enabled",
+      "start": 36.49,
+      "end": 36.849
+    },
+    {
+      "segment": "payoff",
+      "text": "AMD",
+      "start": 36.936,
+      "end": 37.392
+    },
+    {
+      "segment": "payoff",
+      "text": "HDMI",
+      "start": 37.468,
+      "end": 37.936
+    },
+    {
+      "segment": "payoff",
+      "text": "2.1",
+      "start": 37.946,
+      "end": 38.675
+    },
+    {
+      "segment": "payoff",
+      "text": "early",
+      "start": 39.077,
+      "end": 39.316
+    },
+    {
+      "segment": "payoff",
+      "text": "Apple",
+      "start": 39.327,
+      "end": 39.631
+    },
+    {
+      "segment": "payoff",
+      "text": "M4",
+      "start": 39.642,
+      "end": 40.012
+    },
+    {
+      "segment": "payoff",
+      "text": "support",
+      "start": 40.023,
+      "end": 40.403
+    },
+    {
+      "segment": "payoff",
+      "text": "and",
+      "start": 40.762,
+      "end": 40.827
+    },
+    {
+      "segment": "payoff",
+      "text": "an",
+      "start": 40.838,
+      "end": 40.914
+    },
+    {
+      "segment": "payoff",
+      "text": "optional",
+      "start": 40.925,
+      "end": 41.294
+    },
+    {
+      "segment": "payoff",
+      "text": "faster",
+      "start": 41.305,
+      "end": 41.751
+    },
+    {
+      "segment": "payoff",
+      "text": "ext4",
+      "start": 41.762,
+      "end": 42.425
+    },
+    {
+      "segment": "payoff",
+      "text": "path",
+      "start": 42.436,
+      "end": 42.773
+    },
+    {
+      "segment": "closing",
+      "text": "That",
+      "start": 43.36,
+      "end": 43.534
+    },
+    {
+      "segment": "closing",
+      "text": "is",
+      "start": 43.545,
+      "end": 43.621
+    },
+    {
+      "segment": "closing",
+      "text": "why",
+      "start": 43.632,
+      "end": 43.751
+    },
+    {
+      "segment": "closing",
+      "text": "those",
+      "start": 43.762,
+      "end": 43.958
+    },
+    {
+      "segment": "closing",
+      "text": "lines",
+      "start": 43.969,
+      "end": 44.219
+    },
+    {
+      "segment": "closing",
+      "text": "mattered",
+      "start": 44.23,
+      "end": 44.599
+    },
+    {
+      "segment": "closing",
+      "text": "Rust",
+      "start": 45.069,
+      "end": 45.363
+    },
+    {
+      "segment": "closing",
+      "text": "is",
+      "start": 45.373,
+      "end": 45.461
+    },
+    {
+      "segment": "closing",
+      "text": "now",
+      "start": 45.471,
+      "end": 45.667
+    },
+    {
+      "segment": "closing",
+      "text": "the",
+      "start": 45.678,
+      "end": 45.787
+    },
+    {
+      "segment": "closing",
+      "text": "only",
+      "start": 45.797,
+      "end": 46.026
+    },
+    {
+      "segment": "closing",
+      "text": "Binder",
+      "start": 46.036,
+      "end": 46.439
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 46.909,
+      "end": 47.039
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 47.05,
+      "end": 47.083
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 47.093,
+      "end": 47.17
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 47.18,
+      "end": 47.55
+    }
+  ]
+}
