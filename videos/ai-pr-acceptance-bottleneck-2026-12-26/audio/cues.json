@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "notes": "Declarative SFX event schedule for AI PRs Wait 4.6x Longer for Review — FRESH narration rebuild (46.07 s, 1382 frames @ 30 fps, gate hash 9699c27d…). Signature sounds resolve from audio/sfx/pack/master; transitions resolve from audio/sfx/remotion (whoosh). `word` is the 0-based word index inside the beat using timeline word tokens (src/cues.ts basis; delay2 tokens merge '30 days', so 84.4% = word 5, manual = word 7, AI = word 12, 32.7% = word 15, 2.6 = word 20) and `offsetMs` is added to that spoken start; when `word` is null, `offsetMs` is relative to the beat start. Key-line protection: inside hook 1.4-3.3 s, delay2 14.4-20.3 s and payoff 35.5-41.6 s only the paired pop/tick/chime accents below; cut whooshes use -75 ms lead-in before each new beat.",
+  "cues": [
+    {"beat": "hook", "word": 2, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "hero PR card diff lines finish on \"write\""},
+    {"beat": "hook", "word": 4, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -12.0, "pan": 0.0, "note": "wait clock + 4.6x counter on \"4.6\" (key line)"},
+    {"beat": "hook", "word": 7, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -11.5, "pan": 0.0, "note": "clock second tick on \"waiting\""},
+    {"beat": "delay1", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut hook -> delay1 (card travels into queue lane)"},
+    {"beat": "delay1", "word": 6, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -9.0, "pan": -0.1, "note": "expectation panel lands on \"slowly.\""},
+    {"beat": "delay1", "word": 7, "offsetMs": 0, "sound": "chime_draw_02", "stem": "signature", "gainDb": -12.5, "pan": 0.0, "note": "LinearB chip on \"LinearB\""},
+    {"beat": "delay1", "word": 16, "offsetMs": 0, "sound": "impact_hit_01", "stem": "signature", "gainDb": -9.0, "pan": 0.1, "note": "WrongStamp slams on \"queue\" (visual artwork only, never captioned)"},
+    {"beat": "delay1", "word": 17, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -11.5, "pan": 0.0, "note": "NO OWNER tag pulses on \"Nobody\""},
+    {"beat": "delay2", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay1 -> delay2 (bar race)"},
+    {"beat": "delay2", "word": 5, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -11.0, "pan": -0.1, "note": "84.4% counter lands (key line)"},
+    {"beat": "delay2", "word": 7, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -8.5, "pan": -0.1, "note": "manual (green) bar on \"manual\""},
+    {"beat": "delay2", "word": 12, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -8.5, "pan": 0.1, "note": "AI (red) bar on \"AI\" (timeline token 12)"},
+    {"beat": "delay2", "word": 15, "offsetMs": 0, "sound": "tick_mark_03", "stem": "signature", "gainDb": -11.0, "pan": 0.1, "note": "32.7% counter lands (key line)"},
+    {"beat": "delay2", "word": 20, "offsetMs": 0, "sound": "chime_draw_03", "stem": "signature", "gainDb": -12.5, "pan": 0.0, "note": "hero card grows + 2.6x chip on \"2.6\""},
+    {"beat": "rehook", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut delay2 -> rehook (card stuck at gate)"},
+    {"beat": "rehook", "word": 10, "offsetMs": 0, "sound": "tick_mark_02", "stem": "signature", "gainDb": -11.5, "pan": 0.0, "note": "glass gate highlights on \"queue\""},
+    {"beat": "answer", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut rehook -> answer"},
+    {"beat": "answer", "word": 4, "offsetMs": 0, "sound": "settle_chime_01", "stem": "signature", "gainDb": -12.0, "pan": 0.0, "note": "reviewer reaches in on \"reached\"; card passes gate; clock stops"},
+    {"beat": "answer", "word": 10, "offsetMs": 0, "sound": "chime_draw_01", "stem": "signature", "gainDb": -12.5, "pan": 0.1, "note": "fast review segment completes on \"faster\""},
+    {"beat": "payoff", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut answer -> payoff"},
+    {"beat": "payoff", "word": 6, "offsetMs": 0, "sound": "pop_card_02", "stem": "signature", "gainDb": -9.0, "pan": -0.1, "note": "owner chip attaches to hero card on \"owner\" (key line)"},
+    {"beat": "payoff", "word": 12, "offsetMs": 0, "sound": "pop_card_03", "stem": "signature", "gainDb": -9.0, "pan": 0.0, "note": "card splits into two smaller cards on \"smaller\" (key line)"},
+    {"beat": "payoff", "word": 16, "offsetMs": 0, "sound": "pop_card_01", "stem": "signature", "gainDb": -9.5, "pan": 0.1, "note": "seniors chip on \"best\" (key line)"},
+    {"beat": "payoff", "word": 24, "offsetMs": 0, "sound": "settle_chime_02", "stem": "signature", "gainDb": -11.0, "pan": 0.0, "note": "merged green check on \"moves\" (key line)"},
+    {"beat": "closing", "word": null, "offsetMs": -75, "sound": "whoosh", "stem": "transitions", "gainDb": -7.5, "pan": 0.0, "note": "scene cut payoff -> closing"},
+    {"beat": "closing", "word": 0, "offsetMs": 0, "sound": "chime_draw_02", "stem": "signature", "gainDb": -12.5, "pan": 0.0, "note": "\"What do you think?\" prompt on \"What\""},
+    {"beat": "closing", "word": 6, "offsetMs": 0, "sound": "tick_mark_01", "stem": "signature", "gainDb": -12.0, "pan": 0.0, "note": "queue lane highlighted on \"queue\""}
+  ]
+}

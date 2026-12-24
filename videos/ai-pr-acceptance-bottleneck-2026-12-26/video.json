@@ -1,0 +1,16 @@
+{
+  "slug": "ai-pr-acceptance-bottleneck-2026-12-26",
+  "title": "AI PRs Wait 4.6x Longer for Review",
+  "fps": 30,
+  "publishDate": "2026-12-26",
+  "mix": {
+    "keyLines": [
+      {"name": "Hook: 4.6 times longer waiting", "start": 1.4, "end": 3.3},
+      {"name": "Delay2: 84.4% manual vs 32.7% AI merged", "start": 14.4, "end": 20.3},
+      {"name": "Payoff: owner, smaller, card moves and merges", "start": 35.5, "end": 41.6}
+    ]
+  },
+  "stills": {
+    "frames": []
+  }
+}

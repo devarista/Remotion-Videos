@@ -1,0 +1,847 @@
+{
+  "fps": 30,
+  "voice": "en-US-AndrewNeural",
+  "rate": "+15%",
+  "totalFrames": 1382,
+  "totalDurationSec": 46.067,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "Minutes to write. Then 4.6 times longer waiting than a human pull request.",
+      "startFrame": 0,
+      "durationInFrames": 144,
+      "startSec": 0.0,
+      "narrationSec": 4.5273
+    },
+    {
+      "id": "delay1",
+      "text": "You probably picture reviewers reading it slowly. LinearB traced the wait. The card sat in a queue. Nobody owned it yet.",
+      "startFrame": 144,
+      "durationInFrames": 216,
+      "startSec": 4.8,
+      "narrationSec": 6.9129
+    },
+    {
+      "id": "delay2",
+      "text": "Across 8.1 million pull requests, 84.4% of manual ones merged within 30 days. AI cards managed 32.7%. They also arrived about 2.6 times larger.",
+      "startFrame": 360,
+      "durationInFrames": 359,
+      "startSec": 12.0,
+      "narrationSec": 11.682
+    },
+    {
+      "id": "rehook",
+      "text": "So was it the code blocking this card, or the queue around it?",
+      "startFrame": 719,
+      "durationInFrames": 92,
+      "startSec": 23.9667,
+      "narrationSec": 2.7855
+    },
+    {
+      "id": "answer",
+      "text": "Once a reviewer finally reached in, the review itself ran faster than manual work. Almost all the delay happened before anyone looked.",
+      "startFrame": 811,
+      "durationInFrames": 220,
+      "startSec": 27.0333,
+      "narrationSec": 6.973
+    },
+    {
+      "id": "payoff",
+      "text": "Give every agent card a named owner. Split the big ones into smaller ones. Keep your best reviewers writing code too. Then the card moves.",
+      "startFrame": 1031,
+      "durationInFrames": 235,
+      "startSec": 34.3667,
+      "narrationSec": 7.489
+    },
+    {
+      "id": "closing",
+      "text": "What do you think? Is the queue now the bottleneck, or is review?",
+      "startFrame": 1266,
+      "durationInFrames": 116,
+      "startSec": 42.2,
+      "narrationSec": 3.192
+    }
+  ],
+  "words": [
+    {
+      "segment": "hook",
+      "text": "Minutes",
+      "start": 0.06,
+      "end": 0.397
+    },
+    {
+      "segment": "hook",
+      "text": "to",
+      "start": 0.408,
+      "end": 0.495
+    },
+    {
+      "segment": "hook",
+      "text": "write",
+      "start": 0.506,
+      "end": 0.81
+    },
+    {
+      "segment": "hook",
+      "text": "Then",
+      "start": 1.28,
+      "end": 1.519
+    },
+    {
+      "segment": "hook",
+      "text": "4.6",
+      "start": 1.53,
+      "end": 2.236
+    },
+    {
+      "segment": "hook",
+      "text": "times",
+      "start": 2.247,
+      "end": 2.541
+    },
+    {
+      "segment": "hook",
+      "text": "longer",
+      "start": 2.552,
+      "end": 2.867
+    },
+    {
+      "segment": "hook",
+      "text": "waiting",
+      "start": 2.878,
+      "end": 3.15
+    },
+    {
+      "segment": "hook",
+      "text": "than",
+      "start": 3.16,
+      "end": 3.247
+    },
+    {
+      "segment": "hook",
+      "text": "a",
+      "start": 3.258,
+      "end": 3.28
+    },
+    {
+      "segment": "hook",
+      "text": "human",
+      "start": 3.291,
+      "end": 3.628
+    },
+    {
+      "segment": "hook",
+      "text": "pull",
+      "start": 3.639,
+      "end": 3.824
+    },
+    {
+      "segment": "hook",
+      "text": "request",
+      "start": 3.834,
+      "end": 4.345
+    },
+    {
+      "segment": "delay1",
+      "text": "You",
+      "start": 4.86,
+      "end": 5.001
+    },
+    {
+      "segment": "delay1",
+      "text": "probably",
+      "start": 5.012,
+      "end": 5.404
+    },
+    {
+      "segment": "delay1",
+      "text": "picture",
+      "start": 5.414,
+      "end": 5.729
+    },
+    {
+      "segment": "delay1",
+      "text": "reviewers",
+      "start": 5.74,
+      "end": 6.153
+    },
+    {
+      "segment": "delay1",
+      "text": "reading",
+      "start": 6.164,
+      "end": 6.49
+    },
+    {
+      "segment": "delay1",
+      "text": "it",
+      "start": 6.501,
+      "end": 6.556
+    },
+    {
+      "segment": "delay1",
+      "text": "slowly",
+      "start": 6.566,
+      "end": 6.979
+    },
+    {
+      "segment": "delay1",
+      "text": "LinearB",
+      "start": 7.45,
+      "end": 7.961
+    },
+    {
+      "segment": "delay1",
+      "text": "traced",
+      "start": 7.971,
+      "end": 8.287
+    },
+    {
+      "segment": "delay1",
+      "text": "the",
+      "start": 8.297,
+      "end": 8.363
+    },
+    {
+      "segment": "delay1",
+      "text": "wait",
+      "start": 8.373,
+      "end": 8.645
+    },
+    {
+      "segment": "delay1",
+      "text": "The",
+      "start": 9.115,
+      "end": 9.267
+    },
+    {
+      "segment": "delay1",
+      "text": "card",
+      "start": 9.278,
+      "end": 9.539
+    },
+    {
+      "segment": "delay1",
+      "text": "sat",
+      "start": 9.55,
+      "end": 9.757
+    },
+    {
+      "segment": "delay1",
+      "text": "in",
+      "start": 9.767,
+      "end": 9.833
+    },
+    {
+      "segment": "delay1",
+      "text": "a",
+      "start": 9.843,
+      "end": 9.898
+    },
+    {
+      "segment": "delay1",
+      "text": "queue",
+      "start": 9.909,
+      "end": 10.17
+    },
+    {
+      "segment": "delay1",
+      "text": "Nobody",
+      "start": 10.64,
+      "end": 11.053
+    },
+    {
+      "segment": "delay1",
+      "text": "owned",
+      "start": 11.063,
+      "end": 11.226
+    },
+    {
+      "segment": "delay1",
+      "text": "it",
+      "start": 11.237,
+      "end": 11.303
+    },
+    {
+      "segment": "delay1",
+      "text": "yet",
+      "start": 11.313,
+      "end": 11.531
+    },
+    {
+      "segment": "delay2",
+      "text": "Across",
+      "start": 12.06,
+      "end": 12.549
+    },
+    {
+      "segment": "delay2",
+      "text": "8.1",
+      "start": 12.636,
+      "end": 13.201
+    },
+    {
+      "segment": "delay2",
+      "text": "million",
+      "start": 13.212,
+      "end": 13.506
+    },
+    {
+      "segment": "delay2",
+      "text": "pull",
+      "start": 13.517,
+      "end": 13.723
+    },
+    {
+      "segment": "delay2",
+      "text": "requests",
+      "start": 13.734,
+      "end": 14.256
+    },
+    {
+      "segment": "delay2",
+      "text": "84.4%",
+      "start": 14.549,
+      "end": 15.723
+    },
+    {
+      "segment": "delay2",
+      "text": "of",
+      "start": 15.734,
+      "end": 15.799
+    },
+    {
+      "segment": "delay2",
+      "text": "manual",
+      "start": 15.81,
+      "end": 16.234
+    },
+    {
+      "segment": "delay2",
+      "text": "ones",
+      "start": 16.245,
+      "end": 16.43
+    },
+    {
+      "segment": "delay2",
+      "text": "merged",
+      "start": 16.44,
+      "end": 16.788
+    },
+    {
+      "segment": "delay2",
+      "text": "within",
+      "start": 16.81,
+      "end": 17.006
+    },
+    {
+      "segment": "delay2",
+      "text": "30 days",
+      "start": 17.017,
+      "end": 17.647
+    },
+    {
+      "segment": "delay2",
+      "text": "AI",
+      "start": 18.117,
+      "end": 18.421
+    },
+    {
+      "segment": "delay2",
+      "text": "cards",
+      "start": 18.432,
+      "end": 18.769
+    },
+    {
+      "segment": "delay2",
+      "text": "managed",
+      "start": 18.78,
+      "end": 19.171
+    },
+    {
+      "segment": "delay2",
+      "text": "32.7%",
+      "start": 19.182,
+      "end": 20.552
+    },
+    {
+      "segment": "delay2",
+      "text": "They",
+      "start": 21.022,
+      "end": 21.196
+    },
+    {
+      "segment": "delay2",
+      "text": "also",
+      "start": 21.206,
+      "end": 21.467
+    },
+    {
+      "segment": "delay2",
+      "text": "arrived",
+      "start": 21.478,
+      "end": 21.837
+    },
+    {
+      "segment": "delay2",
+      "text": "about",
+      "start": 21.848,
+      "end": 22.065
+    },
+    {
+      "segment": "delay2",
+      "text": "2.6",
+      "start": 22.076,
+      "end": 22.804
+    },
+    {
+      "segment": "delay2",
+      "text": "times",
+      "start": 22.815,
+      "end": 23.098
+    },
+    {
+      "segment": "delay2",
+      "text": "larger",
+      "start": 23.109,
+      "end": 23.5
+    },
+    {
+      "segment": "rehook",
+      "text": "So",
+      "start": 24.027,
+      "end": 24.222
+    },
+    {
+      "segment": "rehook",
+      "text": "was",
+      "start": 24.233,
+      "end": 24.342
+    },
+    {
+      "segment": "rehook",
+      "text": "it",
+      "start": 24.353,
+      "end": 24.429
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 24.44,
+      "end": 24.505
+    },
+    {
+      "segment": "rehook",
+      "text": "code",
+      "start": 24.516,
+      "end": 24.777
+    },
+    {
+      "segment": "rehook",
+      "text": "blocking",
+      "start": 24.788,
+      "end": 25.114
+    },
+    {
+      "segment": "rehook",
+      "text": "this",
+      "start": 25.124,
+      "end": 25.255
+    },
+    {
+      "segment": "rehook",
+      "text": "card",
+      "start": 25.266,
+      "end": 25.559
+    },
+    {
+      "segment": "rehook",
+      "text": "or",
+      "start": 25.885,
+      "end": 25.94
+    },
+    {
+      "segment": "rehook",
+      "text": "the",
+      "start": 25.951,
+      "end": 26.016
+    },
+    {
+      "segment": "rehook",
+      "text": "queue",
+      "start": 26.027,
+      "end": 26.179
+    },
+    {
+      "segment": "rehook",
+      "text": "around",
+      "start": 26.19,
+      "end": 26.451
+    },
+    {
+      "segment": "rehook",
+      "text": "it",
+      "start": 26.461,
+      "end": 26.57
+    },
+    {
+      "segment": "answer",
+      "text": "Once",
+      "start": 27.093,
+      "end": 27.322
+    },
+    {
+      "segment": "answer",
+      "text": "a",
+      "start": 27.332,
+      "end": 27.365
+    },
+    {
+      "segment": "answer",
+      "text": "reviewer",
+      "start": 27.376,
+      "end": 27.746
+    },
+    {
+      "segment": "answer",
+      "text": "finally",
+      "start": 27.756,
+      "end": 28.159
+    },
+    {
+      "segment": "answer",
+      "text": "reached",
+      "start": 28.169,
+      "end": 28.441
+    },
+    {
+      "segment": "answer",
+      "text": "in",
+      "start": 28.452,
+      "end": 28.659
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 28.865,
+      "end": 28.941
+    },
+    {
+      "segment": "answer",
+      "text": "review",
+      "start": 28.952,
+      "end": 29.256
+    },
+    {
+      "segment": "answer",
+      "text": "itself",
+      "start": 29.267,
+      "end": 29.648
+    },
+    {
+      "segment": "answer",
+      "text": "ran",
+      "start": 29.659,
+      "end": 29.854
+    },
+    {
+      "segment": "answer",
+      "text": "faster",
+      "start": 29.865,
+      "end": 30.354
+    },
+    {
+      "segment": "answer",
+      "text": "than",
+      "start": 30.365,
+      "end": 30.485
+    },
+    {
+      "segment": "answer",
+      "text": "manual",
+      "start": 30.496,
+      "end": 30.898
+    },
+    {
+      "segment": "answer",
+      "text": "work",
+      "start": 30.909,
+      "end": 31.202
+    },
+    {
+      "segment": "answer",
+      "text": "Almost",
+      "start": 31.672,
+      "end": 32.107
+    },
+    {
+      "segment": "answer",
+      "text": "all",
+      "start": 32.118,
+      "end": 32.27
+    },
+    {
+      "segment": "answer",
+      "text": "the",
+      "start": 32.281,
+      "end": 32.346
+    },
+    {
+      "segment": "answer",
+      "text": "delay",
+      "start": 32.357,
+      "end": 32.585
+    },
+    {
+      "segment": "answer",
+      "text": "happened",
+      "start": 32.596,
+      "end": 32.966
+    },
+    {
+      "segment": "answer",
+      "text": "before",
+      "start": 32.976,
+      "end": 33.248
+    },
+    {
+      "segment": "answer",
+      "text": "anyone",
+      "start": 33.259,
+      "end": 33.552
+    },
+    {
+      "segment": "answer",
+      "text": "looked",
+      "start": 33.563,
+      "end": 33.824
+    },
+    {
+      "segment": "payoff",
+      "text": "Give",
+      "start": 34.427,
+      "end": 34.611
+    },
+    {
+      "segment": "payoff",
+      "text": "every",
+      "start": 34.622,
+      "end": 34.807
+    },
+    {
+      "segment": "payoff",
+      "text": "agent",
+      "start": 34.818,
+      "end": 35.09
+    },
+    {
+      "segment": "payoff",
+      "text": "card",
+      "start": 35.101,
+      "end": 35.351
+    },
+    {
+      "segment": "payoff",
+      "text": "a",
+      "start": 35.361,
+      "end": 35.383
+    },
+    {
+      "segment": "payoff",
+      "text": "named",
+      "start": 35.394,
+      "end": 35.644
+    },
+    {
+      "segment": "payoff",
+      "text": "owner",
+      "start": 35.655,
+      "end": 35.948
+    },
+    {
+      "segment": "payoff",
+      "text": "Split",
+      "start": 36.418,
+      "end": 36.744
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 36.755,
+      "end": 36.831
+    },
+    {
+      "segment": "payoff",
+      "text": "big",
+      "start": 36.842,
+      "end": 37.016
+    },
+    {
+      "segment": "payoff",
+      "text": "ones",
+      "start": 37.027,
+      "end": 37.201
+    },
+    {
+      "segment": "payoff",
+      "text": "into",
+      "start": 37.212,
+      "end": 37.331
+    },
+    {
+      "segment": "payoff",
+      "text": "smaller",
+      "start": 37.342,
+      "end": 37.701
+    },
+    {
+      "segment": "payoff",
+      "text": "ones",
+      "start": 37.712,
+      "end": 38.038
+    },
+    {
+      "segment": "payoff",
+      "text": "Keep",
+      "start": 38.508,
+      "end": 38.704
+    },
+    {
+      "segment": "payoff",
+      "text": "your",
+      "start": 38.714,
+      "end": 38.812
+    },
+    {
+      "segment": "payoff",
+      "text": "best",
+      "start": 38.823,
+      "end": 39.051
+    },
+    {
+      "segment": "payoff",
+      "text": "reviewers",
+      "start": 39.062,
+      "end": 39.421
+    },
+    {
+      "segment": "payoff",
+      "text": "writing",
+      "start": 39.432,
+      "end": 39.704
+    },
+    {
+      "segment": "payoff",
+      "text": "code",
+      "start": 39.714,
+      "end": 40.03
+    },
+    {
+      "segment": "payoff",
+      "text": "too",
+      "start": 40.041,
+      "end": 40.312
+    },
+    {
+      "segment": "payoff",
+      "text": "Then",
+      "start": 40.782,
+      "end": 40.956
+    },
+    {
+      "segment": "payoff",
+      "text": "the",
+      "start": 40.967,
+      "end": 41.032
+    },
+    {
+      "segment": "payoff",
+      "text": "card",
+      "start": 41.043,
+      "end": 41.293
+    },
+    {
+      "segment": "payoff",
+      "text": "moves",
+      "start": 41.304,
+      "end": 41.674
+    },
+    {
+      "segment": "closing",
+      "text": "What",
+      "start": 42.26,
+      "end": 42.39
+    },
+    {
+      "segment": "closing",
+      "text": "do",
+      "start": 42.401,
+      "end": 42.434
+    },
+    {
+      "segment": "closing",
+      "text": "you",
+      "start": 42.445,
+      "end": 42.521
+    },
+    {
+      "segment": "closing",
+      "text": "think",
+      "start": 42.532,
+      "end": 42.901
+    },
+    {
+      "segment": "closing",
+      "text": "Is",
+      "start": 43.21,
+      "end": 43.384
+    },
+    {
+      "segment": "closing",
+      "text": "the",
+      "start": 43.395,
+      "end": 43.482
+    },
+    {
+      "segment": "closing",
+      "text": "queue",
+      "start": 43.493,
+      "end": 43.623
+    },
+    {
+      "segment": "closing",
+      "text": "now",
+      "start": 43.634,
+      "end": 43.764
+    },
+    {
+      "segment": "closing",
+      "text": "the",
+      "start": 43.775,
+      "end": 43.851
+    },
+    {
+      "segment": "closing",
+      "text": "bottleneck",
+      "start": 43.862,
+      "end": 44.34
+    },
+    {
+      "segment": "closing",
+      "text": "or",
+      "start": 44.677,
+      "end": 44.743
+    },
+    {
+      "segment": "closing",
+      "text": "is",
+      "start": 44.754,
+      "end": 44.841
+    },
+    {
+      "segment": "closing",
+      "text": "review",
+      "start": 44.851,
+      "end": 45.21
+    }
+  ]
+}

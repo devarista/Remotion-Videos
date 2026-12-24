@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "project": "ai-pr-acceptance-bottleneck-2026-12-26",
+  "status": "approved",
+  "narration": {
+    "hook": "Minutes to write. Then 4.6 times longer waiting than a human pull request.",
+    "delay1": "You probably picture reviewers reading it slowly. LinearB traced the wait. The card sat in a queue. Nobody owned it yet.",
+    "delay2": "Across 8.1 million pull requests, 84.4% of manual ones merged within 30 days. AI cards managed 32.7%. They also arrived about 2.6 times larger.",
+    "rehook": "So was it the code blocking this card, or the queue around it?",
+    "answer": "Once a reviewer finally reached in, the review itself ran faster than manual work. Almost all the delay happened before anyone looked.",
+    "payoff": "Give every agent card a named owner. Split the big ones into smaller ones. Keep your best reviewers writing code too. Then the card moves.",
+    "closing": "What do you think? Is the queue now the bottleneck, or is review?"
+  },
+  "narrationSha256": "9699c27d40df779e3dc127c741b6b1f84c62375e623b3eee97d58d69184f10bc",
+  "note": "Workspace gate bound to videos/ai-pr-acceptance-bottleneck-2026-12-26. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal ai-pr-acceptance-bottleneck-2026-12-26`, then approve with --quote.",
+  "sealedAt": "2026-12-24T14:04:01+00:00",
+  "reopenedAt": "2026-12-24T14:03:54+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-24T14:04:40+00:00",
+    "quote": "approved, proceed with the rebuild"
+  }
+}
