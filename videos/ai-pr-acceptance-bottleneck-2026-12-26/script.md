@@ -4,6 +4,8 @@ Delay 1 archetype: myth-bust-wrong-stamp
 Story structure: mini-post-mortem
 Thumbnail archetype: custom-new-format (user override — house format abandoned for this video's visuals; narration/gate unchanged)
 
+> **Backup:** house-format v2 (HeroPrCard journey scenes, reference-card thumbnail) preserved at git branch `backup/linearb-house-v2` (commit `dbce61b`). Restore with `git checkout backup/linearb-house-v2 -- src/Video.tsx src/Thumbnail.tsx src/scenes` from this folder if the format experiment fails. Current dark thumbnail is user-approved and stays in all versions.
+
 ## 1 · Hook
 Minutes to write. Then 4.6 times longer waiting than a human pull request.
 
