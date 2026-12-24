@@ -44,9 +44,9 @@ export const ClosingScene: FC = () => {
   const questionIn = enterAt(frame, cBottleneck, 14);
   const queueIn = enterAt(frame, cQueue, 10);
   const creep = Math.min(18, Math.max(0, (frame - cQueue) * 0.16));
-  const exitP = easeProgress(frame, cBottleneck, 16);
-  // After the card swipes out, the pill eases down to sit right above the queue line.
-  const pillDrop = easeProgress(frame, cBottleneck, 22) * 294;
+  const exitP = easeProgress(frame, cBottleneck + 4, 20);
+  // After the card scales away, the pill eases down to sit above the queue line.
+  const pillDrop = easeProgress(frame, cBottleneck, 22) * 246;
 
   const resolveStart = Math.max(0, beatDur - 15);
   const resolve = interpolate(frame, [resolveStart, beatDur], [1, 0.35], CLAMP);
@@ -113,7 +113,8 @@ export const ClosingScene: FC = () => {
                   top: 8,
                   width: CARD_W,
                   height: CARD_H,
-                  transform: `translateX(calc(-50% + ${exitP * 760}px))`,
+                  transform: `translateX(-50%) scale(${Math.max(0, 1 - exitP)})`,
+                  transformOrigin: 'center center',
                   opacity: 1,
                 }}
               >
