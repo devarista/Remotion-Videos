@@ -2,7 +2,7 @@
 
 Delay 1 archetype: myth-bust-wrong-stamp
 Story structure: mini-post-mortem
-Thumbnail archetype: reference-card
+Thumbnail archetype: custom-new-format (user override — house format abandoned for this video's visuals; narration/gate unchanged)
 
 ## 1 · Hook
 Minutes to write. Then 4.6 times longer waiting than a human pull request.

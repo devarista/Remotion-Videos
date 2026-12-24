@@ -1,8 +1,6 @@
 import type {FC} from 'react';
-import {useCurrentFrame, useVideoConfig} from 'remotion';
-import {Layout} from '../../../../src/shared/components/Layout';
-import {SceneCard} from '../../../../src/shared/components/SceneKit';
-import {BEATS, COLORS} from '../constants';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {BEATS} from '../constants';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {
   easeProgress,
@@ -10,15 +8,16 @@ import {
   riseStyle,
 } from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {HeroPrCard} from './HeroPrCard';
+import {GlassPrCard} from './GlassPrCard';
 
-const AMBER = '#D97706';
+const AMBER = '#F5A524';
+const CARD_W = 400;
+const CARD_H = Math.round((252 * CARD_W) / 560);
 
 /**
- * CLOSING — the merged hero card exits right in its own lane directly under
- * the prompt (its journey ends, fully inside the revealed card), the queue
- * lane keeps creeping, and the debate question lands on "bottleneck".
- * Panels resolve toward frame-0 chrome over the final 0.5 s (ramped).
+ * CLOSING — the merged glass card exits right in its own lane while the
+ * amber queue keeps creeping underneath it; the debate question lands on
+ * "bottleneck". Whole content resolves 1 -> 0.35 over the final 15 frames.
  */
 export const ClosingScene: FC = () => {
   const frame = useCurrentFrame();
@@ -34,32 +33,38 @@ export const ClosingScene: FC = () => {
   const exitP = easeProgress(frame, cWhat + 6, Math.round(1.2 * fps));
 
   const dur = BEATS[6].durationInFrames;
-  const resolveStart = Math.max(0, dur - Math.round(0.5 * fps));
+  const resolveFrames = 15;
+  const resolveStart = Math.max(0, dur - resolveFrames);
   const resolveProgress = Math.min(
     1,
-    Math.max(0, (frame - resolveStart) / Math.max(1, Math.round(0.5 * fps))),
+    Math.max(0, (frame - resolveStart) / resolveFrames),
   );
   const resolve = 1 - resolveProgress * 0.65;
 
   return (
-    <Layout beatIndex={6}>
-      <SceneCard
-        title="YOUR MOVE"
-        reveal={[
-          {at: cWhat, bottom: 340},
-          {at: cBottleneck, bottom: 600},
-        ]}
+    <AbsoluteFill style={{backgroundColor: 'transparent'}}>
+      <div
+        style={{
+          position: 'absolute',
+          left: 102,
+          right: 102,
+          top: 232,
+          display: 'flex',
+          flexDirection: 'column',
+        }}
       >
         <div style={{opacity: resolve}}>
           <div style={riseStyle(promptIn, 18)}>
             <span
               style={{
+                display: 'inline-block',
                 fontFamily: monoFontFamily,
                 fontWeight: 700,
                 fontSize: 26,
                 letterSpacing: 3,
-                color: COLORS.accent,
-                backgroundColor: COLORS.accentSoft,
+                color: '#8FB0FF',
+                backgroundColor: 'rgba(47,91,255,0.18)',
+                border: '2px solid rgba(91,140,255,0.5)',
                 borderRadius: 999,
                 padding: '10px 24px',
                 whiteSpace: 'nowrap',
@@ -69,26 +74,34 @@ export const ClosingScene: FC = () => {
             </span>
           </div>
 
-          {/* merged hero card exits right; queue text creeps beneath it */}
-          <div style={{marginTop: 24, position: 'relative', height: 196, overflow: 'hidden'}}>
+          {/* merged glass card exits right; queue text creeps beneath it */}
+          <div
+            style={{
+              marginTop: 24,
+              position: 'relative',
+              height: 196,
+              overflow: 'hidden',
+              width: '100%',
+            }}
+          >
             <div
               style={{
                 position: 'absolute',
                 left: 0,
-                top: 0,
-                width: 400,
-                height: 180,
+                top: 8,
+                width: CARD_W,
+                height: CARD_H,
                 transform: `translateX(${exitP * 250}px)`,
                 opacity: 1 - exitP * 0.85,
               }}
             >
-              <HeroPrCard diffProgress={1} owner="attached" state="merged" width={400} />
+              <GlassPrCard diffProgress={1} owner="attached" state="merged" width={CARD_W} />
             </div>
             <div
               style={{
                 position: 'absolute',
                 left: 0,
-                bottom: 2,
+                bottom: 12,
                 display: 'flex',
                 gap: 12,
                 transform: `translateX(${-creep}px)`,
@@ -100,10 +113,7 @@ export const ClosingScene: FC = () => {
                 whiteSpace: 'nowrap',
               }}
             >
-              <span>QUEUE →</span>
-              <span>PR #4822 WAITING</span>
-              <span>·</span>
-              <span>PR #4823 WAITING</span>
+              QUEUE → PR #4822 WAITING · PR #4823 WAITING
             </div>
           </div>
 
@@ -115,7 +125,7 @@ export const ClosingScene: FC = () => {
               fontWeight: 700,
               fontSize: 54,
               lineHeight: '64px',
-              color: COLORS.ink,
+              color: '#F4F7FF',
               maxWidth: 640,
             }}
           >
@@ -123,7 +133,7 @@ export const ClosingScene: FC = () => {
             <span style={{color: AMBER}}>or is review?</span>
           </div>
         </div>
-      </SceneCard>
-    </Layout>
+      </div>
+    </AbsoluteFill>
   );
 };

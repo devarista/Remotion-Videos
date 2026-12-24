@@ -1,9 +1,6 @@
 import type {FC} from 'react';
-import {useCurrentFrame, useVideoConfig} from 'remotion';
-import {Layout} from '../../../../src/shared/components/Layout';
-import {SceneCard} from '../../../../src/shared/components/SceneKit';
+import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
 import {WrongStamp} from '../../../../src/shared/components/WrongStamp';
-import {COLORS} from '../constants';
 import {headingFontFamily, monoFontFamily} from '../../../../src/shared/fonts';
 import {
   enterAt,
@@ -12,15 +9,17 @@ import {
   springPop,
 } from '../../../../src/shared/motion';
 import {cue} from '../cues';
-import {HeroPrCard} from './HeroPrCard';
+import {GlassPrCard} from './GlassPrCard';
+
+const INK = '#EAF0FF';
+const BLUE = '#5B8CFF';
+const RED = '#FF5A5A';
 
 /**
- * DELAY 1 — archetype: myth-bust-wrong-stamp (roll 11/11). The hero card from
- * the Hook travels down into a glass-gated queue lane; the expectation panel
- * above carries the wrong belief and the round WRONG stamp slams on "queue"
- * as VISUAL ARTWORK ONLY (no spoken/captioned "Wrong" — user revision). The
- * LinearB chip lands on its cue; the card's empty owner slot pulses on
- * "Nobody". Glass gate = mechanism drawn, not labelled.
+ * DELAY 1 — new dark cinematic format. The
+ * wrong-belief panel stamps in on "queue"; below it the LinearB chip and
+ * heading land, and the hero glass card waits behind the glass queue gate,
+ * its empty owner slot pulsing on "Nobody".
  */
 export const Delay1Scene: FC = () => {
   const frame = useCurrentFrame();
@@ -29,149 +28,179 @@ export const Delay1Scene: FC = () => {
   const cYou = cue('delay1', 0);
   const cSlowly = cue('delay1', 6);
   const cLinearB = cue('delay1', 7);
+  const cWait = cue('delay1', 10);
+  const cThe = cue('delay1', 11);
   const cQueue = cue('delay1', 16);
   const cNobody = cue('delay1', 17);
 
   const panelIn = enterAt(frame, cYou, 12);
   const beliefIn = enterAt(frame, cSlowly, 12);
-  const laneIn = enterAt(frame, cLinearB, 14);
+  const chipIn = enterAt(frame, cLinearB, 12);
+  const headingIn = enterAt(frame, cWait, 12);
+  const laneIn = enterAt(frame, cThe, 14);
+
   const pop = springPop(frame, fps, cQueue, 10, 240, 0.6);
-  const dim = frame >= cQueue ? 0.5 : 1;
-  const ownerPulse = 1 + 0.1 * hit(frame, cNobody, 8, 0.5);
-  const stampTransform = `rotate(${-8 - 10 * (1 - Math.min(1, pop))}deg) scale(${1.34 - 0.34 * Math.min(1, pop)})`;
+  const popClamped = Math.min(1, pop);
+  const stampOpacity = Math.min(1, pop * 2.2);
+  const stampTransform = `rotate(${-8 - 10 * (1 - popClamped)}deg) scale(${1.34 - 0.34 * popClamped})`;
+
+  const dimIn = enterAt(frame, cQueue, 8);
+  const beliefOpacity = beliefIn * (1 - 0.45 * dimIn);
+
+  const ownerPulse = 1 + 0.1 * hit(frame, cNobody, 6, 0.55);
 
   return (
-    <Layout beatIndex={1}>
-      <SceneCard
-        title="WHY DOES IT WAIT?"
-        reveal={[
-          {at: cYou, bottom: 270},
-          {at: cLinearB, bottom: 590},
-        ]}
+    <AbsoluteFill style={{backgroundColor: 'transparent'}}>
+      <div
+        style={{
+          position: 'absolute',
+          top: 0,
+          left: 0,
+          width: 1080,
+          height: 1450,
+          display: 'flex',
+          flexDirection: 'column',
+          alignItems: 'center',
+          justifyContent: 'center',
+        }}
       >
-        {/* expectation panel — the wrong belief */}
+        {/* wrong-belief panel (relative; the stamp is clipped inside it) */}
         <div
           style={{
-            ...riseStyle(panelIn, 20),
+            ...riseStyle(panelIn, 24),
             position: 'relative',
-            height: 232,
-            backgroundColor: COLORS.errorSoft,
-            border: '2px solid rgba(239,68,68,0.35)',
-            borderRadius: 20,
             overflow: 'hidden',
+            width: 876,
+            height: 232,
+            backgroundColor: 'rgba(255,90,90,0.10)',
+            border: '1.5px solid rgba(255,90,90,0.35)',
+            borderRadius: 20,
+            boxShadow: '0 32px 80px rgba(0,0,0,0.45)',
+            padding: '30px 34px',
             boxSizing: 'border-box',
           }}
         >
-          <div style={{opacity: dim, padding: '26px 32px'}}>
+          <div style={{opacity: beliefOpacity, maxWidth: 540}}>
             <div
               style={{
-                ...riseStyle(beliefIn, 16),
                 fontFamily: monoFontFamily,
                 fontWeight: 700,
-                fontSize: 22,
-                letterSpacing: 2,
-                color: COLORS.error,
+                fontSize: 21,
+                letterSpacing: 3,
+                color: RED,
+                whiteSpace: 'nowrap',
               }}
             >
               THE USUAL STORY
             </div>
             <div
               style={{
-                ...riseStyle(beliefIn, 16),
+                marginTop: 16,
                 fontFamily: headingFontFamily,
                 fontWeight: 700,
-                fontSize: 42,
-                lineHeight: '50px',
-                color: COLORS.ink,
-                marginTop: 12,
-                maxWidth: 450,
+                fontSize: 46,
+                lineHeight: '54px',
+                color: INK,
               }}
             >
               Reviewers read AI code slowly
             </div>
           </div>
-          <div
-            style={{
-              position: 'absolute',
-              right: 14,
-              top: 22,
-              width: 190,
-              height: 190,
-              opacity: Math.min(1, pop * 2.2),
-              transform: stampTransform,
-              transformOrigin: 'center center',
-              display: pop <= 0.001 ? 'none' : 'block',
-            }}
-          >
-            <WrongStamp size={190} />
-          </div>
-        </div>
-
-        {/* queue lane: hero card behind the glass gate */}
-        <div
-          style={{
-            ...riseStyle(laneIn, 22),
-            marginTop: 24,
-          }}
-        >
-          <div style={{display: 'flex', alignItems: 'center', gap: 14, marginBottom: 14}}>
-            <span
-              style={{
-                fontFamily: monoFontFamily,
-                fontWeight: 700,
-                fontSize: 23,
-                letterSpacing: 2,
-                color: COLORS.accent,
-                backgroundColor: COLORS.accentSoft,
-                borderRadius: 999,
-                padding: '6px 18px',
-                whiteSpace: 'nowrap',
-              }}
-            >
-              LINEARB TRACED IT
-            </span>
-            <span
-              style={{
-                fontFamily: headingFontFamily,
-                fontWeight: 700,
-                fontSize: 30,
-                color: COLORS.ink,
-                whiteSpace: 'nowrap',
-              }}
-            >
-              The wait = the queue
-            </span>
-          </div>
-
-          <div
-            style={{
-              position: 'relative',
-              width: 596,
-              height: 270,
-              borderRadius: 18,
-            }}
-          >
-            <div style={{transform: `scale(${ownerPulse})`, transformOrigin: 'top left'}}>
-              <HeroPrCard diffProgress={1} owner="none" state="open" width={596} />
-            </div>
-            {/* glass gate: translucent panel + vertical bars over the card's right third */}
+          {pop > 0.001 ? (
             <div
               style={{
                 position: 'absolute',
-                right: 0,
-                top: 0,
-                width: 150,
-                height: 270,
-                borderRadius: '0 18px 18px 0',
-                background:
-                  'repeating-linear-gradient(90deg, rgba(47,91,255,0.16) 0 14px, rgba(47,91,255,0.05) 14px 30px)',
-                borderLeft: '3px solid rgba(47,91,255,0.5)',
-                boxSizing: 'border-box',
+                right: 14,
+                top: 10,
+                width: 190,
+                height: 190,
+                opacity: stampOpacity,
+                transform: stampTransform,
+                transformOrigin: 'center center',
               }}
-            />
+            >
+              <WrongStamp size={190} />
+            </div>
+          ) : null}
+        </div>
+
+        {/* chip + heading */}
+        <div
+          style={{
+            marginTop: 36,
+            display: 'flex',
+            alignItems: 'center',
+            gap: 18,
+          }}
+        >
+          <span
+            style={{
+              ...riseStyle(chipIn, 16),
+              display: 'flex',
+              fontFamily: monoFontFamily,
+              fontWeight: 700,
+              fontSize: 24,
+              letterSpacing: 2,
+              color: BLUE,
+              backgroundColor: 'rgba(47,91,255,0.18)',
+              border: '1.5px solid rgba(91,140,255,0.45)',
+              borderRadius: 999,
+              padding: '9px 20px',
+              whiteSpace: 'nowrap',
+            }}
+          >
+            LINEARB TRACED IT
+          </span>
+          <div
+            style={{
+              ...riseStyle(headingIn, 16),
+              fontFamily: headingFontFamily,
+              fontWeight: 700,
+              fontSize: 42,
+              lineHeight: '48px',
+              color: INK,
+              whiteSpace: 'nowrap',
+            }}
+          >
+            The wait = the queue
           </div>
         </div>
-      </SceneCard>
-    </Layout>
+
+        {/* queue lane: hero card behind the glass gate, box sized to the card */}
+        <div
+          style={{
+            ...riseStyle(laneIn, 24),
+            marginTop: 34,
+            position: 'relative',
+            width: 600,
+            height: 270,
+          }}
+        >
+          <div
+            style={{
+              transform: `scale(${ownerPulse})`,
+              transformOrigin: 'top left',
+              width: 600,
+              height: 270,
+            }}
+          >
+            <GlassPrCard diffProgress={1} owner="none" state="open" width={600} />
+          </div>
+          <div
+            style={{
+              position: 'absolute',
+              top: 0,
+              right: 0,
+              width: 210,
+              height: '100%',
+              borderRadius: '0 20px 20px 0',
+              borderLeft: '3px solid rgba(91,140,255,0.6)',
+              backgroundImage:
+                'repeating-linear-gradient(90deg, rgba(91,140,255,0.22) 0 14px, rgba(91,140,255,0.06) 14px 30px)',
+            }}
+          />
+        </div>
+      </div>
+    </AbsoluteFill>
   );
 };
