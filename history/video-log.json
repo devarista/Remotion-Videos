@@ -115,6 +115,28 @@
         "Previous timing failures (front-loaded bezier arrivals before keywords, invisible packets outside the SVG viewport, tick rail completing after the beat cut, binder socket lit 6s early, pill crushed by CRT-off) fixed by linear word-span-tied motion computed from words_raw.json; Stage 4 final audit = SHIP with minors only"
       ],
       "id": 5
+    },
+    {
+      "topic": "Weavon: 9.3 MB Rust replaces 195 MB Pandoc 3.13, 15.3x-49.7x faster (project tests), 99.93% test parity, PDF without TeX",
+      "date": "2026-12-27",
+      "fps": 30,
+      "narrative_archetype": "open-close loop (Pipeline v4) over before-after-metric slots; Delay 1 concrete-cameo (user-chosen override of deterministic consensus-gap roll)",
+      "visual_archetype": "dark cinematic binary-slab world (LinearB v3.1, reference ai-pr-acceptance-bottleneck)",
+      "layout_structure": "top karaoke captions y~150 ember active; one HeroBinarySlab travels fat 195 MB -> notes.md cameo -> pandoc compat + 65,891-dot grid -> empty TeX gate -> embedded PDF page -> benchmark race -> frame-0 resolve; hero zone y~600-1350 over perspective grid floor; x102-978",
+      "visual_theme": "ground #121212, surfaces #1E1E1E/#26262A, ember #FF8A3D, coral #EA868E (Pandoc-heavy only), copper #C9855B (caveats), text #EDEDED/#A3A3A3; Inter 700 + JetBrains Mono",
+      "motion_signature": "per-scene camera push-in 1.02->1.07 + blur-in; cue-locked mask/clip reveals, stroke-draws, count-ups on numerals only; springs only on impact accents (46 flip, 49.7x landing); CRT power on/off bookends; idle cursor blink/bob/shimmer; no spring UI cards",
+      "transition_style": "shared-element slab handoffs across whoosh cuts (identical HERO_GEOMETRY endpoints); closing resolves into frame 0 under CRT-off",
+      "assets_used": [
+        "Per-video HeroBinarySlab (src/scenes/HeroBinarySlab.tsx) physical binary slab morphing across all 7 beats",
+        "Self-hosted DevIcon marks on word cue: rust (Answer, thumbnail), apple (Payoff header)",
+        "Signature SFX palette, 28 cues (beat-map 129.2 BPM Librosa); edge-tts VO +15%",
+        "Duration 99.9s: user explicitly waived the 50s House Style cap for this video (expanded simple-words explanation)"
+      ],
+      "what_to_beat": [
+        "Stage 4 (muse#max) P1 notes for next video: Delay 2 opening read-hold ~6.9s with no event; ~0.4s near-blank blur at internal beat boundaries; Rust mark appears ~140f before the spoken word 'Rust' (Answer c23 vs c36); Delay 2 dot grid right edge x984 grazes the TikTok rail at y1130-1330",
+        "All headline numbers anchored to Weavon v0.2.0 (Pandoc 3.13 era, project self-reported on one Apple Silicon Mac); current v0.3.2 numbers differ (11.36 MB, 22x-115x) — script says so in Closing; do not present v0.2.0 figures as current"
+      ],
+      "id": 6
     }
   ]
 }
