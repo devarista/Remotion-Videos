@@ -156,7 +156,7 @@ Rendering/QA never uploads. **After render + thumbnail QA pass, every build must
    - `video` / `thumbnail` paths — `videos/<slug>/out/tech-short.mp4` and `videos/<slug>/out/thumbnail.png`, with size + duration.
 2. **Show the plan as a checklist** in the handoff: title/desc length check, humanizer note, asset paths/sizes, and the exact run command. End the plan with this tip verbatim:
    > Tip: after render, tell Alessio to run `/upload <slug>`.
-3. **Label manual steps clearly — Zapier cannot do them** (never claim them done):
+3. **Label manual steps clearly — the upload flow cannot do them** (never claim them done):
    - post + pin `pinnedComment` immediately after upload; reply to early comments;
    - create/add the playlist in YouTube Studio;
    - Community poll (if available);
@@ -167,7 +167,7 @@ Rendering/QA never uploads. **After render + thumbnail QA pass, every build must
 
 ## Publishing handoff (separate explicit step)
 
-Rendering/QA never uploads, and the publishing plan above is **plan only** — it stages nothing and publishes nothing. When the user is satisfied, they run `/upload <slug>` from the `Remotion-Videos` root (or `/upload` inside the video folder) to activate the `youtube-upload` skill — public-immediately YouTube Shorts upload via Zapier, House Upload Formula, mandatory humanizer pass on the description, read-back verification, and manual pinned-comment/playlist/cross-post handoff. Do not invoke `/upload` or publish automatically; mention the command in your handoff report.
+Rendering/QA never uploads, and the publishing plan above is **plan only** — it stages nothing and publishes nothing. When the user is satisfied, they run `/upload <slug>` from the `Remotion-Videos` root (or `/upload` inside the video folder) to activate the `youtube-upload` skill — public-immediately YouTube Shorts upload via Composio, House Upload Formula, mandatory humanizer pass on the description, read-back verification, and manual pinned-comment/playlist/cross-post handoff. Do not invoke `/upload` or publish automatically; mention the command in your handoff report.
 
 ## Critical House Style reminders (full details in `tech-shorts-remotion`)
 
