@@ -254,32 +254,6 @@ export const HeroBinarySlab: FC<HeroBinarySlabProps> = ({
               </div>
             );
           })}
-          {state === 'race' ? (
-            <div style={{marginTop: 8, display: 'flex', flexDirection: 'column', gap: 6}}>
-              <div style={{height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.08)', overflow: 'hidden'}}>
-                <div
-                  style={{
-                    height: '100%',
-                    width: '100%',
-                    backgroundColor: COLORS.accent,
-                    transform: `scaleX(${drawP})`,
-                    transformOrigin: 'left center',
-                  }}
-                />
-              </div>
-              <div style={{height: 10, borderRadius: 5, backgroundColor: 'rgba(255,255,255,0.08)', overflow: 'hidden'}}>
-                <div
-                  style={{
-                    height: '100%',
-                    width: '100%',
-                    backgroundColor: COLORS.negative,
-                    transform: `scaleX(${Math.min(1, Math.max(0, drawP - 0.55)) * 0.25})`,
-                    transformOrigin: 'left center',
-                  }}
-                />
-              </div>
-            </div>
-          ) : null}
           {showCursor ? (
             <span
               style={{
@@ -360,7 +334,7 @@ export const HeroBinarySlab: FC<HeroBinarySlabProps> = ({
               >
                 EMBEDDED
               </span>
-              <DevIcon name="rust" size={24} />
+              <DevIcon name="rust" size={44} />
             </span>
           ) : null}
         </div>

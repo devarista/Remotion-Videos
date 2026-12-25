@@ -37,8 +37,6 @@ export const Delay2Scene: FC = () => {
   const c52 = cue('delay2', 52);
 
   const slabIn = enterAt(frame, cue('delay2', 0), 12);
-  const chev1 = enterAt(frame, c7, 8);
-  const chev2 = enterAt(frame, cue('delay2', 11), 8);
   const nameFlip = enterAt(frame, c16, 10);
   const name2Flip = enterAt(frame, c20, 10);
   const checksIn = enterAt(frame, c26, 10);
@@ -83,24 +81,6 @@ export const Delay2Scene: FC = () => {
           />
         </div>
 
-        {/* Two chevrons beside the slab label area. */}
-        <div
-          style={{
-            position: 'absolute',
-            left: 150,
-            top: 646,
-            display: 'flex',
-            gap: 18,
-            fontFamily: monoFontFamily,
-            fontSize: 34,
-            fontWeight: 700,
-            color: COLORS.accent,
-          }}
-        >
-          <span style={{opacity: chev1, transform: `rotate(${chev1 * 90}deg)`}}>{'›'}</span>
-          <span style={{opacity: chev2, transform: `rotate(${chev2 * 90}deg)`}}>{'›'}</span>
-        </div>
-
         {/* Nameplate flip: weavon → pandoc. */}
         <div
           style={{
@@ -109,14 +89,14 @@ export const Delay2Scene: FC = () => {
             top: 1082,
             display: 'flex',
             alignItems: 'center',
-            gap: 14,
+            gap: 18,
             opacity: Math.max(nameFlip, name2Flip),
           }}
         >
           <span
             style={{
               fontFamily: monoFontFamily,
-              fontSize: 18,
+              fontSize: 30,
               fontWeight: 700,
               letterSpacing: 2,
               color: COLORS.accent,
@@ -125,11 +105,11 @@ export const Delay2Scene: FC = () => {
           >
             weavon
           </span>
-          <span style={{fontFamily: monoFontFamily, fontSize: 18, color: COLORS.muted}}>{'→'}</span>
+          <span style={{fontFamily: monoFontFamily, fontSize: 30, color: COLORS.muted}}>{'→'}</span>
           <span
             style={{
               fontFamily: monoFontFamily,
-              fontSize: 18,
+              fontSize: 30,
               fontWeight: 700,
               letterSpacing: 2,
               color: COLORS.text,
@@ -138,13 +118,13 @@ export const Delay2Scene: FC = () => {
           >
             pandoc
           </span>
-          <span style={{display: 'flex', gap: 10, marginLeft: 16, opacity: checksIn}}>
+          <span style={{display: 'flex', gap: 12, marginLeft: 20, opacity: checksIn}}>
             {[0, 1, 2].map((i) => (
               <span
                 key={i}
                 style={{
                   fontFamily: monoFontFamily,
-                  fontSize: 26,
+                  fontSize: 40,
                   fontWeight: 700,
                   color: COLORS.accent,
                   opacity: ticksIn > 0 ? 1 : checksIn,
@@ -201,7 +181,7 @@ export const Delay2Scene: FC = () => {
           <span
             style={{
               fontFamily: monoFontFamily,
-              fontSize: 34,
+              fontSize: 40,
               fontWeight: 700,
               color: COLORS.accent,
               opacity: enterAt(frame, c29, 10),
@@ -212,7 +192,7 @@ export const Delay2Scene: FC = () => {
           <span
             style={{
               fontFamily: monoFontFamily,
-              fontSize: 34,
+              fontSize: 40,
               fontWeight: 700,
               color: COLORS.text,
               opacity: matchedP,

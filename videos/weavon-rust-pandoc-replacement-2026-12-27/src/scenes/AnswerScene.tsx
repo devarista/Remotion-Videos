@@ -167,13 +167,13 @@ export const AnswerScene: FC = () => {
           <div
             style={{
               position: 'absolute',
-              right: 18,
-              top: 14,
+              right: 14,
+              top: 10,
               opacity: pageDraw,
               transform: `scale(${rustScale})`,
             }}
           >
-            <DevIcon name="rust" size={40} />
+            <DevIcon name="rust" size={76} />
           </div>
           {/* Three glyph groups: text lines, Σ, triangle. */}
           <div
