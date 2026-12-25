@@ -15,6 +15,7 @@ import video12 from '../videos/rattle-x86-model-linux-doom-2026-12-21/index';
 import video13 from '../videos/redis-postgres-bodyguard-2026-12-20/index';
 import video14 from '../videos/romacs-emacs-in-rust-2026-12-25/index';
 import video15 from '../videos/rust-android-memory-bugs-2026-12-22/index';
+import video16 from '../videos/weavon-rust-pandoc-replacement-2026-12-27/index';
 import type {VideoDefinition} from './shared/video';
 
 export const VIDEOS: VideoDefinition[] = [
@@ -34,4 +35,5 @@ export const VIDEOS: VideoDefinition[] = [
   video13,
   video14,
   video15,
+  video16,
 ];

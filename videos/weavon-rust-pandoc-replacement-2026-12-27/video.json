@@ -1,0 +1,17 @@
+{
+  "slug": "weavon-rust-pandoc-replacement-2026-12-27",
+  "title": "195 MB Pandoc vs 9.3 MB Rust. No TeX?",
+  "fps": 30,
+  "publishDate": "2026-12-27",
+  "mix": {
+    "keyLines": [
+      {"name": "Hook: 195 MB vs 9.3 MB", "start": 0.7, "end": 4.5},
+      {"name": "Delay2: 65,937 tests, 65,891 matched, 46 fail", "start": 26.1, "end": 34.4},
+      {"name": "Answer: pdf-engine embedded", "start": 49.3, "end": 51.4},
+      {"name": "Payoff: 15.3x to 49.7x vs Pandoc 3.13", "start": 74.5, "end": 77.8}
+    ]
+  },
+  "stills": {
+    "frames": [0, 22, 94, 320, 560, 782, 912, 1178, 1240, 1350, 1518, 1700, 2008, 2234, 2277, 2664, 2885, 2990]
+  }
+}

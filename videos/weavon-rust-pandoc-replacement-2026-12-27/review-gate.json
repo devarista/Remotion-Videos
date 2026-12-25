@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "project": "weavon-rust-pandoc-replacement-2026-12-27",
+  "status": "approved",
+  "narration": {
+    "hook": "Pandoc weighs 195 MB. Weavon weighs 9.3 MB. Is the small one real?",
+    "delay1": "Here is one file. It is called notes.md. A computer program reads this file. Then it makes a new file from it. Watch. No TeX is hiding anywhere.",
+    "delay2": "Pandoc turns one file into another file. Markdown in, HTML out. Text in, PDF out. Run Weavon with the name pandoc. Your old commands still work, word for word. The team made 65,937 little tests. Weavon matched 65,891 of them. 46 tests do not match. The team said that is on purpose. A few words and error messages also look different.",
+    "rehook": "So where is TeX hiding in all this?",
+    "answer": "Normally Pandoc asks TeX to make the PDF. TeX is a huge extra program. You must install it first, or the PDF fails. Tell Weavon pdf-engine embedded instead. It writes the PDF by itself, all in Rust. It draws words, math, and pictures. The fonts shrink and hide inside the file. It even works when the computer PATH is empty. Hard stuff like TikZ still needs lualatex. Exotic letters need an extra font pack too.",
+    "payoff": "Now the speed. The team tested on one Apple Mac. The files were big, 1 MB each. Version 0.2.0 ran 15.3x to 49.7x faster than Pandoc 3.13. Why a range? Small jobs save a little time. Long jobs save a lot. And the binary itself was only 9.26 MB, stripped down small.",
+    "closing": "What do you think? Is the small one real? The speed numbers are the team's own tests, on one Mac. Newer versions changed the numbers a little. Would you swap today? Or wait for other people to test it first?"
+  },
+  "narrationSha256": "7eaf6e224ae52040969141b807076d351dc259ec767398f3da6f4be43f68976d",
+  "note": "Workspace gate bound to videos/weavon-rust-pandoc-replacement-2026-12-27. Present the full Review Gate in chat and wait for explicit user approval; after approval write script-editable.md + script.md, seal with `python scripts/gate.py seal weavon-rust-pandoc-replacement-2026-12-27`, then approve with --quote.",
+  "sealedAt": "2026-12-25T18:28:19+00:00",
+  "approval": {
+    "approvedBy": "user",
+    "approvedAt": "2026-12-25T18:28:25+00:00",
+    "quote": "Proceeeddddd!!!!!!!!!!!!"
+  }
+}
